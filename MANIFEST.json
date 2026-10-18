@@ -601,13 +601,13 @@
   },
   {
     "path": "publication/Declarations.docx",
-    "bytes": 38939,
-    "sha256": "3f7e51cdad9840e764eec04d25da2b82ab18f050baa7fb97a35a80a6def1e4cb"
+    "bytes": 39045,
+    "sha256": "a6b7c3e9f92d5def56c0d246e875041c7bd06d2b6541c3739245dde9813ba92d"
   },
   {
     "path": "publication/Figure_Captions.docx",
-    "bytes": 24105,
-    "sha256": "829481d8a6022648419891ff353a44973b29b8a52ee524df43c5fa720777e841"
+    "bytes": 24207,
+    "sha256": "16712778a8b0cf21e30aba7979ef5c385739ba2fe15df1d80142036eb2b335c5"
   },
   {
     "path": "publication/Figure_Index.md",
@@ -886,8 +886,8 @@
   },
   {
     "path": "publication/GPR55_Manuscript_Final.docx",
-    "bytes": 60889,
-    "sha256": "cf90a0338832f721600a51f58af654e6987b6492cafdf721ab7a68988cbbedce"
+    "bytes": 61757,
+    "sha256": "ff644ee666cb9a82ac3ef9d143b564a8a803765fa2d285cd3faa5ab7efabc575"
   },
   {
     "path": "publication/GPR55_Manuscript_Final.md",
@@ -906,8 +906,8 @@
   },
   {
     "path": "publication/Highlights.docx",
-    "bytes": 38033,
-    "sha256": "fe5ddce8358ec31d4368bb696730aa3309c20ca20e08959bee81deed2922f659"
+    "bytes": 38130,
+    "sha256": "62abeb6306621fbbf17eccd1ffed44d357f157dd330de7a15ea1de6069b0b031"
   },
   {
     "path": "publication/Highlights.txt",
@@ -921,8 +921,8 @@
   },
   {
     "path": "publication/Supplementary_Information.docx",
-    "bytes": 811824,
-    "sha256": "285562dedd9df0042a8ae2356b3c8c93db186224eaf9f21dcc7fb1a52bed0579"
+    "bytes": 811982,
+    "sha256": "a8991582cbaf0c319f4868dfa792829bd947396e35df70f885d5723c9bd021ef"
   },
   {
     "path": "publication/Supplementary_Information.md",
@@ -931,13 +931,13 @@
   },
   {
     "path": "publication/Title_Page.docx",
-    "bytes": 38093,
-    "sha256": "1147308d898b2abea77416020a282e4b1c0e6cb3b22045d98bb1b093d5216650"
+    "bytes": 38188,
+    "sha256": "534f94b5564713fe8a9aa306933ba5bde3fcec1c5283f24593db654c788e1de2"
   },
   {
     "path": "PUBLICATION_FILES.sha256",
     "bytes": 8120,
-    "sha256": "9ce59a80690585b51505c8b9d1c853120e18a1af44121fec924bcf6d7be35571"
+    "sha256": "381914f0e985d6c54ca4872e02d72110b2c73560512a430027f739345577ea90"
   },
   {
     "path": "README.md",
