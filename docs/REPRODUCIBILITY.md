@@ -8,11 +8,11 @@ Python 3.10 or later is sufficient for the repository checks; no scientific pack
 python scripts/validate_repository.py
 ```
 
-The validator checks twelve per-frame datasets and summaries, 14,012 saved frames, numerical summary agreement, six initially separated systems, Word citation/table/figure targets, table header repetition, A4 portrait sections, exclusion of the thesis and raw trajectories, and local Markdown links outside the historical archive.
+The validator checks twelve per-frame datasets and summaries, 14,012 saved frames, numerical summary agreement, six initially separated systems, Word citation/table/figure targets, table header repetition, A4 portrait sections, exclusion of the thesis and raw trajectories, and local Markdown links.
 
 ## Recompute from original trajectories
 
-`scripts/recalculate_interactions.py` preserves the retained corrected interaction algorithm, with portable input and output arguments replacing the original author's absolute paths. It has been syntax-checked and its command-line help checked; the trajectories have not been rerun for this repository organisation. The original executed script is retained in `publication/reproducibility/` as provenance, along with the recorded software versions.
+`scripts/recalculate_interactions.py` preserves the retained corrected interaction algorithm, with portable input and output arguments replacing the original author's absolute paths. It has been syntax-checked and its command-line help checked; the trajectories have not been rerun for this repository organisation. Recorded software versions are in `scripts/recorded_analysis_versions.txt`; the public entry point accepts local input/output paths.
 
 Install scientific dependencies in a separate environment:
 
@@ -25,10 +25,12 @@ python scripts/recalculate_interactions.py --input-root /path/to/inputs --output
 
 On Windows activate `.venv\Scripts\Activate.ps1`; on Linux/macOS activate `.venv/bin/activate` before the pip command. The input directory must contain `analysis_inputs/<system>/COM.prmtop`, `complex_ref.pdb` and `complex.xtc`, and `ligand_inputs/<ligand>.sdf`. System names match `data/derived/`. Without explicit names, all directories in `analysis_inputs/` are selected. Existing completed summaries are skipped unless `--recompute` is supplied. The script does not download inputs.
 
-Full production topologies and trajectories remain available from the author on reasonable request. The thesis, raw trajectories, software runtime bundles and cloud credentials are excluded. The archive contains historical configuration files, but it is not a complete authenticated production-input ledger.
+Full production topologies and trajectories remain available from the author on reasonable request. The thesis, raw trajectories, software runtime bundles and cloud credentials are excluded. A complete authenticated production-input ledger is not deposited.
 
-## Figures and document provenance
+## Figures and source data
 
-Use `publication/Figure_Index.md` to match each numbered caption with its PNG, TIFF and SVG. The main Word manuscript contains captions and native tables, with images supplied separately. `publication/supporting/` retains scientific evidence and audit records. `publication/reproducibility/` retains the original task-local build scripts: many require the author's original workspace and are provenance records, not one-command portable document builders. Do not run them expecting to download a complete project or reconstruct absent production inputs.
+Use [the figure index](../publication/Figure_Index.md) to match numbered captions to PNG, TIFF and SVG files. The main manuscript contains captions and native tables; images are separate.
 
-`PUBLICATION_FILES.sha256` records the deposited publication files. `MANIFEST.json` inventories the current repository files. Historical numbering maps are retained; the current paper has Tables 1–13 and Figures 1–17, plus supplementary Figure S1.
+`data/derived/` contains the twelve per-frame datasets and system summaries. `data/protein_descriptors/` retains the original GROMACS traces. `data/ligands/` contains retained SDF structures. `data/pca_dccm/` contains the saved arrays and analysis definitions. `data/evidence/` contains MM/GBSA components, chemistry checks and production/provenance evidence. These records support inspection and do not remove the scientific limitations.
+
+`PUBLICATION_FILES.sha256` records the current publication files. `MANIFEST.json` inventories current repository files. Tables 1–13 and Figures 1–17 are the current numbering, plus supplementary Figure S1. Superseded archives and task-local document builders are removed from the current branch; Git history is preserved.

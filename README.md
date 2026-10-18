@@ -14,10 +14,8 @@ This manuscript is derived from the author's thesis and existing project data. T
 | Corrected per-frame data | [Twelve systems](data/derived/) |
 | Reproduction instructions | [Reproducibility guide](docs/REPRODUCIBILITY.md) |
 | Interpretation and limitations | [Scientific status](docs/SCIENTIFIC_STATUS.md) |
-| Editorial changes | [Proofreading report](publication/Proofreading_Report.md) |
-| Historical scripts and outputs | [Original project archive](archive/README.md) |
 
-The repository is a research record accompanying an unpublished manuscript. It does not demonstrate ligand binding, GPR55 antagonism or anticancer efficacy. The historical repository name is retained for continuity.
+The repository is a research record accompanying an unpublished manuscript. It does not demonstrate ligand binding, GPR55 antagonism or anticancer efficacy. The existing repository name is retained for continuity. Superseded drafts, duplicate outputs, reviewer correspondence and the historical archive are absent from the current files; older commits remain recoverable in Git history.
 
 ## Main findings
 
@@ -34,12 +32,11 @@ The structure used is AM251-bound **PDB 8ZX5**, with engineered miniGα13. The d
 ## Repository layout
 
 ```text
-publication/                current manuscript, figures, supplements and submission companions
+publication/                current manuscript, figures and supplementary information
 data/derived/               corrected per-frame CSVs and system summaries
-data/evidence/              coordinate, chemistry and identity validation records
+data/evidence/              energy, production, chemistry and validation evidence
 scripts/                    portable analysis entry point and repository validation
 docs/                       methods, scientific status and data dictionary
-archive/original_project/   original repository files, preserved as historical evidence
 .github/workflows/          automatic repository validation
 ```
 

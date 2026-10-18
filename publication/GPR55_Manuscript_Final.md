@@ -579,7 +579,7 @@ The author declares no known competing financial interests or personal relations
 
 ## Data Availability
 
-The manuscript, figure files, corrected per-frame interaction metrics, system summaries, analysis definitions, source-file checksums and analysis scripts are available in the project repository at https://github.com/Aayush-ob/GPR55-Antagonist-Discovery. This repository accompanies a manuscript derived from the author’s thesis and existing project data; the thesis document is not deposited there. Full production topologies and trajectories are retained by the author and are available on reasonable request. The repository includes historical project files separately from the corrected publication package.
+The manuscript, figure files, corrected per-frame interaction metrics, system summaries, analysis definitions, source-file checksums and analysis scripts are available in the project repository at https://github.com/Aayush-ob/GPR55-Antagonist-Discovery. This repository accompanies a manuscript derived from the author’s thesis and existing project data; the thesis document is not deposited there. Full production topologies and trajectories are retained by the author and are available on reasonable request. The repository provides the current publication files and the supporting analysis data and code.
 
 ## References
 
