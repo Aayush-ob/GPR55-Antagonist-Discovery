@@ -1,0 +1,278 @@
+[
+  {
+    "system": "AM251_Interface",
+    "files": [
+      {
+        "path": "G:\\My Drive\\Major Project\\04_MD_Pipeline_V2\\07_Ready_Membranes\\AM251_Interface\\charmm-gui-AM251_Interface\\gromacs\\step7_production.mdp",
+        "settings": [
+          "dt                      = 0.004",
+          "nsteps                  = 25000000",
+          "nstxout-compressed      = 25000",
+          "tcoupl                  = v-rescale",
+          "ref_t                   = 303.15 303.15 303.15",
+          "pcoupl                  = C-rescale"
+        ]
+      }
+    ],
+    "log_settings": [
+      "   dt                             = 0.004",
+      "   nsteps                         = 25000000",
+      "   nstxout-compressed             = 25000",
+      "   tcoupl                         = V-rescale",
+      "   pcoupl                         = C-rescale"
+    ]
+  },
+  {
+    "system": "AM251_P0",
+    "files": [
+      {
+        "path": "G:\\My Drive\\Major Project\\04_MD_Pipeline_V2\\07_Ready_Membranes\\AM251_P0\\charmm-gui-7500042623\\gromacs\\step7_production.mdp",
+        "settings": [
+          "dt                      = 0.004",
+          "nsteps                  = 25000000",
+          "nstxout-compressed      = 25000",
+          "tcoupl                  = v-rescale",
+          "ref_t                   = 303.15 303.15 303.15",
+          "pcoupl                  = C-rescale"
+        ]
+      }
+    ],
+    "log_settings": [
+      "   dt                             = 0.004",
+      "   nsteps                         = 12500000",
+      "   nstxout-compressed             = 25000",
+      "   tcoupl                         = V-rescale",
+      "   pcoupl                         = C-rescale"
+    ]
+  },
+  {
+    "system": "AM251_P3",
+    "files": [
+      {
+        "path": "G:\\My Drive\\Major Project\\04_MD_Pipeline_V2\\07_Ready_Membranes\\AM251_P3\\charmm-gui-AM251_P3\\gromacs\\step7_production.mdp",
+        "settings": [
+          "dt                      = 0.004",
+          "nsteps                  = 25000000",
+          "nstxout-compressed      = 25000",
+          "tcoupl                  = v-rescale",
+          "ref_t                   = 303.15 303.15 303.15",
+          "pcoupl                  = C-rescale"
+        ]
+      }
+    ],
+    "log_settings": [
+      "   dt                             = 0.004",
+      "   nsteps                         = 25000000",
+      "   nstxout-compressed             = 25000",
+      "   tcoupl                         = V-rescale",
+      "   pcoupl                         = C-rescale"
+    ]
+  },
+  {
+    "system": "CHEMBL432162_Interface",
+    "files": [
+      {
+        "path": "G:\\My Drive\\Major Project\\04_MD_Pipeline_V2\\07_Ready_Membranes\\CHEMBL432162_Interface\\charmm-gui-CHEMBL432162_Interface\\gromacs\\step7_production.mdp",
+        "settings": [
+          "dt                      = 0.004",
+          "nsteps                  = 25000000",
+          "nstxout-compressed      = 25000",
+          "tcoupl                  = v-rescale",
+          "ref_t                   = 303.15 303.15 303.15",
+          "pcoupl                  = C-rescale"
+        ]
+      }
+    ],
+    "log_settings": [
+      "   dt                             = 0.002",
+      "   nsteps                         = 50000000",
+      "   nstxout-compressed             = 25000",
+      "   tcoupl                         = V-rescale",
+      "   pcoupl                         = C-rescale"
+    ]
+  },
+  {
+    "system": "compound_11569386_3d_P0",
+    "files": [
+      {
+        "path": "G:\\My Drive\\Major Project\\04_MD_Pipeline_V2\\07_Ready_Membranes\\compound_11569386_3d_P0\\charmm-gui-compound_11569386_3d_P0\\gromacs\\step7_production.mdp",
+        "settings": [
+          "dt                      = 0.004",
+          "nsteps                  = 25000000",
+          "nstxout-compressed      = 25000",
+          "tcoupl                  = v-rescale",
+          "ref_t                   = 303.15 303.15 303.15",
+          "pcoupl                  = C-rescale"
+        ]
+      }
+    ],
+    "log_settings": [
+      "   dt                             = 0.004",
+      "   nsteps                         = 25000000",
+      "   nstxout-compressed             = 25000",
+      "   tcoupl                         = V-rescale",
+      "   pcoupl                         = C-rescale"
+    ]
+  },
+  {
+    "system": "compound_121547889_Interface",
+    "files": [
+      {
+        "path": "G:\\My Drive\\Major Project\\04_MD_Pipeline_V2\\07_Ready_Membranes\\compound_121547889_Interface\\charmm-gui-compound_121547889_Interface\\gromacs\\step7_production.mdp",
+        "settings": [
+          "dt                      = 0.004",
+          "nsteps                  = 25000000",
+          "nstxout-compressed      = 25000",
+          "tcoupl                  = v-rescale",
+          "ref_t                   = 303.15 303.15 303.15",
+          "pcoupl                  = C-rescale"
+        ]
+      }
+    ],
+    "log_settings": [
+      "   dt                             = 0.004",
+      "   nsteps                         = 25000000",
+      "   nstxout-compressed             = 25000",
+      "   tcoupl                         = V-rescale",
+      "   pcoupl                         = C-rescale"
+    ]
+  },
+  {
+    "system": "compound_2961621_3d_P3",
+    "files": [
+      {
+        "path": "G:\\My Drive\\Major Project\\04_MD_Pipeline_V2\\07_Ready_Membranes\\compound_2961621_3d_P3\\charmm-gui-compound_2961621_3d_P3\\gromacs\\step7_production.mdp",
+        "settings": [
+          "dt                      = 0.002",
+          "nsteps                  = 50000000",
+          "nstxout-compressed      = 50000",
+          "tcoupl                  = v-rescale",
+          "ref_t                   = 303.15 303.15 303.15",
+          "pcoupl                  = C-rescale"
+        ]
+      }
+    ],
+    "log_settings": [
+      "   dt                             = 0.002",
+      "   nsteps                         = 50000000",
+      "   nstxout-compressed             = 50000",
+      "   tcoupl                         = V-rescale",
+      "   pcoupl                         = C-rescale"
+    ]
+  },
+  {
+    "system": "compound_3992081_3d_P3",
+    "files": [
+      {
+        "path": "G:\\My Drive\\Major Project\\04_MD_Pipeline_V2\\07_Ready_Membranes\\compound_3992081_3d_P3\\charmm-gui-compound_3992081_3d_P3\\gromacs\\step7_production.mdp",
+        "settings": [
+          "dt                      = 0.002",
+          "nsteps                  = 50000000",
+          "nstxout-compressed      = 50000",
+          "tcoupl                  = v-rescale",
+          "ref_t                   = 303.15 303.15 303.15",
+          "pcoupl                  = C-rescale"
+        ]
+      }
+    ],
+    "log_settings": [
+      "   dt                             = 0.002",
+      "   nsteps                         = 50000000",
+      "   nstxout-compressed             = 50000",
+      "   tcoupl                         = V-rescale",
+      "   pcoupl                         = C-rescale"
+    ]
+  },
+  {
+    "system": "compound_45803381_3d_P3",
+    "files": [
+      {
+        "path": "G:\\My Drive\\Major Project\\04_MD_Pipeline_V2\\07_Ready_Membranes\\compound_45803381_3d_P3\\charmm-gui-compound_45803381_3d_P3\\gromacs\\step7_production.mdp",
+        "settings": [
+          "dt                      = 0.002",
+          "nsteps                  = 50000000",
+          "nstxout-compressed      = 50000",
+          "tcoupl                  = v-rescale",
+          "ref_t                   = 303.15 303.15 303.15",
+          "pcoupl                  = C-rescale"
+        ]
+      }
+    ],
+    "log_settings": [
+      "   dt                             = 0.002",
+      "   nsteps                         = 50000000",
+      "   nstxout-compressed             = 50000",
+      "   tcoupl                         = V-rescale",
+      "   pcoupl                         = C-rescale"
+    ]
+  },
+  {
+    "system": "compound_5505049_3d_P0",
+    "files": [
+      {
+        "path": "G:\\My Drive\\Major Project\\04_MD_Pipeline_V2\\07_Ready_Membranes\\compound_5505049_3d_P0\\charmm-gui-compound_5505049_3d_P0\\gromacs\\step7_production.mdp",
+        "settings": [
+          "dt                      = 0.004",
+          "nsteps                  = 25000000",
+          "nstxout-compressed      = 25000",
+          "tcoupl                  = v-rescale",
+          "ref_t                   = 303.15 303.15 303.15",
+          "pcoupl                  = C-rescale"
+        ]
+      }
+    ],
+    "log_settings": [
+      "   dt                             = 0.004",
+      "   nsteps                         = 25000000",
+      "   nstxout-compressed             = 25000",
+      "   tcoupl                         = V-rescale",
+      "   pcoupl                         = C-rescale"
+    ]
+  },
+  {
+    "system": "compound_76358219_3d_P0",
+    "files": [
+      {
+        "path": "G:\\My Drive\\Major Project\\04_MD_Pipeline_V2\\07_Ready_Membranes\\compound_76358219_3d_P0\\charmm-gui-compound_76358219_3d_P0\\gromacs\\step7_production.mdp",
+        "settings": [
+          "dt                      = 0.004",
+          "nsteps                  = 25000000",
+          "nstxout-compressed      = 25000",
+          "tcoupl                  = v-rescale",
+          "ref_t                   = 303.15 303.15 303.15",
+          "pcoupl                  = C-rescale"
+        ]
+      }
+    ],
+    "log_settings": [
+      "   dt                             = 0.004",
+      "   nsteps                         = 25000000",
+      "   nstxout-compressed             = 25000",
+      "   tcoupl                         = V-rescale",
+      "   pcoupl                         = C-rescale"
+    ]
+  },
+  {
+    "system": "compound_92261630_Interface",
+    "files": [
+      {
+        "path": "G:\\My Drive\\Major Project\\04_MD_Pipeline_V2\\07_Ready_Membranes\\compound_92261630_Interface\\charmm-gui-compound_92261630_Interface\\gromacs\\step7_production.mdp",
+        "settings": [
+          "dt                      = 0.004",
+          "nsteps                  = 25000000",
+          "nstxout-compressed      = 25000",
+          "tcoupl                  = v-rescale",
+          "ref_t                   = 303.15 303.15 303.15",
+          "pcoupl                  = C-rescale"
+        ]
+      }
+    ],
+    "log_settings": [
+      "   dt                             = 0.002",
+      "   nsteps                         = 50000000",
+      "   nstxout-compressed             = 25000",
+      "   tcoupl                         = V-rescale",
+      "   pcoupl                         = C-rescale"
+    ]
+  }
+]

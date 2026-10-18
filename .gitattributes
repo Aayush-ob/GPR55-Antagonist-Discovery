@@ -1,0 +1,6 @@
+# Preserve exact scientific source bytes and published checksums on every platform.
+* -text
+*.docx binary
+*.png binary
+*.tif binary
+*.npz binary

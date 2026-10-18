@@ -1,0 +1,50 @@
+[
+  {
+    "system": "AM251_P0",
+    "frames": 1001,
+    "temperature_K": 303.15,
+    "pc1_variance_fraction": 0.38037599582504406,
+    "pc2_variance_fraction": 0.12632225799085195,
+    "reference": "GPR55 280 C alpha atoms fitted to first frame; independent PCA per system; top two singular triplets by ARPACK tolerance 1e-10 and fixed seed; projection residual checked <1e-7",
+    "bins": 30,
+    "pseudocount": 0,
+    "empty_bins": "masked",
+    "units": "nm coordinates; PC coordinates nm; free energy kJ/mol"
+  },
+  {
+    "system": "compound_11569386_3d_P0",
+    "frames": 1001,
+    "temperature_K": 303.15,
+    "pc1_variance_fraction": 0.22805381041924183,
+    "pc2_variance_fraction": 0.1268927648314599,
+    "reference": "GPR55 280 C alpha atoms fitted to first frame; independent PCA per system; top two singular triplets by ARPACK tolerance 1e-10 and fixed seed; projection residual checked <1e-7",
+    "bins": 30,
+    "pseudocount": 0,
+    "empty_bins": "masked",
+    "units": "nm coordinates; PC coordinates nm; free energy kJ/mol"
+  },
+  {
+    "system": "compound_76358219_3d_P0",
+    "frames": 1001,
+    "temperature_K": 303.15,
+    "pc1_variance_fraction": 0.3905241989236665,
+    "pc2_variance_fraction": 0.15865961031420486,
+    "reference": "GPR55 280 C alpha atoms fitted to first frame; independent PCA per system; top two singular triplets by ARPACK tolerance 1e-10 and fixed seed; projection residual checked <1e-7",
+    "bins": 30,
+    "pseudocount": 0,
+    "empty_bins": "masked",
+    "units": "nm coordinates; PC coordinates nm; free energy kJ/mol"
+  },
+  {
+    "system": "compound_2961621_3d_P3",
+    "frames": 1001,
+    "temperature_K": 303.15,
+    "pc1_variance_fraction": 0.2786541644534273,
+    "pc2_variance_fraction": 0.11486180071817939,
+    "reference": "GPR55 280 C alpha atoms fitted to first frame; independent PCA per system; top two singular triplets by ARPACK tolerance 1e-10 and fixed seed; projection residual checked <1e-7",
+    "bins": 30,
+    "pseudocount": 0,
+    "empty_bins": "masked",
+    "units": "nm coordinates; PC coordinates nm; free energy kJ/mol"
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "system": "AM251_Interface",
+    "source": "E:\\Thesis\\_PUBLICATION_PACKAGE\\submission\\analysis_inputs\\AM251_Interface\\COM.prmtop",
+    "masses_below_4_Da": {
+      "3.024": 4100,
+      "1.008": 21
+    }
+  },
+  {
+    "system": "AM251_P0",
+    "source": "E:\\Thesis\\_PUBLICATION_PACKAGE\\submission\\analysis_inputs\\AM251_P0\\COM.prmtop",
+    "masses_below_4_Da": {
+      "3.024": 2306,
+      "1.008": 21
+    }
+  },
+  {
+    "system": "AM251_P3",
+    "source": "E:\\Thesis\\_PUBLICATION_PACKAGE\\submission\\analysis_inputs\\AM251_P3\\COM.prmtop",
+    "masses_below_4_Da": {
+      "3.024": 2306,
+      "1.008": 21
+    }
+  },
+  {
+    "system": "CHEMBL432162_Interface",
+    "source": "E:\\Thesis\\_PUBLICATION_PACKAGE\\submission\\analysis_inputs\\CHEMBL432162_Interface\\COM.prmtop",
+    "masses_below_4_Da": {
+      "3.024": 4100,
+      "1.008": 21
+    }
+  },
+  {
+    "system": "compound_11569386_3d_P0",
+    "source": "E:\\Thesis\\_PUBLICATION_PACKAGE\\submission\\analysis_inputs\\compound_11569386_3d_P0\\COM.prmtop",
+    "masses_below_4_Da": {
+      "3.024": 2306,
+      "1.008": 17
+    }
+  },
+  {
+    "system": "compound_121547889_Interface",
+    "source": "E:\\Thesis\\_PUBLICATION_PACKAGE\\submission\\analysis_inputs\\compound_121547889_Interface\\COM.prmtop",
+    "masses_below_4_Da": {
+      "3.024": 4100,
+      "1.008": 27
+    }
+  },
+  {
+    "system": "compound_2961621_3d_P3",
+    "source": "E:\\Thesis\\_PUBLICATION_PACKAGE\\submission\\analysis_inputs\\compound_2961621_3d_P3\\COM.prmtop",
+    "masses_below_4_Da": {
+      "3.024": 2306,
+      "1.008": 18
+    }
+  },
+  {
+    "system": "compound_3992081_3d_P3",
+    "source": "E:\\Thesis\\_PUBLICATION_PACKAGE\\submission\\analysis_inputs\\compound_3992081_3d_P3\\COM.prmtop",
+    "masses_below_4_Da": {
+      "3.024": 2306,
+      "1.008": 15
+    }
+  },
+  {
+    "system": "compound_45803381_3d_P3",
+    "source": "E:\\Thesis\\_PUBLICATION_PACKAGE\\submission\\analysis_inputs\\compound_45803381_3d_P3\\COM.prmtop",
+    "masses_below_4_Da": {
+      "3.024": 2306,
+      "1.008": 18
+    }
+  },
+  {
+    "system": "compound_5505049_3d_P0",
+    "source": "E:\\Thesis\\_PUBLICATION_PACKAGE\\submission\\analysis_inputs\\compound_5505049_3d_P0\\COM.prmtop",
+    "masses_below_4_Da": {
+      "3.024": 2306,
+      "1.008": 21
+    }
+  },
+  {
+    "system": "compound_76358219_3d_P0",
+    "source": "E:\\Thesis\\_PUBLICATION_PACKAGE\\submission\\analysis_inputs\\compound_76358219_3d_P0\\COM.prmtop",
+    "masses_below_4_Da": {
+      "3.024": 2306,
+      "1.008": 16
+    }
+  },
+  {
+    "system": "compound_92261630_Interface",
+    "source": "E:\\Thesis\\_PUBLICATION_PACKAGE\\submission\\analysis_inputs\\compound_92261630_Interface\\COM.prmtop",
+    "masses_below_4_Da": {
+      "3.024": 4100,
+      "1.008": 18
+    }
+  }
+]

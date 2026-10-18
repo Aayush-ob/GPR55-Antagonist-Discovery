@@ -1,0 +1,1061 @@
+[
+  {
+    "path": "G:\\My Drive\\Major Project\\Structures\\GPR55_receptor.pdb",
+    "atoms": 2151,
+    "matched": 2151,
+    "max_axis_deviation_A": 0,
+    "chains": {
+      "R": {
+        "n": 280,
+        "min": 15,
+        "max": 294
+      }
+    }
+  },
+  {
+    "path": "G:\\My Drive\\Major Project\\Structures\\GPR55_complex_APO.pdb",
+    "atoms": 6076,
+    "matched": 6076,
+    "max_axis_deviation_A": 0,
+    "chains": {
+      "A": {
+        "n": 213,
+        "min": 8,
+        "max": 230
+      },
+      "B": {
+        "n": 299,
+        "min": 37,
+        "max": 340
+      },
+      "G": {
+        "n": 29,
+        "min": 34,
+        "max": 62
+      },
+      "R": {
+        "n": 280,
+        "min": 15,
+        "max": 294
+      }
+    }
+  },
+  {
+    "path": "G:\\My Drive\\Major Project\\Structures\\GPR55_complex_APO_clean.pdb",
+    "atoms": 8004,
+    "matched": 6076,
+    "max_axis_deviation_A": 0,
+    "chains": {
+      "A": {
+        "n": 213,
+        "min": 8,
+        "max": 230
+      },
+      "B": {
+        "n": 299,
+        "min": 37,
+        "max": 340
+      },
+      "G": {
+        "n": 29,
+        "min": 34,
+        "max": 62
+      },
+      "R": {
+        "n": 280,
+        "min": 15,
+        "max": 294
+      }
+    }
+  },
+  {
+    "path": "G:\\My Drive\\Major Project\\Structures\\GPR55_Interface_APO.pdb",
+    "atoms": 3733,
+    "matched": 3733,
+    "max_axis_deviation_A": 0,
+    "chains": {
+      "A": {
+        "n": 213,
+        "min": 8,
+        "max": 230
+      },
+      "R": {
+        "n": 280,
+        "min": 15,
+        "max": 294
+      }
+    }
+  },
+  {
+    "system": "AM251_Interface",
+    "ndx": "G:\\My Drive\\Major Project\\Analysis_Results\\AM251_Interface\\complex.ndx",
+    "gro": "G:\\My Drive\\Major Project\\Analysis_Results\\AM251_Interface\\md_ref.gro",
+    "gro_atoms": 225178,
+    "groups": {
+      "System": {
+        "n": 8190,
+        "min": 1,
+        "max": 8190
+      },
+      "Protein": {
+        "n": 8139,
+        "min": 1,
+        "max": 8139
+      },
+      "Protein-H": {
+        "n": 4039,
+        "min": 1,
+        "max": 8139
+      },
+      "C-alpha": {
+        "n": 493,
+        "min": 5,
+        "max": 8126
+      },
+      "Backbone": {
+        "n": 1479,
+        "min": 1,
+        "max": 8137
+      },
+      "MainChain": {
+        "n": 1970,
+        "min": 1,
+        "max": 8137
+      },
+      "MainChain+Cb": {
+        "n": 2446,
+        "min": 1,
+        "max": 8137
+      },
+      "MainChain+H": {
+        "n": 2447,
+        "min": 1,
+        "max": 8137
+      },
+      "SideChain": {
+        "n": 5692,
+        "min": 2,
+        "max": 8139
+      },
+      "SideChain-H": {
+        "n": 2069,
+        "min": 7,
+        "max": 8139
+      },
+      "Prot-Masses": {
+        "n": 8139,
+        "min": 1,
+        "max": 8139
+      },
+      "non-Protein": {
+        "n": 51,
+        "min": 8140,
+        "max": 8190
+      },
+      "Other": {
+        "n": 51,
+        "min": 8140,
+        "max": 8190
+      },
+      "UNL": {
+        "n": 51,
+        "min": 8140,
+        "max": 8190
+      }
+    },
+    "UNL_indices_in_full_gro": {
+      "POPC": 51
+    }
+  },
+  {
+    "system": "AM251_P0",
+    "ndx": "G:\\My Drive\\Major Project\\Analysis_Results\\AM251_P0\\complex.ndx",
+    "gro": "G:\\My Drive\\Major Project\\Analysis_Results\\AM251_P0\\md_ref.gro",
+    "gro_atoms": 62540,
+    "groups": {
+      "System": {
+        "n": 4625,
+        "min": 1,
+        "max": 4625
+      },
+      "Protein": {
+        "n": 4574,
+        "min": 1,
+        "max": 4574
+      },
+      "Protein-H": {
+        "n": 2268,
+        "min": 1,
+        "max": 4574
+      },
+      "C-alpha": {
+        "n": 280,
+        "min": 5,
+        "max": 4561
+      },
+      "Backbone": {
+        "n": 840,
+        "min": 1,
+        "max": 4572
+      },
+      "MainChain": {
+        "n": 1119,
+        "min": 1,
+        "max": 4572
+      },
+      "MainChain+Cb": {
+        "n": 1388,
+        "min": 1,
+        "max": 4572
+      },
+      "MainChain+H": {
+        "n": 1387,
+        "min": 1,
+        "max": 4572
+      },
+      "SideChain": {
+        "n": 3187,
+        "min": 2,
+        "max": 4574
+      },
+      "SideChain-H": {
+        "n": 1149,
+        "min": 7,
+        "max": 4574
+      },
+      "Prot-Masses": {
+        "n": 4574,
+        "min": 1,
+        "max": 4574
+      },
+      "non-Protein": {
+        "n": 51,
+        "min": 4575,
+        "max": 4625
+      },
+      "Other": {
+        "n": 51,
+        "min": 4575,
+        "max": 4625
+      },
+      "UNL": {
+        "n": 51,
+        "min": 4575,
+        "max": 4625
+      }
+    },
+    "UNL_indices_in_full_gro": {
+      "POPC": 51
+    }
+  },
+  {
+    "system": "AM251_P3",
+    "ndx": "G:\\My Drive\\Major Project\\Analysis_Results\\AM251_P3\\complex.ndx",
+    "gro": "G:\\My Drive\\Major Project\\Analysis_Results\\AM251_P3\\md_ref.gro",
+    "gro_atoms": 61686,
+    "groups": {
+      "System": {
+        "n": 4625,
+        "min": 1,
+        "max": 4625
+      },
+      "Protein": {
+        "n": 4574,
+        "min": 1,
+        "max": 4574
+      },
+      "Protein-H": {
+        "n": 2268,
+        "min": 1,
+        "max": 4574
+      },
+      "C-alpha": {
+        "n": 280,
+        "min": 5,
+        "max": 4561
+      },
+      "Backbone": {
+        "n": 840,
+        "min": 1,
+        "max": 4572
+      },
+      "MainChain": {
+        "n": 1119,
+        "min": 1,
+        "max": 4572
+      },
+      "MainChain+Cb": {
+        "n": 1388,
+        "min": 1,
+        "max": 4572
+      },
+      "MainChain+H": {
+        "n": 1387,
+        "min": 1,
+        "max": 4572
+      },
+      "SideChain": {
+        "n": 3187,
+        "min": 2,
+        "max": 4574
+      },
+      "SideChain-H": {
+        "n": 1149,
+        "min": 7,
+        "max": 4574
+      },
+      "Prot-Masses": {
+        "n": 4574,
+        "min": 1,
+        "max": 4574
+      },
+      "non-Protein": {
+        "n": 51,
+        "min": 4575,
+        "max": 4625
+      },
+      "Other": {
+        "n": 51,
+        "min": 4575,
+        "max": 4625
+      },
+      "UNL": {
+        "n": 51,
+        "min": 4575,
+        "max": 4625
+      }
+    },
+    "UNL_indices_in_full_gro": {
+      "POPC": 51
+    }
+  },
+  {
+    "system": "CHEMBL432162_Interface",
+    "ndx": "G:\\My Drive\\Major Project\\Analysis_Results\\CHEMBL432162_Interface\\complex.ndx",
+    "gro": "G:\\My Drive\\Major Project\\Analysis_Results\\CHEMBL432162_Interface\\md_ref.gro",
+    "gro_atoms": 225092,
+    "groups": {
+      "System": {
+        "n": 8191,
+        "min": 1,
+        "max": 8191
+      },
+      "Protein": {
+        "n": 8139,
+        "min": 1,
+        "max": 8139
+      },
+      "Protein-H": {
+        "n": 4039,
+        "min": 1,
+        "max": 8139
+      },
+      "C-alpha": {
+        "n": 493,
+        "min": 5,
+        "max": 8126
+      },
+      "Backbone": {
+        "n": 1479,
+        "min": 1,
+        "max": 8137
+      },
+      "MainChain": {
+        "n": 1970,
+        "min": 1,
+        "max": 8137
+      },
+      "MainChain+Cb": {
+        "n": 2446,
+        "min": 1,
+        "max": 8137
+      },
+      "MainChain+H": {
+        "n": 2447,
+        "min": 1,
+        "max": 8137
+      },
+      "SideChain": {
+        "n": 5692,
+        "min": 2,
+        "max": 8139
+      },
+      "SideChain-H": {
+        "n": 2069,
+        "min": 7,
+        "max": 8139
+      },
+      "Prot-Masses": {
+        "n": 8139,
+        "min": 1,
+        "max": 8139
+      },
+      "non-Protein": {
+        "n": 52,
+        "min": 8140,
+        "max": 8191
+      },
+      "Other": {
+        "n": 52,
+        "min": 8140,
+        "max": 8191
+      },
+      "UNL": {
+        "n": 52,
+        "min": 8140,
+        "max": 8191
+      }
+    },
+    "UNL_indices_in_full_gro": {
+      "POPC": 52
+    }
+  },
+  {
+    "system": "compound_11569386_3d_P0",
+    "ndx": "G:\\My Drive\\Major Project\\Analysis_Results\\compound_11569386_3d_P0\\complex.ndx",
+    "gro": "G:\\My Drive\\Major Project\\Analysis_Results\\compound_11569386_3d_P0\\md_ref.gro",
+    "gro_atoms": 63223,
+    "groups": {
+      "System": {
+        "n": 4626,
+        "min": 1,
+        "max": 4626
+      },
+      "Protein": {
+        "n": 4574,
+        "min": 1,
+        "max": 4574
+      },
+      "Protein-H": {
+        "n": 2268,
+        "min": 1,
+        "max": 4574
+      },
+      "C-alpha": {
+        "n": 280,
+        "min": 5,
+        "max": 4561
+      },
+      "Backbone": {
+        "n": 840,
+        "min": 1,
+        "max": 4572
+      },
+      "MainChain": {
+        "n": 1119,
+        "min": 1,
+        "max": 4572
+      },
+      "MainChain+Cb": {
+        "n": 1388,
+        "min": 1,
+        "max": 4572
+      },
+      "MainChain+H": {
+        "n": 1387,
+        "min": 1,
+        "max": 4572
+      },
+      "SideChain": {
+        "n": 3187,
+        "min": 2,
+        "max": 4574
+      },
+      "SideChain-H": {
+        "n": 1149,
+        "min": 7,
+        "max": 4574
+      },
+      "Prot-Masses": {
+        "n": 4574,
+        "min": 1,
+        "max": 4574
+      },
+      "non-Protein": {
+        "n": 52,
+        "min": 4575,
+        "max": 4626
+      },
+      "Other": {
+        "n": 52,
+        "min": 4575,
+        "max": 4626
+      },
+      "UNL": {
+        "n": 52,
+        "min": 4575,
+        "max": 4626
+      }
+    },
+    "UNL_indices_in_full_gro": {
+      "POPC": 52
+    }
+  },
+  {
+    "system": "compound_121547889_Interface",
+    "ndx": "G:\\My Drive\\Major Project\\Analysis_Results\\compound_121547889_Interface\\complex.ndx",
+    "gro": "G:\\My Drive\\Major Project\\Analysis_Results\\compound_121547889_Interface\\md_ref.gro",
+    "gro_atoms": 225185,
+    "groups": {
+      "System": {
+        "n": 8194,
+        "min": 1,
+        "max": 8194
+      },
+      "Protein": {
+        "n": 8139,
+        "min": 1,
+        "max": 8139
+      },
+      "Protein-H": {
+        "n": 4039,
+        "min": 1,
+        "max": 8139
+      },
+      "C-alpha": {
+        "n": 493,
+        "min": 5,
+        "max": 8126
+      },
+      "Backbone": {
+        "n": 1479,
+        "min": 1,
+        "max": 8137
+      },
+      "MainChain": {
+        "n": 1970,
+        "min": 1,
+        "max": 8137
+      },
+      "MainChain+Cb": {
+        "n": 2446,
+        "min": 1,
+        "max": 8137
+      },
+      "MainChain+H": {
+        "n": 2447,
+        "min": 1,
+        "max": 8137
+      },
+      "SideChain": {
+        "n": 5692,
+        "min": 2,
+        "max": 8139
+      },
+      "SideChain-H": {
+        "n": 2069,
+        "min": 7,
+        "max": 8139
+      },
+      "Prot-Masses": {
+        "n": 8139,
+        "min": 1,
+        "max": 8139
+      },
+      "non-Protein": {
+        "n": 55,
+        "min": 8140,
+        "max": 8194
+      },
+      "Other": {
+        "n": 55,
+        "min": 8140,
+        "max": 8194
+      },
+      "UNL": {
+        "n": 55,
+        "min": 8140,
+        "max": 8194
+      }
+    },
+    "UNL_indices_in_full_gro": {
+      "POPC": 55
+    }
+  },
+  {
+    "system": "compound_2961621_3d_P3",
+    "ndx": "G:\\My Drive\\Major Project\\Analysis_Results\\compound_2961621_3d_P3\\complex.ndx",
+    "gro": "G:\\My Drive\\Major Project\\Analysis_Results\\compound_2961621_3d_P3\\md_ref.gro",
+    "gro_atoms": 62379,
+    "groups": {
+      "System": {
+        "n": 4620,
+        "min": 1,
+        "max": 4620
+      },
+      "Protein": {
+        "n": 4574,
+        "min": 1,
+        "max": 4574
+      },
+      "Protein-H": {
+        "n": 2268,
+        "min": 1,
+        "max": 4574
+      },
+      "C-alpha": {
+        "n": 280,
+        "min": 5,
+        "max": 4561
+      },
+      "Backbone": {
+        "n": 840,
+        "min": 1,
+        "max": 4572
+      },
+      "MainChain": {
+        "n": 1119,
+        "min": 1,
+        "max": 4572
+      },
+      "MainChain+Cb": {
+        "n": 1388,
+        "min": 1,
+        "max": 4572
+      },
+      "MainChain+H": {
+        "n": 1387,
+        "min": 1,
+        "max": 4572
+      },
+      "SideChain": {
+        "n": 3187,
+        "min": 2,
+        "max": 4574
+      },
+      "SideChain-H": {
+        "n": 1149,
+        "min": 7,
+        "max": 4574
+      },
+      "Prot-Masses": {
+        "n": 4574,
+        "min": 1,
+        "max": 4574
+      },
+      "non-Protein": {
+        "n": 46,
+        "min": 4575,
+        "max": 4620
+      },
+      "Other": {
+        "n": 46,
+        "min": 4575,
+        "max": 4620
+      },
+      "UNL": {
+        "n": 46,
+        "min": 4575,
+        "max": 4620
+      }
+    },
+    "UNL_indices_in_full_gro": {
+      "POPC": 46
+    }
+  },
+  {
+    "system": "compound_3992081_3d_P3",
+    "ndx": "G:\\My Drive\\Major Project\\Analysis_Results\\compound_3992081_3d_P3\\complex.ndx",
+    "gro": "G:\\My Drive\\Major Project\\Analysis_Results\\compound_3992081_3d_P3\\md_ref.gro",
+    "gro_atoms": 62382,
+    "groups": {
+      "System": {
+        "n": 4617,
+        "min": 1,
+        "max": 4617
+      },
+      "Protein": {
+        "n": 4574,
+        "min": 1,
+        "max": 4574
+      },
+      "Protein-H": {
+        "n": 2268,
+        "min": 1,
+        "max": 4574
+      },
+      "C-alpha": {
+        "n": 280,
+        "min": 5,
+        "max": 4561
+      },
+      "Backbone": {
+        "n": 840,
+        "min": 1,
+        "max": 4572
+      },
+      "MainChain": {
+        "n": 1119,
+        "min": 1,
+        "max": 4572
+      },
+      "MainChain+Cb": {
+        "n": 1388,
+        "min": 1,
+        "max": 4572
+      },
+      "MainChain+H": {
+        "n": 1387,
+        "min": 1,
+        "max": 4572
+      },
+      "SideChain": {
+        "n": 3187,
+        "min": 2,
+        "max": 4574
+      },
+      "SideChain-H": {
+        "n": 1149,
+        "min": 7,
+        "max": 4574
+      },
+      "Prot-Masses": {
+        "n": 4574,
+        "min": 1,
+        "max": 4574
+      },
+      "non-Protein": {
+        "n": 43,
+        "min": 4575,
+        "max": 4617
+      },
+      "Other": {
+        "n": 43,
+        "min": 4575,
+        "max": 4617
+      },
+      "UNL": {
+        "n": 43,
+        "min": 4575,
+        "max": 4617
+      }
+    },
+    "UNL_indices_in_full_gro": {
+      "POPC": 43
+    }
+  },
+  {
+    "system": "compound_45803381_3d_P3",
+    "ndx": "G:\\My Drive\\Major Project\\Analysis_Results\\compound_45803381_3d_P3\\complex.ndx",
+    "gro": "G:\\My Drive\\Major Project\\Analysis_Results\\compound_45803381_3d_P3\\md_ref.gro",
+    "gro_atoms": 62430,
+    "groups": {
+      "System": {
+        "n": 4617,
+        "min": 1,
+        "max": 4617
+      },
+      "Protein": {
+        "n": 4574,
+        "min": 1,
+        "max": 4574
+      },
+      "Protein-H": {
+        "n": 2268,
+        "min": 1,
+        "max": 4574
+      },
+      "C-alpha": {
+        "n": 280,
+        "min": 5,
+        "max": 4561
+      },
+      "Backbone": {
+        "n": 840,
+        "min": 1,
+        "max": 4572
+      },
+      "MainChain": {
+        "n": 1119,
+        "min": 1,
+        "max": 4572
+      },
+      "MainChain+Cb": {
+        "n": 1388,
+        "min": 1,
+        "max": 4572
+      },
+      "MainChain+H": {
+        "n": 1387,
+        "min": 1,
+        "max": 4572
+      },
+      "SideChain": {
+        "n": 3187,
+        "min": 2,
+        "max": 4574
+      },
+      "SideChain-H": {
+        "n": 1149,
+        "min": 7,
+        "max": 4574
+      },
+      "Prot-Masses": {
+        "n": 4574,
+        "min": 1,
+        "max": 4574
+      },
+      "non-Protein": {
+        "n": 43,
+        "min": 4575,
+        "max": 4617
+      },
+      "Other": {
+        "n": 43,
+        "min": 4575,
+        "max": 4617
+      },
+      "UNL": {
+        "n": 43,
+        "min": 4575,
+        "max": 4617
+      }
+    },
+    "UNL_indices_in_full_gro": {
+      "POPC": 43
+    }
+  },
+  {
+    "system": "compound_5505049_3d_P0",
+    "ndx": "G:\\My Drive\\Major Project\\Analysis_Results\\compound_5505049_3d_P0\\complex.ndx",
+    "gro": "G:\\My Drive\\Major Project\\Analysis_Results\\compound_5505049_3d_P0\\md_ref.gro",
+    "gro_atoms": 63249,
+    "groups": {
+      "System": {
+        "n": 4628,
+        "min": 1,
+        "max": 4628
+      },
+      "Protein": {
+        "n": 4574,
+        "min": 1,
+        "max": 4574
+      },
+      "Protein-H": {
+        "n": 2268,
+        "min": 1,
+        "max": 4574
+      },
+      "C-alpha": {
+        "n": 280,
+        "min": 5,
+        "max": 4561
+      },
+      "Backbone": {
+        "n": 840,
+        "min": 1,
+        "max": 4572
+      },
+      "MainChain": {
+        "n": 1119,
+        "min": 1,
+        "max": 4572
+      },
+      "MainChain+Cb": {
+        "n": 1388,
+        "min": 1,
+        "max": 4572
+      },
+      "MainChain+H": {
+        "n": 1387,
+        "min": 1,
+        "max": 4572
+      },
+      "SideChain": {
+        "n": 3187,
+        "min": 2,
+        "max": 4574
+      },
+      "SideChain-H": {
+        "n": 1149,
+        "min": 7,
+        "max": 4574
+      },
+      "Prot-Masses": {
+        "n": 4574,
+        "min": 1,
+        "max": 4574
+      },
+      "non-Protein": {
+        "n": 54,
+        "min": 4575,
+        "max": 4628
+      },
+      "Other": {
+        "n": 54,
+        "min": 4575,
+        "max": 4628
+      },
+      "UNL": {
+        "n": 54,
+        "min": 4575,
+        "max": 4628
+      }
+    },
+    "UNL_indices_in_full_gro": {
+      "POPC": 54
+    }
+  },
+  {
+    "system": "compound_76358219_3d_P0",
+    "ndx": "G:\\My Drive\\Major Project\\Analysis_Results\\compound_76358219_3d_P0\\complex.ndx",
+    "gro": "G:\\My Drive\\Major Project\\Analysis_Results\\compound_76358219_3d_P0\\md_ref.gro",
+    "gro_atoms": 62328,
+    "groups": {
+      "System": {
+        "n": 4619,
+        "min": 1,
+        "max": 4619
+      },
+      "Protein": {
+        "n": 4574,
+        "min": 1,
+        "max": 4574
+      },
+      "Protein-H": {
+        "n": 2268,
+        "min": 1,
+        "max": 4574
+      },
+      "C-alpha": {
+        "n": 280,
+        "min": 5,
+        "max": 4561
+      },
+      "Backbone": {
+        "n": 840,
+        "min": 1,
+        "max": 4572
+      },
+      "MainChain": {
+        "n": 1119,
+        "min": 1,
+        "max": 4572
+      },
+      "MainChain+Cb": {
+        "n": 1388,
+        "min": 1,
+        "max": 4572
+      },
+      "MainChain+H": {
+        "n": 1387,
+        "min": 1,
+        "max": 4572
+      },
+      "SideChain": {
+        "n": 3187,
+        "min": 2,
+        "max": 4574
+      },
+      "SideChain-H": {
+        "n": 1149,
+        "min": 7,
+        "max": 4574
+      },
+      "Prot-Masses": {
+        "n": 4574,
+        "min": 1,
+        "max": 4574
+      },
+      "non-Protein": {
+        "n": 45,
+        "min": 4575,
+        "max": 4619
+      },
+      "Other": {
+        "n": 45,
+        "min": 4575,
+        "max": 4619
+      },
+      "UNL": {
+        "n": 45,
+        "min": 4575,
+        "max": 4619
+      }
+    },
+    "UNL_indices_in_full_gro": {
+      "POPC": 45
+    }
+  },
+  {
+    "system": "compound_92261630_Interface",
+    "ndx": "G:\\My Drive\\Major Project\\Analysis_Results\\compound_92261630_Interface\\complex.ndx",
+    "gro": "G:\\My Drive\\Major Project\\Analysis_Results\\compound_92261630_Interface\\md_ref.gro",
+    "gro_atoms": 224979,
+    "groups": {
+      "System": {
+        "n": 8186,
+        "min": 1,
+        "max": 8186
+      },
+      "Protein": {
+        "n": 8139,
+        "min": 1,
+        "max": 8139
+      },
+      "Protein-H": {
+        "n": 4039,
+        "min": 1,
+        "max": 8139
+      },
+      "C-alpha": {
+        "n": 493,
+        "min": 5,
+        "max": 8126
+      },
+      "Backbone": {
+        "n": 1479,
+        "min": 1,
+        "max": 8137
+      },
+      "MainChain": {
+        "n": 1970,
+        "min": 1,
+        "max": 8137
+      },
+      "MainChain+Cb": {
+        "n": 2446,
+        "min": 1,
+        "max": 8137
+      },
+      "MainChain+H": {
+        "n": 2447,
+        "min": 1,
+        "max": 8137
+      },
+      "SideChain": {
+        "n": 5692,
+        "min": 2,
+        "max": 8139
+      },
+      "SideChain-H": {
+        "n": 2069,
+        "min": 7,
+        "max": 8139
+      },
+      "Prot-Masses": {
+        "n": 8139,
+        "min": 1,
+        "max": 8139
+      },
+      "non-Protein": {
+        "n": 47,
+        "min": 8140,
+        "max": 8186
+      },
+      "Other": {
+        "n": 47,
+        "min": 8140,
+        "max": 8186
+      },
+      "UNL": {
+        "n": 47,
+        "min": 8140,
+        "max": 8186
+      }
+    },
+    "UNL_indices_in_full_gro": {
+      "POPC": 47
+    }
+  }
+]

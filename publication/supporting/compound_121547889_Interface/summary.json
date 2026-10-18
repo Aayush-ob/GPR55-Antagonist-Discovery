@@ -1,0 +1,302 @@
+{
+  "system": "compound_121547889_Interface",
+  "frames": 1001,
+  "start_ns": 0.0,
+  "end_ns": 100.0,
+  "atom_count": 8194,
+  "ligand_atoms": 55,
+  "ligand_heavy_atoms": 28,
+  "receptor_ca_atoms": 280,
+  "receptor_chain_id": "B",
+  "initial_pocket_defined": false,
+  "initial_pocket_residues": [],
+  "metrics": {
+    "minimum_all_atoms_nm": {
+      "mean": 1.67532332258579,
+      "sd": 1.3251877579391353,
+      "min": 0.15977744149605924,
+      "max": 5.32867294341637,
+      "final": 2.114669335519457
+    },
+    "minimum_heavy_atoms_nm": {
+      "mean": 1.7978313424871646,
+      "sd": 1.3411691974250444,
+      "min": 0.2624860962885922,
+      "max": 5.429832132812052,
+      "final": 2.2278924282663586
+    },
+    "minimum_receptor_heavy_nm": {
+      "mean": 2.490390556270355,
+      "sd": 1.4404658457655202,
+      "min": 0.2624860962885922,
+      "max": 6.046737687786342,
+      "final": 2.2278924282663586
+    },
+    "atom_pairs_lt_0p6nm": {
+      "mean": 172.97602397602398,
+      "sd": 329.6189761293719,
+      "min": 0.0,
+      "max": 1251.0,
+      "final": 0.0
+    },
+    "atom_pairs_lt_0p35nm": {
+      "mean": 11.977022977022976,
+      "sd": 23.707392761087657,
+      "min": 0.0,
+      "max": 100.0,
+      "final": 0.0
+    },
+    "contacted_protein_residues_lt_0p6nm": {
+      "mean": 1.976023976023976,
+      "sd": 3.6847557009148617,
+      "min": 0.0,
+      "max": 16.0,
+      "final": 0.0
+    },
+    "initial_pocket_heavy_pairs_lt_0p6nm": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "final": 0.0
+    },
+    "hydrogen_bonds": {
+      "mean": 0.06393606393606394,
+      "sd": 0.26440138408883546,
+      "min": 0.0,
+      "max": 2.0,
+      "final": 0.0
+    },
+    "receptor_fitted_ligand_heavy_rmsd_nm": {
+      "mean": 6.6472393084477375,
+      "sd": 2.089945899803915,
+      "min": 1.3112054375596927e-07,
+      "max": 13.118513107299805,
+      "final": 8.83321762084961
+    },
+    "ligand_centroid_displacement_nm": {
+      "mean": 6.6054445981205285,
+      "sd": 2.105297579057487,
+      "min": 0.0,
+      "max": 13.086851119995117,
+      "final": 8.813438415527344
+    }
+  },
+  "loss_of_initial_pocket_contacts_ge_1ns": [],
+  "hydrogen_bond_chemistry": {
+    "ligand_donors": [
+      8143
+    ],
+    "ligand_acceptors": [
+      8139,
+      8140,
+      8141,
+      8144
+    ],
+    "protein_donors": 730,
+    "protein_acceptors": 712,
+    "graph_mappings": 1,
+    "sdf": "E:\\Thesis\\_PUBLICATION_PACKAGE\\submission\\ligand_inputs\\compound_121547889_3d.sdf"
+  },
+  "hydrogen_bond_definition": "Bonded donor-H (typed ligand donors; protein N/O/S with H); chemically typed ligand acceptors, protein oxygen and unprotonated histidine N; D-A<0.35 nm, H-A<0.25 nm, D-H-A>150 degrees; intermolecular only; PBC applied",
+  "hydrogen_bond_occupancies": [
+    {
+      "donor_index": 8143,
+      "hydrogen_index": 8189,
+      "acceptor_index": 4733,
+      "donor": "UNL2118:Z:N1",
+      "acceptor": "GLN85:B:OE1",
+      "occupancy_fraction": 0.000999000999000999
+    },
+    {
+      "donor_index": 8143,
+      "hydrogen_index": 8189,
+      "acceptor_index": 1852,
+      "donor": "UNL2118:Z:N1",
+      "acceptor": "ASN130:A:OD1",
+      "occupancy_fraction": 0.003996003996003996
+    },
+    {
+      "donor_index": 8143,
+      "hydrogen_index": 8189,
+      "acceptor_index": 6024,
+      "donor": "UNL2118:Z:N1",
+      "acceptor": "GLU164:B:OE1",
+      "occupancy_fraction": 0.000999000999000999
+    },
+    {
+      "donor_index": 4767,
+      "hydrogen_index": 4768,
+      "acceptor_index": 8139,
+      "donor": "GLN87:B:NE2",
+      "acceptor": "UNL2118:Z:O",
+      "occupancy_fraction": 0.000999000999000999
+    },
+    {
+      "donor_index": 4767,
+      "hydrogen_index": 4768,
+      "acceptor_index": 8141,
+      "donor": "GLN87:B:NE2",
+      "acceptor": "UNL2118:Z:O2",
+      "occupancy_fraction": 0.004995004995004995
+    },
+    {
+      "donor_index": 4767,
+      "hydrogen_index": 4769,
+      "acceptor_index": 8144,
+      "donor": "GLN87:B:NE2",
+      "acceptor": "UNL2118:Z:N2",
+      "occupancy_fraction": 0.000999000999000999
+    },
+    {
+      "donor_index": 2843,
+      "hydrogen_index": 2844,
+      "acceptor_index": 8140,
+      "donor": "ARG188:A:NE",
+      "acceptor": "UNL2118:Z:O1",
+      "occupancy_fraction": 0.000999000999000999
+    },
+    {
+      "donor_index": 2849,
+      "hydrogen_index": 2851,
+      "acceptor_index": 8139,
+      "donor": "ARG188:A:NH2",
+      "acceptor": "UNL2118:Z:O",
+      "occupancy_fraction": 0.000999000999000999
+    },
+    {
+      "donor_index": 1180,
+      "hydrogen_index": 1182,
+      "acceptor_index": 8140,
+      "donor": "GLN89:A:NE2",
+      "acceptor": "UNL2118:Z:O1",
+      "occupancy_fraction": 0.000999000999000999
+    },
+    {
+      "donor_index": 7386,
+      "hydrogen_index": 7387,
+      "acceptor_index": 8140,
+      "donor": "GLN249:B:NE2",
+      "acceptor": "UNL2118:Z:O1",
+      "occupancy_fraction": 0.000999000999000999
+    },
+    {
+      "donor_index": 7626,
+      "hydrogen_index": 7627,
+      "acceptor_index": 8141,
+      "donor": "LYS263:B:NZ",
+      "acceptor": "UNL2118:Z:O2",
+      "occupancy_fraction": 0.000999000999000999
+    },
+    {
+      "donor_index": 7644,
+      "hydrogen_index": 7645,
+      "acceptor_index": 8144,
+      "donor": "GLN264:B:NE2",
+      "acceptor": "UNL2118:Z:N2",
+      "occupancy_fraction": 0.002997002997002997
+    },
+    {
+      "donor_index": 7644,
+      "hydrogen_index": 7646,
+      "acceptor_index": 8144,
+      "donor": "GLN264:B:NE2",
+      "acceptor": "UNL2118:Z:N2",
+      "occupancy_fraction": 0.000999000999000999
+    },
+    {
+      "donor_index": 3592,
+      "hydrogen_index": 3593,
+      "acceptor_index": 8144,
+      "donor": "ASN16:B:ND2",
+      "acceptor": "UNL2118:Z:N2",
+      "occupancy_fraction": 0.003996003996003996
+    },
+    {
+      "donor_index": 1627,
+      "hydrogen_index": 1628,
+      "acceptor_index": 8141,
+      "donor": "ASN116:A:ND2",
+      "acceptor": "UNL2118:Z:O2",
+      "occupancy_fraction": 0.000999000999000999
+    },
+    {
+      "donor_index": 1743,
+      "hydrogen_index": 1744,
+      "acceptor_index": 8144,
+      "donor": "ASN123:A:ND2",
+      "acceptor": "UNL2118:Z:N2",
+      "occupancy_fraction": 0.002997002997002997
+    },
+    {
+      "donor_index": 1743,
+      "hydrogen_index": 1744,
+      "acceptor_index": 8141,
+      "donor": "ASN123:A:ND2",
+      "acceptor": "UNL2118:Z:O2",
+      "occupancy_fraction": 0.003996003996003996
+    },
+    {
+      "donor_index": 1853,
+      "hydrogen_index": 1855,
+      "acceptor_index": 8144,
+      "donor": "ASN130:A:ND2",
+      "acceptor": "UNL2118:Z:N2",
+      "occupancy_fraction": 0.000999000999000999
+    },
+    {
+      "donor_index": 6013,
+      "hydrogen_index": 6014,
+      "acceptor_index": 8140,
+      "donor": "GLU164:B:N",
+      "acceptor": "UNL2118:Z:O1",
+      "occupancy_fraction": 0.01998001998001998
+    },
+    {
+      "donor_index": 6044,
+      "hydrogen_index": 6045,
+      "acceptor_index": 8140,
+      "donor": "LYS165:B:NZ",
+      "acceptor": "UNL2118:Z:O1",
+      "occupancy_fraction": 0.001998001998001998
+    },
+    {
+      "donor_index": 6044,
+      "hydrogen_index": 6045,
+      "acceptor_index": 8141,
+      "donor": "LYS165:B:NZ",
+      "acceptor": "UNL2118:Z:O2",
+      "occupancy_fraction": 0.000999000999000999
+    },
+    {
+      "donor_index": 6044,
+      "hydrogen_index": 6046,
+      "acceptor_index": 8140,
+      "donor": "LYS165:B:NZ",
+      "acceptor": "UNL2118:Z:O1",
+      "occupancy_fraction": 0.000999000999000999
+    },
+    {
+      "donor_index": 6044,
+      "hydrogen_index": 6046,
+      "acceptor_index": 8141,
+      "donor": "LYS165:B:NZ",
+      "acceptor": "UNL2118:Z:O2",
+      "occupancy_fraction": 0.001998001998001998
+    },
+    {
+      "donor_index": 6044,
+      "hydrogen_index": 6047,
+      "acceptor_index": 8140,
+      "donor": "LYS165:B:NZ",
+      "acceptor": "UNL2118:Z:O1",
+      "occupancy_fraction": 0.002997002997002997
+    }
+  ],
+  "input_sha256": {
+    "COM.prmtop": "da564cbd2e24f11cb8b38bb2e8df432208481386893d8b2461d99ce62a863838",
+    "complex_ref.pdb": "0b4e676485e60829f0789adae15a910e3ee466652d781a6c4fa7e84aa34ebd83",
+    "complex.xtc": "1f084276919ccf077824686c099eedd2f748dab956df0701aebda9d6704b414c"
+  },
+  "elapsed_seconds": 164.75113439559937
+}

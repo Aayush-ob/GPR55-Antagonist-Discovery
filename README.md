@@ -1,130 +1,54 @@
-# GPR55 Antagonist Discovery
+# GPR55 computational screening and molecular dynamics
 
-> **End-to-end structure-based discovery of novel GPR55 antagonists with anticancer potential** — high-throughput virtual screening → ADMET → all-atom molecular dynamics → MM-PBSA binding free energy → DFT.
+Research files accompanying **Structure-Based Virtual Screening and Molecular Dynamics Reprioritisation of Candidate GPR55 Ligands at Three Receptor Sites**, by Ayush Kumar Dewangan.
 
-[![Status](https://img.shields.io/badge/Project-Complete%20(thesis%20defended)-success)]()
-[![Manuscript](https://img.shields.io/badge/Manuscript-In%20Preparation-orange)]()
-[![Target](https://img.shields.io/badge/Target-GPR55%20(PDB%209IYA)-blue)](docs/GPR55_INTRODUCTION.md)
-[![MD](https://img.shields.io/badge/MD-100ns%20%C3%97%2012%20(~1.2%20%C2%B5s)-informational)]()
-[![License](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
+This manuscript is derived from the author's thesis and existing project data. The publication package revises the writing, corrects selected analyses and reports limitations explicitly. No new molecular dynamics simulations were run for that revision. **The thesis document is not included.**
 
----
+## Start here
 
-## 🎯 Overview
+| Content | Location |
+|---|---|
+| Current manuscript | [Word](publication/GPR55_Manuscript_Final.docx) · [linked Markdown](publication/GPR55_Manuscript_Final.md) |
+| Figure numbering and captions | [Figure index](publication/Figure_Index.md) · [caption document](publication/Figure_Captions.docx) |
+| Supplementary information | [Word](publication/Supplementary_Information.docx) · [Markdown](publication/Supplementary_Information.md) |
+| Corrected per-frame data | [Twelve systems](data/derived/) |
+| Reproduction instructions | [Reproducibility guide](docs/REPRODUCIBILITY.md) |
+| Interpretation and limitations | [Scientific status](docs/SCIENTIFIC_STATUS.md) |
+| Editorial changes | [Proofreading report](publication/Proofreading_Report.md) |
+| Historical scripts and outputs | [Original project archive](archive/README.md) |
 
-This project discovers novel antagonists of **GPR55** (G-protein-coupled receptor 55), an atypical cannabinoid receptor overexpressed in aggressive cancers and signalling through the pro-oncogenic **Gα12/13** pathway. Using the 2025 cryo-EM structure (**PDB 9IYA**, 3.04 Å), a complete computational pipeline was run from a 10,940-compound library down to MD- and free-energy-validated lead candidates across **three distinct binding sites**.
+The repository is a research record accompanying an unpublished manuscript. It does not demonstrate ligand binding, GPR55 antagonism or anticancer efficacy. The historical repository name is retained for continuity.
 
-**This is the full project**, taken from virtual screening through dynamics and quantum-chemical validation. The work was completed and **defended as a final-year thesis**; a manuscript is in preparation.
+## Main findings
 
-### Highlights
-- **10,940** drug-like compounds screened across **3 binding sites** (orthosteric, allosteric, protein–protein interface)
-- **100 ns molecular dynamics on 12 complexes (~1.2 µs aggregate)** in an explicit POPC membrane
-- **MM-PBSA binding free energies** that re-ranked the docking hits and validated the leads
-- **DFT (HOMO-LUMO / MEP)** electronic characterisation of the top compounds
-- A novel allosteric hit that **outperforms the reference antagonist AM251** at its site
+| Region | Endpoint MM/GBSA comparison in kcal/mol | Interpretation |
+|---|---|---|
+| P0 orthosteric | AM251 −35.06 ± 4.33; compound 11569386 −26.30 ± 1.94 | AM251 is more favourable by 8.76 under this model. |
+| P3 proposed extracellular region | Compound 2961621 −7.42 ± 2.42; AM251 −6.72 ± 2.40 | The 0.70 difference does not establish superiority. |
+| PPI intracellular interface | AM251 −13.03 ± 2.14; CHEMBL432162 −3.79 ± 4.94 | Selected interface candidates are not favoured over the reference placement. |
 
----
+Values are endpoint estimates, with reported frame-level standard deviations. Twelve retained systems cover 100 ns each. Corrected analysis identifies six systems without an initial protein–ligand heavy-atom contact below 0.6 nm. That preparation issue limits intended-site comparisons.
 
-## 🔬 Pipeline
+The structure used is AM251-bound **PDB 8ZX5**, with engineered miniGα13. The deposited resolution is 3.03 Å; the primary publication describes the AM251 reconstruction at 3.19 Å. AM251 is a structural reference and is reported to activate GPR55 in the cited structural study's tested conditions. The manuscript avoids calling it a demonstrated antagonist in these simulations.
 
-| Stage | Input | Method | Output |
-|-------|-------|--------|--------|
-| Pre-filter | 35,000+ | Lipinski Rule of Five | 10,940 drug-like |
-| Stage 1 (HTVS) | 10,940 | AutoDock Vina, exhaustiveness 8 | ~750/site advanced |
-| Stage 2 (precision) | ~750/site | AutoDock Vina, exhaustiveness 64, 15 modes | 373 validated hits |
-| Selection | 373 | Top 25/site → ADMET filter | **9 candidates (3/site) + AM251** |
-| Topology | 10 ligands | ACPYPE — GAFF2 + AM1-BCC | GROMACS-ready |
-| Membrane build | — | CHARMM-GUI + OPM, POPC bilayer, CHARMM36m | 12 systems (~62k–225k atoms) |
-| **MD** | 12 systems | **GROMACS, 100 ns production each (~1.2 µs total)** | trajectories |
-| **Free energy** | 12 trajectories | **gmx_MMPBSA (MM-GBSA, 51 frames)** | ΔG_bind ranking |
-| **DFT** | 4 leads | **ORCA, B3LYP/6-31G\*** | HOMO-LUMO, MEP, reactivity |
+## Repository layout
 
----
-
-## 🧬 Target Sites
-
-| Site | Location | Mechanism | Best Docking ΔG | AM251 |
-|------|----------|-----------|-----------------|-------|
-| **P0** | Orthosteric (TM core) | Competitive antagonism | **−12.3 kcal/mol** | −9.46 |
-| **P3** | Allosteric (ECL region) | Non-competitive modulation | −8.5 kcal/mol | −7.70 |
-| **Interface** | GPR55–Gα12/13 contact | PPI / signal-coupling block | −9.6 kcal/mol | −6.27 |
-
----
-
-## 🏆 Validated Results (MD + MM-PBSA, 100 ns)
-
-Binding free energies (ΔG_bind, kcal/mol) from `gmx_MMPBSA` over 51 frames of each 100 ns trajectory. **Note how dynamics re-rank the static docking hits** — the central scientific takeaway.
-
-**Orthosteric (P0)**
-| Compound | ΔG_bind | ± SD | Note |
-|----------|---------|------|------|
-| AM251 (control) | −35.06 | 4.33 | reference antagonist |
-| **compound_11569386** | **−26.30** | 1.94 | **strongest novel binder (all sites)** |
-| compound_76358219 | −17.19 | 2.52 | strong binder |
-
-**Allosteric (P3)**
-| Compound | ΔG_bind | ± SD | Note |
-|----------|---------|------|------|
-| **compound_2961621** | **−7.42** | 2.42 | **top allosteric — beats AM251 (−6.72)** |
-| AM251 (control) | −6.72 | 2.40 | reference |
-
-**Interface (PPI)**
-| Compound | ΔG_bind | ± SD | Note |
-|----------|---------|------|------|
-| AM251 (control) | −13.03 | 2.14 | reference |
-| CHEMBL432162 | −3.79 | 4.94 | moderate binder |
-
-> **Key insight:** several top *docking* hits collapsed under MD (e.g. the best-docking P3 compound became a non-binder by MM-PBSA), while a lower-ranked compound emerged as the true allosteric lead. Static docking scores are hypotheses; dynamics and free-energy calculations are the validation.
-
----
-
-## ⚛️ DFT Analysis
-
-The four MD-validated leads (AM251, compound_11569386, compound_76358219, compound_2961621) underwent **DFT geometry optimisation and frontier-orbital analysis** (ORCA, B3LYP/6-31G\*): HOMO-LUMO gaps, derived global reactivity descriptors (hardness, softness, electrophilicity), and molecular electrostatic potential (MEP) surfaces — benchmarking each novel hit's electronic character against the AM251 control.
-
----
-
-## 📊 Figures
-
-The full set of analysis figures is in [`figures/`](figures/). Highlights (shown full-width for clarity):
-
-**The three target binding sites — orthosteric (P0), allosteric (P3), and the GPR55–Gα12/13 interface**
-
-<p align="center"><img src="figures/Figure_2_Binding_Sites.png" width="92%" alt="GPR55 binding sites"></p>
-
-**Backbone + ligand RMSD over 100 ns (all 12 systems)**
-
-<p align="center"><img src="figures/Figure_5_Backbone_RMSD.png" width="100%" alt="100 ns backbone and ligand RMSD"></p>
-
-**DFT — molecular electrostatic potential (MEP) surfaces of the validated leads**
-
-<p align="center"><img src="figures/Figure_15_MEP_Surfaces.png" width="92%" alt="MEP surfaces of lead compounds"></p>
-
-Also in `figures/`: RMSF, radius of gyration, SASA, hydrogen bonds, contacts, minimum distance, conformational snapshots, DCCM, free-energy landscape (FEL), PLIP interaction maps, and HOMO-LUMO orbitals.
-
----
-
-## 🛠️ Stack
-
-`AutoDock Vina` · `RDKit` · `ACPYPE / AmberTools (GAFF2, AM1-BCC)` · `CHARMM-GUI + OPM` · `GROMACS (CHARMM36m, POPC, TIP3P)` · `gmx_MMPBSA` · `ORCA (DFT)` · `MDAnalysis / PLIP` · `PyMOL` · Python · run on local GPU + Kaggle (T4) + Google Cloud.
-
-## 📁 Repository
-
-```
-docs/          introduction, methodology, results, references, target coordinates
-config/        docking grid + Vina configs for all 3 sites
-figures/       structures, binding sites, MD & DFT analysis plots
-notebooks/     control validation + pipeline notebooks
-results/       Stage-3 docking outputs, top-75 hits, analysis
-scripts/       docking, conversion, PyMOL rendering utilities
-simulations/   MD setup references
-manuscript/    manuscript drafts (in preparation)
+```text
+publication/                current manuscript, figures, supplements and submission companions
+data/derived/               corrected per-frame CSVs and system summaries
+data/evidence/              coordinate, chemistry and identity validation records
+scripts/                    portable analysis entry point and repository validation
+docs/                       methods, scientific status and data dictionary
+archive/original_project/   original repository files, preserved as historical evidence
+.github/workflows/          automatic repository validation
 ```
 
-## 📌 Status
+Run `python scripts/validate_repository.py` to check the public data, Word targets and repository links. Full trajectory recomputation requires the original inputs, which are not bundled. See the reproducibility guide before attempting it.
 
-Project **complete** and **thesis defended**. Manuscript **in preparation**. Companion published work: structure-based InlH inhibitor discovery — [InlH-1H6u-Inhibitor-Discovery](https://github.com/Aayush-ob/InlH-1H6u-Inhibitor-Discovery) (*In Silico Research in Biomedicine*, 2026).
+## Access and citation
 
----
+Use the GitHub **Code → Download ZIP** button or clone this repository. Open the Word documents in Microsoft Word; Ctrl+click a citation or figure/table mention to follow its link, and Alt+Left to return. Keep companion documents in their supplied relative locations.
 
-*Author: Ayush Kumar Dewangan — computational drug discovery. Target structure: RCSB PDB 9IYA.*
+Use [CITATION.cff](CITATION.cff) for repository attribution. There is no journal acceptance, repository DOI or peer-reviewed validation implied by this deposit. The existing [MIT licence](LICENSE) is preserved; no new third-party rights are asserted.
+
+Contact: Ayush Kumar Dewangan, ayushd9275@gmail.com.

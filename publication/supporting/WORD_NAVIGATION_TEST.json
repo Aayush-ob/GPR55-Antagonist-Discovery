@@ -1,0 +1,20 @@
+[
+  {
+    "target": "ref_1",
+    "bookmarkStart": 53492,
+    "selectionStart": 53492,
+    "passed": true
+  },
+  {
+    "target": "figure_1",
+    "bookmarkStart": 12192,
+    "selectionStart": 12192,
+    "passed": true
+  },
+  {
+    "target": "table_1",
+    "bookmarkStart": 10064,
+    "selectionStart": 10064,
+    "passed": true
+  }
+]

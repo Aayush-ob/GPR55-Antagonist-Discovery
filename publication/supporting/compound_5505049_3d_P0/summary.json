@@ -1,0 +1,148 @@
+{
+  "system": "compound_5505049_3d_P0",
+  "frames": 1001,
+  "start_ns": 0.0,
+  "end_ns": 100.0,
+  "atom_count": 4628,
+  "ligand_atoms": 54,
+  "ligand_heavy_atoms": 33,
+  "receptor_ca_atoms": 280,
+  "receptor_chain_id": "A",
+  "initial_pocket_defined": true,
+  "initial_pocket_residues": [
+    "ASN65:A",
+    "CYS143:A",
+    "THR151:A",
+    "TRP146:A",
+    "TRP150:A",
+    "VAL147:A",
+    "VAL68:A"
+  ],
+  "metrics": {
+    "minimum_all_atoms_nm": {
+      "mean": 0.2178902751412348,
+      "sd": 0.020969772339588046,
+      "min": 0.16707482446271363,
+      "max": 0.2819608725838142,
+      "final": 0.21404209153524442
+    },
+    "minimum_heavy_atoms_nm": {
+      "mean": 0.30768997440191176,
+      "sd": 0.0203767789377119,
+      "min": 0.26203243260182296,
+      "max": 0.36986880859785737,
+      "final": 0.3092929564658965
+    },
+    "minimum_receptor_heavy_nm": {
+      "mean": 0.30768997440191176,
+      "sd": 0.0203767789377119,
+      "min": 0.26203243260182296,
+      "max": 0.36986880859785737,
+      "final": 0.3092929564658965
+    },
+    "atom_pairs_lt_0p6nm": {
+      "mean": 607.1788211788212,
+      "sd": 135.93868099628227,
+      "min": 250.0,
+      "max": 1160.0,
+      "final": 441.0
+    },
+    "atom_pairs_lt_0p35nm": {
+      "mean": 41.98701298701299,
+      "sd": 11.309324965214818,
+      "min": 9.0,
+      "max": 94.0,
+      "final": 33.0
+    },
+    "contacted_protein_residues_lt_0p6nm": {
+      "mean": 4.816183816183816,
+      "sd": 1.1866666853745502,
+      "min": 2.0,
+      "max": 11.0,
+      "final": 4.0
+    },
+    "initial_pocket_heavy_pairs_lt_0p6nm": {
+      "mean": 177.75824175824175,
+      "sd": 47.185479699855705,
+      "min": 55.0,
+      "max": 329.0,
+      "final": 137.0
+    },
+    "hydrogen_bonds": {
+      "mean": 0.3906093906093906,
+      "sd": 0.4881308515876949,
+      "min": 0.0,
+      "max": 1.0,
+      "final": 1.0
+    },
+    "receptor_fitted_ligand_heavy_rmsd_nm": {
+      "mean": 0.5377906460787628,
+      "sd": 0.2300058738233449,
+      "min": 0.0,
+      "max": 0.9944790601730347,
+      "final": 0.7835572957992554
+    },
+    "ligand_centroid_displacement_nm": {
+      "mean": 0.4584807109396596,
+      "sd": 0.19772575855103644,
+      "min": 0.0,
+      "max": 0.8581312894821167,
+      "final": 0.6501232981681824
+    }
+  },
+  "loss_of_initial_pocket_contacts_ge_1ns": [],
+  "hydrogen_bond_chemistry": {
+    "ligand_donors": [],
+    "ligand_acceptors": [
+      4575,
+      4576,
+      4577,
+      4579
+    ],
+    "protein_donors": 397,
+    "protein_acceptors": 379,
+    "graph_mappings": 4,
+    "sdf": "E:\\Thesis\\_PUBLICATION_PACKAGE\\submission\\ligand_inputs\\compound_5505049_3d.sdf"
+  },
+  "hydrogen_bond_definition": "Bonded donor-H (typed ligand donors; protein N/O/S with H); chemically typed ligand acceptors, protein oxygen and unprotonated histidine N; D-A<0.35 nm, H-A<0.25 nm, D-H-A>150 degrees; intermolecular only; PBC applied",
+  "hydrogen_bond_occupancies": [
+    {
+      "donor_index": 2236,
+      "hydrogen_index": 2237,
+      "acceptor_index": 4576,
+      "donor": "TRP150:A:NE1",
+      "acceptor": "UNL3684:B:O1",
+      "occupancy_fraction": 0.06993006993006994
+    },
+    {
+      "donor_index": 2236,
+      "hydrogen_index": 2237,
+      "acceptor_index": 4577,
+      "donor": "TRP150:A:NE1",
+      "acceptor": "UNL3684:B:O2",
+      "occupancy_fraction": 0.029970029970029972
+    },
+    {
+      "donor_index": 2236,
+      "hydrogen_index": 2237,
+      "acceptor_index": 4579,
+      "donor": "TRP150:A:NE1",
+      "acceptor": "UNL3684:B:N1",
+      "occupancy_fraction": 0.08591408591408592
+    },
+    {
+      "donor_index": 2236,
+      "hydrogen_index": 2237,
+      "acceptor_index": 4575,
+      "donor": "TRP150:A:NE1",
+      "acceptor": "UNL3684:B:O",
+      "occupancy_fraction": 0.2047952047952048
+    }
+  ],
+  "input_sha256": {
+    "COM.prmtop": "626b18bdd7ecbb34a2090abb55395d595e22b2ce237c955fcbc2507546f66c5d",
+    "complex_ref.pdb": "9da778e16cbbade3709e2bdb28dbb21c4cd03da9ef4fb8ec28a5b714fd08f788",
+    "complex.xtc": "0d4148ed7d752fb35f0ce0789675f2e6bffc11ca017d34791c95a100dafc240e"
+  },
+  "elapsed_seconds": 98.35674405097961
+}

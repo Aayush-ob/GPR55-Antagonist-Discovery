@@ -1,0 +1,110 @@
+{
+  "system": "compound_45803381_3d_P3",
+  "frames": 1001,
+  "start_ns": 0.0,
+  "end_ns": 100.0,
+  "atom_count": 4617,
+  "ligand_atoms": 43,
+  "ligand_heavy_atoms": 25,
+  "receptor_ca_atoms": 280,
+  "receptor_chain_id": "A",
+  "initial_pocket_defined": false,
+  "initial_pocket_residues": [],
+  "metrics": {
+    "minimum_all_atoms_nm": {
+      "mean": 1.3238223778759524,
+      "sd": 0.24190539342511821,
+      "min": 0.7252094925696448,
+      "max": 1.991509638485974,
+      "final": 1.2845599678878665
+    },
+    "minimum_heavy_atoms_nm": {
+      "mean": 1.4106127139393612,
+      "sd": 0.24838904084361582,
+      "min": 0.7815944329609725,
+      "max": 2.08996130565506,
+      "final": 1.3998148104064627
+    },
+    "minimum_receptor_heavy_nm": {
+      "mean": 1.4106127139393612,
+      "sd": 0.24838904084361582,
+      "min": 0.7815944329609725,
+      "max": 2.08996130565506,
+      "final": 1.3998148104064627
+    },
+    "atom_pairs_lt_0p6nm": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "final": 0.0
+    },
+    "atom_pairs_lt_0p35nm": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "final": 0.0
+    },
+    "contacted_protein_residues_lt_0p6nm": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "final": 0.0
+    },
+    "initial_pocket_heavy_pairs_lt_0p6nm": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "final": 0.0
+    },
+    "hydrogen_bonds": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "min": 0.0,
+      "max": 0.0,
+      "final": 0.0
+    },
+    "receptor_fitted_ligand_heavy_rmsd_nm": {
+      "mean": 0.7832028541758239,
+      "sd": 0.1842359744705707,
+      "min": 7.633119025740598e-08,
+      "max": 1.425595760345459,
+      "final": 0.5653492212295532
+    },
+    "ligand_centroid_displacement_nm": {
+      "mean": 0.41673919211302723,
+      "sd": 0.20857992996809555,
+      "min": 5.960464477539063e-08,
+      "max": 1.2526642084121704,
+      "final": 0.33106210827827454
+    }
+  },
+  "loss_of_initial_pocket_contacts_ge_1ns": [],
+  "hydrogen_bond_chemistry": {
+    "ligand_donors": [
+      4578,
+      4579
+    ],
+    "ligand_acceptors": [
+      4574,
+      4575,
+      4576,
+      4577
+    ],
+    "protein_donors": 397,
+    "protein_acceptors": 379,
+    "graph_mappings": 1,
+    "sdf": "E:\\Thesis\\_PUBLICATION_PACKAGE\\submission\\ligand_inputs\\compound_45803381_3d.sdf"
+  },
+  "hydrogen_bond_definition": "Bonded donor-H (typed ligand donors; protein N/O/S with H); chemically typed ligand acceptors, protein oxygen and unprotonated histidine N; D-A<0.35 nm, H-A<0.25 nm, D-H-A>150 degrees; intermolecular only; PBC applied",
+  "hydrogen_bond_occupancies": [],
+  "input_sha256": {
+    "COM.prmtop": "1fd2fb01fcbf275e36cd297bccb9c2f07b03b75140f9996ff4499ff48c7b8fe3",
+    "complex_ref.pdb": "c8ab1f50ab58fa2545c96abf400bf63086b5314a03bba3b197bf14f7015b1315",
+    "complex.xtc": "c257f8f4dded832661f8ac1b14790c3ec8c80a96c548f3d6f923c39c1637356c"
+  },
+  "elapsed_seconds": 73.25098514556885
+}

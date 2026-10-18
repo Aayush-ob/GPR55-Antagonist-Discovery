@@ -1,0 +1,4 @@
+Docking and endpoint MM/GBSA produced different GPR55 candidate rankings.
+AM251 remained more favourable than all selected orthosteric candidates.
+The P3 difference of 0.70 kcal/mol did not establish candidate superiority.
+Atom-matched analysis identified initial separation in six MD systems.

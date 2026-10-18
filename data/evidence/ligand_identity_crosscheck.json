@@ -1,0 +1,92 @@
+[
+  {
+    "ligand": "compound_11569386_3d",
+    "sdf": "E:\\Thesis\\_PUBLICATION_PACKAGE\\submission\\ligand_inputs\\compound_11569386_3d.sdf",
+    "screening_smiles": "CC1(C(=O)NC(=O)O1)C2=CC=CC(=C2)CN3C4=CC=CC=C4N(C3=O)C5=NOC6=C5C=C(C=C6)Cl",
+    "same_connectivity_and_charge": true,
+    "same_isomeric_smiles": false,
+    "rdkit_SDF_HBA": 6,
+    "rdkit_CSV_HBA": 6,
+    "swissadme_reported_HBA": "6"
+  },
+  {
+    "ligand": "compound_76358219_3d",
+    "sdf": "E:\\Thesis\\_PUBLICATION_PACKAGE\\submission\\ligand_inputs\\compound_76358219_3d.sdf",
+    "screening_smiles": "CC1=C(SC(=C1)NC(=O)C2=CC=CO2)C(=O)NC3=CC=CC(=C3)C4NC(=O)ON4",
+    "same_connectivity_and_charge": true,
+    "same_isomeric_smiles": false,
+    "rdkit_SDF_HBA": 7,
+    "rdkit_CSV_HBA": 7,
+    "swissadme_reported_HBA": "6"
+  },
+  {
+    "ligand": "compound_5505049_3d",
+    "sdf": "E:\\Thesis\\_PUBLICATION_PACKAGE\\submission\\ligand_inputs\\compound_5505049_3d.sdf",
+    "screening_smiles": "CCOC1=C(C=C(C=C1)Cl)C=NN2C(=O)C3C(C2=O)C4C5=CC=CC=C5C3C6=CC=CC=C46",
+    "same_connectivity_and_charge": true,
+    "same_isomeric_smiles": false,
+    "rdkit_SDF_HBA": 4,
+    "rdkit_CSV_HBA": 4,
+    "swissadme_reported_HBA": "4"
+  },
+  {
+    "ligand": "compound_3992081_3d",
+    "sdf": "E:\\Thesis\\_PUBLICATION_PACKAGE\\submission\\ligand_inputs\\compound_3992081_3d.sdf",
+    "screening_smiles": "CN1C2=CC=CC=C2C3(C1=O)C(=C(OC4=NNC(=C34)C5=CC=CC=C5)N)C#N",
+    "same_connectivity_and_charge": true,
+    "same_isomeric_smiles": false,
+    "rdkit_SDF_HBA": 5,
+    "rdkit_CSV_HBA": 5,
+    "swissadme_reported_HBA": "4"
+  },
+  {
+    "ligand": "compound_45803381_3d",
+    "sdf": "E:\\Thesis\\_PUBLICATION_PACKAGE\\submission\\ligand_inputs\\compound_45803381_3d.sdf",
+    "screening_smiles": "C1COC2=C(O1)C=CC(=C2)CNC(=O)C3CC(=O)NC4=CC=CC=C34",
+    "same_connectivity_and_charge": true,
+    "same_isomeric_smiles": false,
+    "rdkit_SDF_HBA": 4,
+    "rdkit_CSV_HBA": 4,
+    "swissadme_reported_HBA": "4"
+  },
+  {
+    "ligand": "compound_2961621_3d",
+    "sdf": "E:\\Thesis\\_PUBLICATION_PACKAGE\\submission\\ligand_inputs\\compound_2961621_3d.sdf",
+    "screening_smiles": "C1C(CN(C1=O)C2=CC=C(C=C2)F)C(=O)OC3=CC=C(C=C3)C4=CC=CC=C4",
+    "same_connectivity_and_charge": true,
+    "same_isomeric_smiles": false,
+    "rdkit_SDF_HBA": 3,
+    "rdkit_CSV_HBA": 3,
+    "swissadme_reported_HBA": "4"
+  },
+  {
+    "ligand": "CHEMBL432162",
+    "sdf": "E:\\Thesis\\_PUBLICATION_PACKAGE\\submission\\ligand_inputs\\CHEMBL432162.sdf",
+    "screening_smiles": "Cc1nc(C)c2c(n1)N(Cc1ccc(-c3ccccc3-c3nnn[nH]3)cc1)C(=O)CC2",
+    "same_connectivity_and_charge": true,
+    "same_isomeric_smiles": true,
+    "rdkit_SDF_HBA": 6,
+    "rdkit_CSV_HBA": 6,
+    "swissadme_reported_HBA": "6"
+  },
+  {
+    "ligand": "compound_92261630_3d",
+    "sdf": "E:\\Thesis\\_PUBLICATION_PACKAGE\\submission\\ligand_inputs\\compound_92261630_3d.sdf",
+    "screening_smiles": "C1CC(=O)NC(=O)C1N2C(=O)C3C(C2=O)C4C5=CC=CC=C5C3C6=CC=CC=C46",
+    "same_connectivity_and_charge": true,
+    "same_isomeric_smiles": false,
+    "rdkit_SDF_HBA": 4,
+    "rdkit_CSV_HBA": 4,
+    "swissadme_reported_HBA": "4"
+  },
+  {
+    "ligand": "compound_121547889_3d",
+    "sdf": "E:\\Thesis\\_PUBLICATION_PACKAGE\\submission\\ligand_inputs\\compound_121547889_3d.sdf",
+    "screening_smiles": "CC1CC1C(=O)NC2=CC=CC(=C2)C(=O)N3CCCC4(C3C#N)CCCCO4",
+    "same_connectivity_and_charge": true,
+    "same_isomeric_smiles": false,
+    "rdkit_SDF_HBA": 4,
+    "rdkit_CSV_HBA": 4,
+    "swissadme_reported_HBA": "4"
+  }
+]

@@ -1,0 +1,1001 @@
+--- Audited_V2_read_only
++++ Final_manuscript_linked
+@@ -4,21 +4,23 @@
+ 
+ **Affiliation (where the research was conducted):** Amity Institute of Biotechnology, Amity University Chhattisgarh, Raipur, India
+ 
+-**Keywords:** GPR55; structure-based virtual screening; molecular dynamics; MM/GBSA; molecular docking; allosteric binding; computational drug discovery
++**Corresponding author email:** [EMAIL]
++
++**Keywords:** GPR55; virtual screening; molecular dynamics; MM/GBSA; molecular docking; ligand prioritization
+ 
+ ## Abstract
+ 
+-The G protein-coupled receptor GPR55 is implicated in cancer-associated signalling, but computationally prioritized ligands require careful evaluation beyond docking scores. This study screened 10,940 drug-like compounds against three regions of the AM251-bound human GPR55 complex with engineered miniGα13 (PDB 8ZX5; deposited resolution 3.03 Å): the orthosteric pocket, an extracellular candidate secondary site, and the intracellular G protein interface. Following three-stage AutoDock Vina docking and predicted ADMET filtering, nine selected compounds and three AM251 reference systems underwent 100 ns membrane-embedded molecular dynamics simulations. Binding-energy components were estimated using MM/GBSA with 51 trajectory frames per system, followed by electronic-structure analysis of selected ligands. At the orthosteric site, the AM251 reference had a more favourable MM/GBSA estimate than the strongest newly screened candidate (−35.06 ± 4.33 versus −26.30 ± 1.94 kcal/mol). At the secondary site, compound 2961621 returned −7.42 ± 2.42 kcal/mol compared with −6.72 ± 2.40 kcal/mol for AM251, whereas the two higher-ranked docking candidates returned near-zero positive estimates. These results changed the docking-derived order of candidate prioritization but do not establish statistical superiority, binding affinity, or pharmacological efficacy. The study identifies computational candidates for further testing and illustrates the limitations of docking-based ranking at different receptor regions.
++GPR55 is implicated in cancer-associated signalling, but docking-based candidate selection requires evaluation beyond docking scores. A reported library of 10,940 compounds was screened at the orthosteric pocket P0, a candidate extracellular region P3 and the intracellular interface of the AM251-bound GPR55 complex with engineered miniGα13 (PDB 8ZX5). Nine selected compounds and three AM251 reference placements were examined in twelve 100 ns membrane simulations. Endpoint MM/GBSA estimates used 51 frames per system. At P0, AM251 was more favourable than compound 11569386 (−35.06 ± 4.33 versus −26.30 ± 1.94 kcal/mol). At P3, compound 2961621 gave −7.42 ± 2.42 kcal/mol versus −6.72 ± 2.40 kcal/mol for AM251; this 0.70 kcal/mol difference does not establish superiority. Two higher-ranked P3 docking candidates returned near-zero positive estimates. Matched-atom reanalysis of 14,012 production frames found that six systems lacked a protein–ligand heavy-atom contact within 0.6 nm in the first saved frame, limiting interpretation of intended-site residence and site-specific endpoint comparisons. Electronic descriptors were obtained for four ligands, with a different basis set for AM251. The results support conditional computational prioritization and illustrate disagreement between docking and endpoint rankings. They do not establish binding affinity, receptor modulation or anticancer activity.
+ 
+ ---
+ 
+ ## Introduction
+ 
+-GPR55 is a class A G protein-coupled receptor whose signalling has been investigated in pancreatic and breast cancer models. Experimental studies report effects of receptor expression or inhibition on proliferation and tumour responses, including changes in gemcitabine sensitivity in pancreatic cancer models [1,2]. These observations motivate ligand discovery, but a predicted receptor interaction should not be conflated with demonstrated inhibition of GPR55 signalling or antitumour activity.
+-
+-Ligand recognition by GPR55 has become more accessible to structure-based analysis following the determination of experimental receptor structures. The AM251-bound structure was deposited as PDB 8ZX5 on 13 June 2024 and released on 13 November 2024. RCSB lists 3.03 Å as the deposited resolution, whereas the accompanying structural paper describes the AM251-bound reconstruction at 3.19 Å [3,4]. The experimental complex contains an engineered miniGα13 construct rather than unmodified full-length Gα13. Xia et al. characterized ligand recognition and G13 coupling in the AM251- and lysophosphatidylinositol-bound receptor structures [3]. Their study describes AM251 as an agonist of GPR55 under the reported signalling conditions, although it is an antagonist at the cannabinoid CB1 receptor. AM251 is therefore used here as a structurally characterized GPR55-active reference, not as evidence that a docked compound is an antagonist. Claff et al. separately resolved GPR55 complexes with lipid and synthetic agonists, adding structural evidence on ligand recognition and receptor activation [5].
+-
+-Docking scores are useful for ranking poses during virtual screening, but they do not directly measure experimental affinities. Their accuracy depends on the receptor conformation, treatment of protonation and solvation, and representation of ligand and receptor flexibility [6,7]. End-point molecular mechanics and implicit-solvent calculations also have important limitations, yet can offer a second, differently parameterized estimate for triaging docking hits [8,9]. The present work compares these two ranking approaches at three receptor regions: the orthosteric transmembrane pocket (P0), a proposed extracellular pocket (P3), and a candidate site near the intracellular GPR55-G13 contact surface (PPI). The latter two are proposed computational binding regions; whether ligand occupancy modulates the receptor has not been established experimentally.
++GPR55 is a class A G protein-coupled receptor whose signalling has been investigated in pancreatic and breast cancer models. Experimental studies report effects of receptor expression or inhibition on proliferation and tumour responses, including changes in gemcitabine sensitivity in pancreatic cancer models [1](#reference-1), [2](#reference-2). These observations motivate ligand discovery, but a predicted receptor interaction should not be conflated with demonstrated inhibition of GPR55 signalling or antitumour activity.
++
++Ligand recognition by GPR55 has become more accessible to structure-based analysis following the determination of experimental receptor structures. The AM251-bound structure was deposited as PDB 8ZX5 on 13 June 2024 and released on 13 November 2024. RCSB lists 3.03 Å as the deposited resolution, whereas the accompanying structural paper describes the AM251-bound reconstruction at 3.19 Å [3](#reference-3), [4](#reference-4). The experimental complex contains an engineered miniGα13 construct rather than unmodified full-length Gα13. Xia et al. characterized ligand recognition and G13 coupling in the AM251- and lysophosphatidylinositol-bound receptor structures [3](#reference-3). Their study describes AM251 as an agonist of GPR55 under the reported signalling conditions, although it is an antagonist at the cannabinoid CB1 receptor. AM251 is therefore used here as a structurally characterized GPR55-active reference, not as evidence that a docked compound is an antagonist. Claff et al. separately resolved GPR55 complexes with lipid and synthetic agonists, adding structural evidence on ligand recognition and receptor activation [5](#reference-5).
++
++Docking scores are useful for ranking poses during virtual screening, but they do not directly measure experimental affinities. Their accuracy depends on the receptor conformation, treatment of protonation and solvation, and representation of ligand and receptor flexibility [6](#reference-6), [7](#reference-7). End-point molecular mechanics and implicit-solvent calculations also have important limitations, yet can offer a second, differently parameterized estimate for triaging docking hits [8](#reference-8), [9](#reference-9). The present work compares these two ranking approaches at three receptor regions: the orthosteric transmembrane pocket (P0), a proposed extracellular pocket (P3), and a candidate site near the intracellular GPR55-G13 contact surface (PPI). The latter two are proposed computational binding regions; whether ligand occupancy modulates the receptor has not been established experimentally.
+ 
+ The study combines screening of 10,940 compounds, predicted physicochemical and toxicity filters, 100 ns membrane-embedded simulations of twelve ligand-receptor systems, MM/GBSA energy decomposition, and density functional theory (DFT) calculations for a selected subset. Its principal question is whether the most favourable docking candidates remain prioritized when examined using trajectory-based estimates and interaction analysis. The resulting candidates are proposed for experimental evaluation rather than identified as confirmed antagonists, allosteric modulators, or anticancer drugs.
+ 
+@@ -28,61 +30,63 @@
+ 
+ ### Computational Environment
+ 
+-Initial preprocessing, virtual screening, ADMET profiling, trajectory analysis, and DFT calculations were performed on a local workstation (12th Gen Intel Core i5-12500H, 2.50 GHz, 16 GB DDR5 RAM, Ubuntu 22.04.2 LTS via WSL2). Production MD simulations for P0 and P3 complexes (~62,000–63,000 atoms) were run locally using an NVIDIA RTX 3050 GPU (4 GB GDDR6). Interface (PPI) simulations (~225,000 atoms) were executed on NVIDIA T4 GPU instances via Kaggle Notebooks. High-throughput screening was parallelised on a Google Cloud Platform Compute Engine instance (e2-standard-8; 8 vCPUs, 32 GB RAM). Primary software packages are listed in Table 1.
++Initial preprocessing, virtual screening, ADMET profiling, trajectory analysis, and DFT calculations were performed on a local workstation (12th Gen Intel Core i5-12500H, 2.50 GHz, 16 GB DDR5 RAM, Ubuntu 22.04.2 LTS via WSL2). Production MD simulations for P0 and P3 complexes (~62,000–63,000 atoms) were run locally using an NVIDIA RTX 3050 GPU (4 GB GDDR6). Interface (PPI) simulations (~225,000 atoms) were executed on NVIDIA T4 GPU instances via Kaggle Notebooks. High-throughput screening was parallelised on a Google Cloud Platform Compute Engine instance (e2-standard-8; 8 vCPUs, 32 GB RAM). Primary software packages are listed in [Table 1](#table-1).
+ 
+ ### Target Preparation
+ 
+-The AM251-bound human GPR55 complex containing engineered miniGα13 (PDB 8ZX5, RCSB-reported resolution 3.03 Å) was used as the source structure [3,4]. For receptor-only docking, the GPR55 receptor was separated from the complex and prepared using CHARMM-GUI PDB Reader and Manipulator, including treatment of missing residues and protonation, as described in the study's methodology records [10,11]. Docking input files were generated with AutoDock Tools [12]. The deposited AM251 pose provides a possible experimental redocking reference. However, the available research records do not document a crystallographic AM251 redocking RMSD. The present study therefore does not report a redocking benchmark; this missing validation is acknowledged below.
++The AM251-bound human GPR55 complex with engineered miniGα13 (PDB 8ZX5) supplied the structural template ([Figure 1](#figure-1)) [3](#reference-3), [4](#reference-4). Its prepared receptor retains author-chain R residues 15–294, with 2,151 ATOM coordinates matching the deposited CIF. Receptor-only analysis renames this chain A; reduced interface analysis contains miniGα13 as chain A and receptor as chain B. The deposited complex includes additional Gβ1 and Gγ2 components, whereas the retained reduced interface trajectories contain receptor and miniGα13. CHARMM-GUI preparation included receptor processing and reported protonation treatment [10](#reference-10), [11](#reference-11); docking inputs were converted with AutoDock Tools [12](#reference-12). The experimental AM251 pose supplies a potential redocking reference, but an experimental-reference pose RMSD was not documented.
+ 
+ ### Binding Site Identification and Docking Grid Definition
+ 
+-The original screening design considered three receptor regions (Table 1; Fig. 1). The P0 site corresponds to the orthosteric transmembrane ligand pocket. P3 is a proposed extracellular cavity near the loop region, and PPI denotes a putative ligand-accessible region near the intracellular GPR55-miniGα13 interface present in the deposited structure. The recorded grid centres were (110.02, 111.68, 81.10) Å for P0, (105.58, 102.05, 107.35) Å for P3, and (112.678, 92.605, 112.545) Å for PPI. The methodology records describe nominal grid sizes of 22 Å, 20 Å, and 25 Å, respectively, per box dimension [12]. The original configuration files are needed to confirm the exact grid dimensions and reference frame. Neither P3 nor PPI occupancy is taken here as evidence of allosteric inhibition or G protein uncoupling.
++Three regions were considered ([Figure 2](#figure-2)): the orthosteric transmembrane pocket P0, candidate extracellular region P3 and intracellular receptor–miniGα13 interface PPI. Saved Python docking scripts specify grid centres of (110.02, 111.68, 81.10), (105.58, 102.05, 107.35) and (112.678, 92.605, 112.545) Å, with cubic dimensions of 22, 20 and 25 Å, respectively [12](#reference-12). A separate stage-one shell script uses alternative grids, so the saved settings do not establish a unique execution history for every docking job. P3 and PPI are computationally proposed regions without demonstrated allosteric modulation or G protein uncoupling.
+ 
+ ### Compound Library Assembly and Ligand Preparation
+ 
+-A chemically diverse drug-like library of 10,940 compounds was assembled from ChEMBL34 [13] and PubChem [14], reduced from 34,660 raw entries by Lipinski's Rule of Five pre-screening (MW ≤ 500 Da, logP ≤ 5, HBD ≤ 5, HBA ≤ 10) [15]. Three-dimensional conformers were embedded using the RDKit ETKDGv3 algorithm [16] and subsequently refined by MMFF94 force field minimisation [17]. Each structure was exported to PDBQT format with iterative Gasteiger charges [18] computed and aliphatic hydrogens collapsed into their parent carbons. AM251 was prepared identically and used as a reference ligand at all three sites. Its experimental binding pose is established at the orthosteric site in PDB 8ZX5; the P3 and interface placements are computational reference poses, not independently validated positive controls.
++Project records describe a drug-like library of 10,940 compounds assembled from ChEMBL34 [13](#reference-13) and PubChem [14](#reference-14) after Lipinski filtering of 34,660 raw entries (MW ≤ 500 Da, logP ≤ 5, HBD ≤ 5, HBA ≤ 10) [15](#reference-15). These initial library counts were not reconstructed from every original record. Reported ligand preparation used RDKit ETKDGv3 conformers [16](#reference-16), MMFF94 minimization [17](#reference-17), Gasteiger charges [18](#reference-18) and PDBQT conversion. AM251 was prepared as a reference at each region. The ten retained SDF structures were used for chemical depictions ([Figure 3](#figure-3)); the nine candidate structures match screening SMILES connectivity and formal charge, with some SDF stereochemical assignments more specific than the CSV SMILES. Only the P0 AM251 pose has an experimental structural reference; P3 and PPI placements are computational comparators.
+ 
+ ### High-Throughput Virtual Screening Protocol
+ 
+-Screening used AutoDock Vina 1.2.5 [6,7]. The reported protocol comprised sequential searches with exhaustiveness parameters of 8, 16, and 64. The intermediate stage used five output poses per compound, and the final stage used fifteen. Across the reported final calculations, the study records 723 docking jobs associated with 571 distinct compounds and 373 accepted site-associated hits; 25 selected candidates per site (75 entries) were taken forward for predicted ADMET assessment. This differs from the simplified funnel approximations shown in some earlier thesis tables. The final-stage exhaustiveness setting also differs between manuscript records and a standalone tabulation (64 versus 32); the value of 64 is retained as reported by the main manuscript but requires confirmation from the AutoDock Vina log files before submission.
++AutoDock Vina 1.2.5 was reported for screening [6](#reference-6), [7](#reference-7). Saved Python scripts pass sequential exhaustiveness values of 8, 16 and 64, with five output modes at stage two and fifteen modes and a 4 kcal/mol energy range at stage three. The stage-three script prints an inconsistent 32/nine-mode banner and permits cached-output reuse. The constants establish intended settings, but cached historical jobs cannot all be authenticated from that code. The log records 571 candidate ligands and 723 planned site-associated jobs; the final CSV contains 372 result rows (169 P0, 87 P3 and 116 interface). These are distinct counting units, and 372 rows are not presented as a verified accepted-hit count ([Table 4](#table-4)).
+ 
+ ### Docking Protocol Evaluation
+ 
+-The available files describe screening-stage comparison and subsequent simulation-based assessment of the selected poses. Although PDB 8ZX5 contains experimentally resolved AM251, no redocking experiment comparing a predicted AM251 pose with its deposited ligand coordinates, including a symmetry-corrected heavy-atom RMSD, is documented in the provided records. Accordingly, convergence of docked regions across sampling settings is described only as an internal consistency check. The MD trajectories provide additional information about the evolution of the selected starting configurations, not an independent validation of docking-pose accuracy. Crystallographic redocking remains an outstanding test.
++Repeated AM251 docking calculations are retained in the validation directory. The Vina RMSD lower and upper bounds describe deviation from its best docked mode; they are not deviations from the deposited experimental ligand. A symmetry-corrected heavy-atom comparison with the cryo-EM reference pose was not documented. Docking-stage consistency and subsequent MD therefore do not validate experimental pose recovery. No redocking success rate or experimental-reference RMSD is reported.
+ 
+ ### *In Silico* ADMET and Toxicological Profiling
+ 
+-SwissADME was used to estimate physicochemical and pharmacokinetic properties for the selected screening hits [19]. ADMET-AI estimates informed the study's operational prioritization rule based on predicted Ames mutagenicity and hERG inhibition probabilities [20]. A model probability above 0.60 for either endpoint was used to exclude a compound from the simulated shortlist. This was an operational computational filter, not a determination that compounds below the threshold were safe or that those above it were clinically disqualified. Predicted drug-induced liver injury (DILI), CYP-related liabilities, and transport properties were retained for later consideration rather than treated as evidence of toxicological acceptability. Nine candidates, three from each proposed region, were selected for further analysis. The original prediction files should be retained with supplementary materials so that input SMILES, model versions, and probability values can be checked.
++SwissADME estimates were obtained for selected candidates [19](#reference-19), and ADMET-AI probabilities informed operational triage [20](#reference-20). Predicted Ames mutagenicity or hERG inhibition probability above 0.60 was used as an exclusion rule. Nine candidates, three per region, were selected for MD. This model threshold is not a clinical safety criterion. DILI, CYP and transport predictions were retained as liabilities for later evaluation. Site-matched prediction rows and input SMILES are identified in the supplementary evidence.
+ 
+ ### Ligand Topology Generation
+ 
+-Custom ligand topologies for all nine candidates and AM251 were generated using ACPYPE [21] with the Generalised Amber Force Field 2 (GAFF2) [22]. Partial atomic charges were calculated using the AM1-BCC semi-empirical method [23], producing near-HF/6-31G* quality charges. GROMACS-compatible topology (.itp) and coordinate (.gro) files were manually verified for chemical completeness.
++Ligand topologies were generated using ACPYPE [21](#reference-21), reported GAFF2 parameters [22](#reference-22) and AM1-BCC charges [23](#reference-23). GROMACS coordinate and topology files were retained with the project. Matching ligand connectivity, element identity and hydrogen counts were verified between the reduced analysis topology and the original SDF structures before interaction reanalysis. The GAFF reference describes the force-field family; the exact GAFF2 parameter files remain part of the topology provenance needed for reproduction.
+ 
+ ### Membrane System Construction
+ 
+-Membrane environments were constructed with CHARMM-GUI Membrane Builder using a POPC bilayer, explicit TIP3P water, and NaCl [10,24,25]. The recorded ionic concentration was 0.15 M. Protein and lipid interactions were represented with the force-field settings recorded in the study; the ligands were parameterized separately as described above. The P0 and P3 systems included the isolated membrane receptor and approximately 62,000 to 63,000 atoms; the interface simulations retained the larger receptor-G protein complex and approximately 225,000 atoms. The exact lipid counts, force-field mixing rules, and topology files should be checked against the simulation inputs before reproduction.
++CHARMM-GUI Membrane Builder supplied POPC membrane systems with explicit TIP3P water and reported 0.15 M NaCl [10](#reference-10), [24](#reference-24), [25](#reference-25). P0 and P3 simulations included the membrane receptor and approximately 62,000–63,000 atoms; interface simulations used larger preparations of approximately 225,000 atoms. Reported component assignments are summarized in [Table 2](#table-2). Protein/lipid CHARMM and separately generated ligand parameters require explicit force-field combination rules; complete production topology include files are needed to reproduce those rules. Reduced analysis complexes omit solvent and lipids, and interface complexes retain only receptor and miniGα13.
+ 
+ ### Ligand Placement and Coordinate Superposition
+ 
+-During membrane system preparation, docking ligand coordinates and protein coordinates did not remain in a common reference frame. An uncorrected AM251 P0 trial gave a reported ligand RMSD of 7.685 nm, which prompted additional placement checks. A local placement workflow used Cα-based Kabsch alignment [26] to superpose the pre- and post-orientation receptor structures, transferred the corresponding rotation and translation to the docked ligand, aligned the ligand topology heavy atoms using RDKit [16], and removed overlapping waters near the placed ligand using MDAnalysis [27,28]. The recorded clearance distance was 1.8 Å. This describes a procedure used in the project and should not be interpreted as proof of a universal CHARMM-GUI defect or a validated novel method. A successful coordinate superposition is a necessary starting-geometry check, not a binding free energy measurement (Fig. 2).
++A local coordinate-placement procedure addressed reference-frame differences between docked ligands and oriented membrane receptors. It used Cα-based Kabsch superposition [26](#reference-26), transfer of the rotation and translation to the ligand, RDKit heavy-atom matching [16](#reference-16), and MDAnalysis-based removal of waters within a reported 1.8 Å clearance [27](#reference-27), [28](#reference-28). Seven post-orientation corrected coordinate artifacts were located, but the retained artifacts do not establish the previously stated exact count of eleven corrected systems. Twelve production systems are retained. Because several first production frames lack ligand–protein contact, this procedure cannot be assumed to have established a valid bound starting pose in every case.
+ 
+ ### Molecular Dynamics Simulation Protocol
+ 
+-The reported production data comprise twelve 100 ns trajectories: nine selected compounds and three AM251 reference placements, one at each site. The unsuccessful preliminary AM251 setup was a separate diagnostic run and was not a thirteenth production system. GROMACS 2025.4 was used for the main simulation workflow [29]. The listed preparation protocol included energy minimization and six restrained equilibration stages (Table 3) with temperature and pressure coupling as reported in the original methods [30,31]. The main manuscript records 303.15 K for simulation temperature, 1.0 bar pressure, a 4 fs timestep with hydrogen mass repartitioning for AM251 systems and 2 fs for novel candidate systems, plus PME and LINCS settings [32,33,34]. These operational parameters must be confirmed against the corresponding run input files, particularly where the thesis and manuscript differ about timestep and temperature. The main manuscript reports coordinate output every 100 ps.
++Twelve production trajectories cover 0–100 ns, comprising nine candidate systems and three AM251 placements. GROMACS 2025.4 was used [29](#reference-29). The reported preparation schedule contains energy minimization and six restrained stages ([Table 3](#table-3)). Saved settings specify 303.15 K, 1 bar, velocity-rescaling temperature coupling [30](#reference-30) and stochastic cell-rescaling pressure coupling [31](#reference-31). Executed production logs record 4 fs steps for AM251 at all sites, all three P0 candidates and interface compound 121547889; 2 fs steps were used for the three P3 candidates, CHEMBL432162 and interface compound 92261630. Reduced Amber topologies contain protein hydrogen masses of 3.024 Da and ligand hydrogen masses of 1.008 Da. Thus mass repartitioning is evident for protein but is not assumed for every ligand [32](#reference-32). PME and LINCS were reported [33](#reference-33), [34](#reference-34). Saved frame spacing is 100 ps for ten systems and 50 ps for CHEMBL432162 and 92261630 at PPI. System-specific logs, trace counts and topology limitations are listed in [Supplementary Table S2](Supplementary_Information.md#table-s2).
+ 
+ ### Post-Simulation Trajectory Analysis
+ 
+-Trajectory processing applied periodic-boundary corrections and protein-based structural fitting before analysis with GROMACS and MDAnalysis [27,28,29]. Reported descriptors include receptor Cα RMSD and RMSF, radius of gyration, solvent-accessible surface area, protein-ligand minimum distance, hydrogen bonds, and a contact count using a 0.6 nm cutoff. These descriptors assess structural fluctuations and geometrical proximity during finite trajectories; stable values alone do not demonstrate equilibrium convergence or a particular pharmacological mechanism.
+-
+-The manuscript additionally describes principal-component analysis, dynamic cross-correlation matrices (DCCM), and probability-derived free-energy landscapes (FEL). Because the processed trajectory arrays and plots are not included in the current publication package, the most detailed numerical descriptions of these maps should be regarded as provisional. In particular, no DCCM anti-correlation pattern is interpreted as proof of receptor inactivation, and a projected FEL minimum is not equated with ligand binding free energy. The reported main MD temperature and the temperature entered into FEL post-processing also require reconciliation.
+-
+-### PLIP-Based Protein–Ligand Interaction Profiling
+-
+-Residue-level interaction profiles were extracted from 100 ns final-frame snapshots using a custom MDAnalysis pipeline built on PLIP geometric criteria [35]: a donor–acceptor heavy-atom distance threshold of 3.5 Å defined hydrogen bonds, and a carbon–carbon proximity cutoff of 4.0 Å was applied to identify hydrophobic contacts.
++Original protein descriptor XVG outputs were replotted for potential energy, backbone RMSD, radius of gyration, SASA and per-residue backbone RMSF ([Figure 4](#figure-4), [Figure 5](#figure-5), [Figure 6](#figure-6), [Figure 7](#figure-7), [Figure 8](#figure-8)). Protein descriptors for interface preparations include the retained protein components of the original selection; receptor RMSF was isolated by mapping the XVG residue order to the 280-residue GPR55 chain in the reference PDB. These descriptors report finite-trajectory fluctuations and do not establish equilibrium convergence or ligand affinity.
++
++Protein–ligand interactions were recalculated from matching reduced XTC trajectories, Amber topologies and reference PDBs after verifying atom ordering and ligand connectivity. MDTraj 1.11.2 [35](#reference-35), RDKit 2026.09.1 [16](#reference-16), NumPy 2.5.3 and SciPy 1.18.1 were used. Minimum heavy-atom distances and atom-pair contacts below 0.6 nm used periodic boundary conditions. Hydrogen bonds required a bonded donor–hydrogen pair, a typed acceptor, donor–acceptor distance <0.35 nm, hydrogen–acceptor distance <0.25 nm and donor–hydrogen–acceptor angle >150°. Ligand features followed RDKit NumHBA v2.0.2 and NumHBD v2.0.1 definitions; protein acceptors comprised oxygen atoms other than protonated carboxylic oxygen, together with unprotonated histidine ring nitrogens, and protein donors were N/O/S atoms bonded to hydrogen. Distinct donor–hydrogen–acceptor triplets were counted. Ligand heavy-atom RMSD used molecular reconstruction, periodic-image placement and receptor Cα fitting to the first frame ([Supplementary Figure S1](Supplementary_Information.md#figure-s1)). All saved frames were analysed. Independent first/middle/final-frame checks in all twelve systems reproduced distances, contact counts, angles and receptor-fit RMSD. Code assistance used OpenAI Codex (GPT-6, OpenAI); analysis definitions and numerical outputs were explicitly checked.
++
++For four selected receptor-only systems, Cα coordinates of GPR55 residues 15–294 were reconstructed and fitted to the first frame. Dynamic cross correlations were calculated as Cij = ⟨Δri·Δrj⟩/[⟨|Δri|²⟩⟨|Δrj|²⟩]½. Principal components were obtained separately for each system by singular-value decomposition of mean-centred aligned coordinates. A 30 × 30 histogram of PC1 and PC2 defined F = −RT ln(n/nmax) at 303.15 K; empty bins were masked without pseudocounts or smoothing. This replaces the original 310 K post-processing scale. Independent principal-component bases prevent direct coordinate-by-coordinate comparisons across systems. These are receptor conformational projections rather than ligand binding free energies or tests of receptor activation. Molecular renderings used PyMOL [36](#reference-36).
++
++### Final Frame Geometric Interaction Profiling
++
++A retained custom MDAnalysis script summarized final-frame contacts using atom names beginning with C within 4.0 Å, retaining the shortest contact per residue. Its N/O/S/F polar-proximity search used a 3.5 Å cutoff without a donor–hydrogen–acceptor angle, sometimes estimating hydrogen distance. C* patterns can also include chlorine atom names. These historical geometric assignments are distinguished from chemically validated PLIP interactions [37](#reference-37) and from the newly calculated time-resolved hydrogen bonds. They describe individual configurations and do not establish interaction persistence.
+ 
+ ### Binding Free Energy (MM/GBSA) Calculation
+ 
+-Binding-energy components were estimated with gmx_MMPBSA 1.6.1 using the generalized Born OBC2 model (igb = 5) [8,9]. The uploaded final summary records 51 sampled frames from each 100 ns trajectory. The reported endpoint quantity is the sum of van der Waals and electrostatic interaction terms with polar and nonpolar solvation terms:
++Endpoint energy components were calculated with gmx_MMPBSA 1.6.1 using generalized Born OBC2 (igb = 5) [8](#reference-8), [9](#reference-9). All twelve raw outputs confirm 51 analysed frames. The input specifies startframe = 500, endframe = 1000 and interval = 10; these are frame indices, not common physical times across systems with different output spacing. With the retained spacing, these indices correspond approximately to 50–100 ns for 100 ps output and 25–50 ns for 50 ps output, subject to the tool frame-origin convention. Unequal physical sampling windows limit cross-system comparisons. The endpoint quantity is the sum of van der Waals, electrostatic, polar solvation and nonpolar solvation contributions:
+ 
+ \[\Delta G_{\mathrm{endpoint}}=\Delta E_{\mathrm{vdW}}+\Delta E_{\mathrm{elec}}+\Delta G_{\mathrm{GB}}+\Delta G_{\mathrm{nonpolar}}.\]
+ 
+@@ -90,7 +94,7 @@
+ 
+ ### Density Functional Theory (DFT) Analysis
+ 
+-Selected ligand geometries were examined using the ORCA program and the B3LYP/6-31G* level of theory as reported in the study [36,37,38,39,40]. HOMO and LUMO energies were used to calculate approximate frontier-orbital gaps and conceptual DFT descriptors, including hardness, softness, and the electrophilicity index [41,42]. These descriptors characterize electronic properties of isolated modelled ligands under the stated computational settings. They do not independently validate receptor binding, charge transfer to specific GPR55 residues, antagonism, or comparative pharmacological potency. The detailed DFT input files and output logs remain necessary for exact reproduction.
++ORCA single-point inputs and normally terminated outputs were inspected [38](#reference-38), [39](#reference-39). B3LYP [40](#reference-40), [41](#reference-41) with 6-31G* [42](#reference-42) was used for compounds 11569386, 76358219 and 2961621; AM251 used B3LYP/def2-SVP with def2/J [43](#reference-43), including its retained optimization input. All four single-point inputs specify charge 0 and multiplicity 1. Descriptors were recalculated from the output orbital energies: gap = ELUMO − EHOMO, hardness η = gap/2, softness σ = 1/(2η), and electrophilicity ω = [(EHOMO + ELUMO)/2]²/(2η) [44](#reference-44), [45](#reference-45). Isolated-ligand descriptors obtained with different basis sets are not uniform-level binding or activity comparisons.
+ 
+ ---
+ 
+@@ -98,67 +102,67 @@
+ 
+ ### High-Throughput Virtual Screening
+ 
+-The reported campaign screened 10,940 compounds at the orthosteric, candidate extracellular, and intracellular interface regions. The screening ledger records 373 accepted site-associated hits and 75 entries chosen for the predicted ADMET stage (Table 4). Table 5 summarizes the nine compounds subsequently selected for MD and their site-specific docking scores. Compound 11569386 had the most negative orthosteric docking score among the selected candidates (−12.3 kcal/mol), compared with −9.8 kcal/mol for AM251 at P0. This ranking was not preserved by the later endpoint energy estimates.
++The documented initial library contains 10,940 compounds, and the final-stage CSV retains 372 site-associated results ([Table 4](#table-4)). [Table 5](#table-5) orders only the nine compounds selected for MD within their site cohorts; it does not identify the globally highest-scoring library compounds. At P0, compound 11569386 scored −12.3 kcal/mol compared with −9.8 kcal/mol for AM251. This more favourable docking score was not preserved by endpoint MM/GBSA.
+ 
+ ### Predicted Physicochemical and Toxicity Properties
+ 
+-The standalone data table extracted from project CSV outputs reports heterogeneous physicochemical properties across the nine selected compounds (Table 6). Compound 76358219, for example, was predicted to have low gastrointestinal absorption in that table, whereas several earlier narrative summaries reported high absorption for every compound. This difference is retained as an explicit reporting issue rather than concealed. Table 7 presents the selected ADMET-AI probabilities: all nine entries remained below the operational 0.60 AMES and hERG exclusion threshold, although predicted DILI probabilities ranged from 0.758 to 0.992. Such predictions do not establish toxicity or clinical safety.
++The original SwissADME CSV supports the nine candidate entries in [Table 6](#table-6); compound 76358219 has six hydrogen-bond acceptors and predicted low gastrointestinal absorption. The AM251 SwissADME prediction row was not recovered and is omitted from that prediction table. Source and descriptor definitions matter: modern RDKit acceptor counts differ for some structures, so they do not replace the SwissADME output. All nine selected candidates fall below the operational 0.60 Ames/hERG threshold, while DILI probabilities range from 0.758 to 0.992 ([Table 7](#table-7)). These are model predictions and do not establish safety.
+ 
+ ### Molecular Dynamics Descriptors
+ 
+-The study reports twelve 100 ns production trajectories. In the original analysis summaries, P0 and P3 receptor RMSD values were approximately 0.21 to 0.28 nm after initial relaxation, and the radius of gyration remained near 2.1 nm. These observations are consistent with broadly maintained receptor structure in the simulated conditions, subject to confirmation from the original trajectory graphs (Figs. 4 to 8). The separately uploaded tabulation gives compound-specific structural descriptors but does not contain the raw trajectory data needed to independently recompute uncertainties or examine time-dependent dissociation.
+-
+-An initial, uncorrected AM251 ligand placement gave a reported 7.685 nm RMSD and was excluded from the production comparisons. Subsequent placement correction was applied to the production systems. Minimum-distance and contact measurements were used to inspect geometric proximity (Figs. 9 to 12). The original report describes persistent receptor proximity for prioritized P0 and P3 ligands; these observations support continued interaction within the simulated time window, without establishing an experimental affinity or binding mechanism.
+-
+-DCCM and projected FEL assessments are mentioned in the analysis records (Figs. 13 and 14). Their detailed spatial patterns and energetic interpretation cannot be independently verified without the source matrices and figures. They are not used here to assign agonist or antagonist activity.
++The original GROMACS protein descriptor outputs were replotted without the invalid ligand RMSD overlay ([Figure 4](#figure-4), [Figure 5](#figure-5), [Figure 6](#figure-6), [Figure 7](#figure-7), [Figure 8](#figure-8)). The receptor-only systems and the larger interface preparations have different energy, size and exposed-area scales. Backbone RMSD is reported separately from ligand displacement. Residue ordering was checked before selecting the receptor-only RMSF segment of interface outputs. No common plateau or receptor inactivation is inferred from these traces.
++
++Matched-atom interaction analysis covered 14,012 saved frames across twelve systems ([Figure 9](#figure-9), [Figure 10](#figure-10), [Figure 11](#figure-11); [Supplementary Table S1](Supplementary_Information.md#table-s1)). Mean minimum protein–ligand heavy-atom distances ranged from 0.297 to 2.678 nm, mean atom-pair counts below 0.6 nm from 0 to 2168.20, and mean hydrogen-bond counts from 0 to 0.558 under the stated chemical and angular criteria. Six systems lacked a heavy-atom contact below 0.6 nm in their first saved production frame: AM251 (P3), CHEMBL432162 (PPI), 121547889 (PPI), 3992081 (P3), 45803381 (P3), 92261630 (PPI). These starting separations prevent an initially occupied contact pocket from being defined and limit intended-site comparisons. Production data alone do not identify when the separation arose. Compound 2961621 lost all contacts to its initial pocket residues during 55.6–57.0 ns; that finite contact loss does not establish irreversible dissociation. Receptor-aligned ligand configurations ([Figure 12](#figure-12)) and RMSD ([Supplementary Figure S1](Supplementary_Information.md#figure-s1)) distinguish ligand displacement from whole-protein proximity.
++
++Recomputed receptor dynamic cross correlations and separate-system PC1–PC2 occupancy maps are shown in [Figure 13](#figure-13) and [Figure 14](#figure-14). The maps summarize sampled receptor displacement correlations and conformations under the stated finite-trajectory definitions. Their axes are independently derived for each system and are not common reaction coordinates. They provide no evidence of antagonist activity, receptor inactivation or a converged binding free-energy landscape.
+ 
+ ### MM/GBSA Endpoint Energy Estimates
+ 
+ #### Orthosteric site (P0)
+ 
+-AM251 had the most negative P0 endpoint MM/GBSA estimate (−35.06 ± 4.33 kcal/mol), followed by compound 11569386 (−26.30 ± 1.94 kcal/mol), compound 76358219 (−17.19 ± 2.52 kcal/mol), and compound 5505049 (−8.88 ± 1.30 kcal/mol; Table 8). Thus, the reference value was 8.76 kcal/mol more negative than the best newly screened candidate, despite the latter having a more negative docking score. The reported van der Waals component was −46.58 kcal/mol for AM251 and −34.26 kcal/mol for compound 11569386. These are components of the chosen end-point model, not direct measurements of affinity.
++AM251 had the most negative P0 endpoint MM/GBSA estimate (−35.06 ± 4.33 kcal/mol), followed by compound 11569386 (−26.30 ± 1.94 kcal/mol), compound 76358219 (−17.19 ± 2.52 kcal/mol), and compound 5505049 (−8.88 ± 1.30 kcal/mol; [Table 8](#table-8)). Thus, the reference value was 8.76 kcal/mol more negative than the best newly screened candidate, despite the latter having a more negative docking score. The reported van der Waals component was −46.58 kcal/mol for AM251 and −34.26 kcal/mol for compound 11569386. These are components of the chosen end-point model, not direct measurements of affinity.
+ 
+ #### Proposed extracellular site (P3)
+ 
+-Docking ranked compounds 3992081 (−8.5 kcal/mol) and 45803381 (−8.2 kcal/mol) ahead of compound 2961621 (−8.1 kcal/mol). MM/GBSA changed the order: compound 2961621 yielded −7.42 ± 2.42 kcal/mol, compared with −6.72 ± 2.40 kcal/mol for AM251, +0.51 ± 0.13 kcal/mol for compound 3992081, and +0.06 ± 0.03 kcal/mol for compound 45803381 (Table 9). The 0.70 kcal/mol difference between compound 2961621 and AM251 is small relative to the reported frame-level variability. No claim of statistically demonstrated superiority is made. Positive or near-zero endpoint estimates lower the priority of the other two docking hits under this specific calculation but do not prove that they cannot bind experimentally.
++Docking ranked compounds 3992081 (−8.5 kcal/mol) and 45803381 (−8.2 kcal/mol) ahead of compound 2961621 (−8.1 kcal/mol). MM/GBSA changed the order: compound 2961621 yielded −7.42 ± 2.42 kcal/mol, compared with −6.72 ± 2.40 kcal/mol for AM251, +0.51 ± 0.13 kcal/mol for compound 3992081, and +0.06 ± 0.03 kcal/mol for compound 45803381 ([Table 9](#table-9)). The 0.70 kcal/mol difference between compound 2961621 and AM251 is small relative to the reported frame-level variability. No claim of statistically demonstrated superiority is made. Positive or near-zero endpoint estimates lower the priority of the other two docking hits under this specific calculation but do not prove that they cannot bind experimentally.
+ 
+ #### Intracellular interface region (PPI)
+ 
+-The reference AM251 placement gave an estimate of −13.03 ± 2.14 kcal/mol, while the three newly screened compounds returned −3.79 ± 4.94, −1.45 ± 3.81, and +0.04 ± 0.23 kcal/mol for CHEMBL432162, 121547889, and 92261630, respectively (Table 10). These findings do not support prioritizing the selected compounds over the reference at this modeled site. They do not show that the entire interface is intrinsically inaccessible to small molecules, nor do they demonstrate disruption of G protein coupling.
++The reference AM251 placement gave an estimate of −13.03 ± 2.14 kcal/mol, while the three newly screened compounds returned −3.79 ± 4.94, −1.45 ± 3.81, and +0.04 ± 0.23 kcal/mol for CHEMBL432162, 121547889, and 92261630, respectively ([Table 10](#table-10)). These findings do not support prioritizing the selected compounds over the reference at this modeled site. They do not show that the entire interface is intrinsically inaccessible to small molecules, nor do they demonstrate disruption of G protein coupling.
+ 
+ ### Protein-Ligand Interaction Analysis
+ 
+-The provided final-frame interaction summary identifies hydrophobic contacts involving TRP146, TRP150, and TYR157 for compound 11569386, a reported SER92 contact for compound 76358219, and a reported SER227 contact for compound 2961621 (Table 11; Fig. 15). These are provisional geometric interaction assignments for analyzed configurations. The source files disagree on the number of hydrophobic contacts for compound 2961621 (two versus four). A single final-frame interaction is not sufficient evidence that a hydrogen bond persisted throughout 100 ns, and residue labels must be checked against the coordinate numbering in the actual 8ZX5-derived simulation files. Proposed contacts are consequently discussed as modelled interactions rather than experimentally verified pharmacophores.
++The retained custom final-frame contact summary lists six C* contact residues for AM251, six for compound 11569386, seven for compound 76358219 and two for compound 2961621 ([Table 11](#table-11); [Figure 15](#figure-15)). For compound 2961621, SER227A and TYR226A occur at 3.41 and 3.49 Å, with a separate reported SER227A polar proximity at 3.08 Å. Direct recalculation from its final PDB reproduced the two C* contacts. These single-frame historical assignments are not chemically validated hydrogen bonds, and no ECL2 assignment or persistent interaction is inferred.
+ 
+ ### Density Functional Theory Descriptors
+ 
+-The reported HOMO-LUMO gaps were 4.083 eV for compound 76358219, 4.168 eV for compound 11569386, 4.696 eV for AM251, and 4.739 eV for compound 2961621 (Table 12). Compound 76358219, not 11569386, had the smallest gap among those tabulated. The manuscript-derived electrophilicity index for compound 11569386 is approximately 3.368 eV, calculated from its reported HOMO and LUMO energies. These molecular descriptors may help compare properties of the candidate structures, but no direct relation between the gap and experimentally measured receptor activity was established (Figs. 16 and 17).
++ORCA output energies give HOMO–LUMO gaps of 4.0835 eV for 76358219, 4.1679 eV for 11569386, 4.6958 eV for AM251 and 4.7390 eV for 2961621 ([Table 12](#table-12); [Figure 16](#figure-16)). Compound 76358219 has the smallest calculated gap. Compound 11569386 has electrophilicity 3.3696 eV under the stated definition. AM251 used a different basis, limiting numerical comparisons. Electrostatic surfaces depict isolated-ligand potentials ([Figure 17](#figure-17)) and do not establish charge transfer to GPR55 or pharmacological activity.
+ 
+ ### Candidate Prioritization
+ 
+-The cross-method results support further investigation of compounds 11569386 and 76358219 at P0, and compound 2961621 at the candidate P3 region (Table 13). Their prioritization is conditional on reproducing the calculations, confirming the sites and ligand identities, and obtaining experimental binding and functional data. The reference AM251 remains numerically stronger than any novel P0 candidate by MM/GBSA, as reported above.
++Compounds 11569386 and 76358219 are conditional P0 candidates for experimental testing. Compound 2961621 is the most favourable screened P3 candidate under the endpoint model, but its 0.70 kcal/mol difference from AM251 does not establish superiority ([Table 13](#table-13)). Initial contact failures in several comparator systems further limit site-specific ranking. AM251 remains more favourable than every screened P0 candidate under the reported MM/GBSA calculation.
+ 
+ ---
+ 
+ ## Discussion
+ 
+-The principal result of this study is a change in candidate ranking between docking and trajectory-derived MM/GBSA estimates. The strongest orthosteric docking score was obtained for compound 11569386, but the AM251 reference had a more favourable endpoint estimate at that site. At P3, compound 2961621 was third in the selected docking list and first among the newly screened candidates by MM/GBSA. This comparison argues against choosing an experimental shortlist solely by docking score. It does not establish that either computational scoring method reproduces experimental binding affinities.
+-
+-An important distinction concerns the role of AM251. Its deposited pose provides a structure-based reference for GPR55, and the study reports it alongside screened compounds at each site. In the primary structural report, however, AM251 activates GPR55 under the tested G13-signalling conditions [3]. A molecule remaining in the orthosteric pocket during simulation cannot be classified as an antagonist based on that observation alone. Likewise, a predicted contact near the extracellular loop does not demonstrate negative allosteric modulation. Receptor activity would require direct functional experiments, ideally including agonist-dependent concentration-response curves and appropriate receptor-negative controls.
+-
+-The calculated P3 rank change deserves particular care. Endpoint MM/GBSA estimates depend on the force field, solvation model, receptor conformation, treatment of bound water, number of frames, and the omission of ligand and receptor configurational entropy [8,9]. The two nearly zero positive estimates might reflect disrupted or weakly interacting configurations in the analyzed trajectories; the necessary distance traces and trajectory snapshots should be inspected before describing dissociation. The 0.70 kcal/mol difference between the most favourable P3 candidate and AM251 is not adequately resolved by the present single-trajectory data. Independent replica simulations or more rigorous free-energy approaches would be required before a comparative affinity claim could be made.
+-
+-The physical system also limits generalization. All receptor conformations trace back to one active-state structure. Most simulations involved an isolated GPR55 receptor embedded in a simplified POPC membrane, while the PPI systems retained the larger G protein complex. Neither comparison reproduces the full physiological lipid composition or the ensemble of active and inactive receptor states. This matters especially when describing putative allosteric sites and receptor function. The analysis did not measure CB1 or CB2 selectivity, even though off-target pharmacology is an important consideration for compounds intended to probe GPR55.
+-
+-The ADMET screening supplied an additional triage dimension rather than evidence of safety. The high predicted DILI probabilities cannot be dismissed as a known universal class artefact without further evidence, and a threshold-based model probability is not equivalent to a clinically validated risk decision. The source-dependent variation in the reported physicochemical properties, especially for compound 76358219 and AM251, must be resolved against molecular structures and the original SwissADME outputs before submission.
++The principal result of this study is a change in candidate ranking between docking and trajectory-derived MM/GBSA estimates. The most favourable orthosteric docking score among the selected cohort was obtained for compound 11569386, but the AM251 reference had a more favourable endpoint estimate at that site. At P3, compound 2961621 was third in the selected docking list and first among the newly screened candidates by MM/GBSA. This comparison argues against choosing an experimental shortlist solely by docking score. It does not establish that either computational scoring method reproduces experimental binding affinities.
++
++An important distinction concerns the role of AM251. Its deposited pose provides a structure-based reference for GPR55, and the study reports it alongside screened compounds at each site. In the primary structural report, however, AM251 activates GPR55 under the tested G13-signalling conditions [3](#reference-3). A molecule remaining in the orthosteric pocket during simulation cannot be classified as an antagonist based on that observation alone. Likewise, a predicted contact near the extracellular loop does not demonstrate negative allosteric modulation. Receptor activity would require direct functional experiments, ideally including agonist-dependent concentration-response curves and appropriate receptor-negative controls.
++
++The P3 rank change requires care. Endpoint estimates depend on force field, implicit solvent, receptor configuration, sampled frames and omitted configurational entropy [8](#reference-8), [9](#reference-9). Corrected traces show that compounds 3992081 and 45803381 already lacked a contact within 0.6 nm in the first saved frame, so their near-zero estimates cannot be treated as clean comparisons between equally prepared bound poses. AM251 at P3 also starts without such a contact. The 0.70 kcal/mol comparison is unresolved by single trajectories and frame-level standard deviations. Independent replicas from verified bound configurations or stronger free-energy designs would be required for comparative affinity claims.
++
++The physical system also limits generalization. All receptor conformations trace back to one active-state structure. Most simulations involved an isolated GPR55 receptor embedded in a simplified POPC membrane, while the PPI systems retained the receptor–miniGα13 complex. Neither comparison reproduces the full physiological lipid composition or the ensemble of active and inactive receptor states. This matters especially when describing putative allosteric sites and receptor function. The analysis did not measure CB1 or CB2 selectivity, even though off-target pharmacology is an important consideration for compounds intended to probe GPR55.
++
++ADMET predictions provide triage information rather than safety evidence. Candidate SwissADME values were checked against source CSV rows; the missing AM251 prediction row is left unreported. High DILI probabilities remain liabilities requiring further evaluation, not a demonstrated universal model artefact. Differences between RDKit and SwissADME acceptor counts illustrate the need to retain the actual input structures and descriptor definitions.
+ 
+ The interpretation of electronic descriptors also has limits. Frontier-orbital gaps and electrophilicity indices describe calculated properties of individual ligands under a chosen DFT model. They cannot demonstrate charge transfer with particular receptor residues without explicit receptor-ligand electronic calculations. In this manuscript they are presented as structural characterization to support future design work, not as independent proof that the MM/GBSA ranking is correct.
+ 
+-Finally, the absence of a documented AM251 crystallographic redocking test is a concrete reproducibility gap. The structural starting point contains a resolved ligand and therefore permits direct comparison of a predicted and experimental pose. A properly reported redocking RMSD, the original Vina log files, ligand input structures, topology and trajectory files, and complete plotted analyses would materially strengthen the paper. The current analysis is most defensible as a computational prioritization study whose central observation is disagreement between two ranking methods, with experimental binding and pharmacological mechanism unresolved.
++Reproducibility limits remain. An experimental-reference AM251 redocking RMSD is absent; historical cached docking settings are incompletely traceable; full force-field combination rules and ligand mass treatment require production-input review. Some saved MDP files conflict with executed log timesteps, so log values and observed frame spacing are reported separately. The corrected proximity analysis removes invalid atom selections but cannot repair initial preparation errors or certify that endpoint frames represent the intended site. The study is therefore a conditional computational prioritization analysis, with experimental binding, receptor selectivity and pharmacological mechanism unresolved.
+ 
+ ## Conclusion
+ 
+-A three-site computational screen against GPR55 produced a shortlist of candidate ligands whose docking-based order changed upon analysis of 100 ns simulations with MM/GBSA. AM251 had a more favourable endpoint estimate than compound 11569386 at the orthosteric site (−35.06 versus −26.30 kcal/mol), while compound 2961621 gave a slightly more negative estimate than AM251 at the proposed extracellular site (−7.42 versus −6.72 kcal/mol). The P3 comparison does not establish superiority given the available uncertainty information. Compounds 11569386, 76358219, and 2961621 warrant verification as candidate ligands, but their affinity, receptor selectivity, functional activity, and anticancer effects are untested. Crystallographic redocking, corrected and reproducible computational inputs, replicate simulations, and direct binding and signalling assays are the next steps required to assess their biological relevance.
++A three-region computational screen against GPR55 produced candidate rankings that changed under endpoint MM/GBSA analysis of 100 ns trajectories. At P0, AM251 remained more favourable than compound 11569386 (−35.06 versus −26.30 kcal/mol), a difference of 8.76 kcal/mol. At P3, compound 2961621 gave −7.42 kcal/mol versus −6.72 kcal/mol for AM251; superiority is not demonstrated. Corrected atom-matched analysis identified initial protein–ligand separation in six systems, limiting intended-site comparisons. Compounds 11569386, 76358219 and 2961621 remain candidates requiring verification from valid starting configurations and direct binding and signalling assays. Neither docking, endpoint estimates nor isolated-ligand electronic descriptors establish antagonism or anticancer efficacy.
+ 
+ ---
+ 
+@@ -170,13 +174,13 @@
+ 
+ ## Acknowledgements
+ 
+-This study was developed from the author's final-year B.Tech. research project at Amity University Chhattisgarh, Raipur, India. The author acknowledges Dr. Anju Meshram for institutional facilitation of the project. The acknowledgement does not imply authorship or endorsement of the conclusions.
++This project was performed at Amity Institute of Biotechnology, Amity University Chhattisgarh, Raipur, India.
+ 
+ ---
+ 
+ ## Declaration of Generative AI and AI-Assisted Technologies in the Manuscript Preparation Process
+ 
+-During preparation of this manuscript, the author used Claude (Anthropic), Gemini (Google), and ChatGPT (OpenAI) to assist with language revision, editorial organization, and manuscript consistency checks. The author reviewed and edited the resulting material and takes full responsibility for the accuracy, originality, references, and conclusions of the article. This declaration is to be checked by the author against the tools actually used prior to submission.
++During preparation of this manuscript, the author used Claude (Anthropic), Gemini (Google), ChatGPT (OpenAI) and Codex (OpenAI) for language revision, organization, consistency checks and assistance with analysis and document-generation code. The use of Codex for the corrected computational workflow is described in Methods. The author is responsible for reviewing the content, code, references and conclusions and for the final submitted version.
+ 
+ ---
+ 
+@@ -194,43 +198,60 @@
+ 
+ ## Data Availability
+ 
+-Data will be made available on request.
++The supplementary package contains corrected per-frame interaction metrics, system summaries, analysis definitions, source-file checksums and analysis scripts. Original structures, docking inputs, production topologies and trajectories are retained by the author and are available on reasonable request. No public repository accession has been assigned.
+ 
+ ---
+ 
+ ## Tables
+ 
+-### Table 1: Software and Computational Tools
++<a id="table-1"></a>
++
++### Table 1 Software and Computational Tools
++
++
+ 
+ | Software | Version | Application |
+-|----------|---------|-------------|
++| --- | --- | --- |
+ | AutoDock Vina | 1.2.5 | High-throughput virtual screening and precision docking |
+ | AutoDock Tools (ADT) | 1.5.7 | Grid box preparation, receptor PDBQT formatting |
+-| RDKit | 2023.09 | 3D conformer generation (ETKDGv3), MMFF94 minimisation |
++| RDKit | 2023.09 reported; 2026.09.1 reanalysis | 3D conformer generation (ETKDGv3), MMFF94 minimisation |
+ | GROMACS | 2025.4 | All-atom molecular dynamics simulations |
+ | CHARMM-GUI | Web server | Membrane system construction, PDB preprocessing |
+-| ACPYPE / AmberTools | Current | GAFF2 parameterisation, AM1-BCC charges |
++| ACPYPE / AmberTools | Exact historical build unrecorded | GAFF2 parameterisation, AM1-BCC charges |
+ | gmx_MMPBSA | 1.6.1 | MM/GBSA binding free energy calculation |
+-| MDAnalysis | 2.x | Trajectory analysis, DCCM/FEL, Kabsch injection |
+-| ORCA | 5.0 | DFT optimisation, FMO analysis, MEP surfaces |
++| MDAnalysis | 2.x reported | Original analyses and placement scripts |
++| MDTraj | 1.11.2 | Corrected interactions and receptor PCA/DCCM |
++| ORCA | 5.0 reported | DFT optimisation, FMO analysis, MEP surfaces |
+ | SwissADME | Web server | Physicochemical and pharmacokinetic profiling |
+ | ADMET-AI | Web server | Toxicological profiling (98 endpoints) |
+-| PyMOL | 3.x | Structural visualisation |
+-
+-### Table 2: Force Field Assignments for All System Components
++| PyMOL | 3.x reported | Structural visualisation |
++
++
++
++<a id="table-2"></a>
++
++### Table 2 Force Field Assignments for All System Components
++
++
+ 
+ | Component | Force Field |
+-|-----------|-------------|
+-| Protein | CHARMM36m [43], as reported |
++| --- | --- |
++| Protein | CHARMM36m [46](#reference-46), as reported |
+ | POPC lipid | CHARMM lipid parameters; exact files require confirmation |
+-| Ligands | GAFF2 with AM1-BCC charges [21,22,23] |
+-| Water | Explicit TIP3P [25] |
++| Ligands | GAFF2 with AM1-BCC charges [21](#reference-21), [22](#reference-22), [23](#reference-23) |
++| Water | Explicit TIP3P [25](#reference-25) |
+ | Ions | Reported Na⁺/Cl⁻ model; exact parameter set requires confirmation |
+ 
+-### Table 3: Six-Stage NVT/NPT Equilibration Protocol
++
++
++<a id="table-3"></a>
++
++### Table 3 Reported Six-Stage NVT/NPT Equilibration Protocol
++
++
+ 
+ | Stage | Ensemble | Duration | Timestep | Restraint (kJ·mol⁻¹·nm⁻²) |
+-|-------|----------|----------|----------|-----------------------------|
++| --- | --- | --- | --- | --- |
+ | Step 6.1 | NVT | 500 ps | 1 fs | 4,000 |
+ | Step 6.2 | NVT | 500 ps | 1 fs | 2,000 |
+ | Step 6.3 | NPT | 500 ps | 2 fs | 1,000 |
+@@ -238,44 +259,58 @@
+ | Step 6.5 | NPT | 500 ps | 2 fs | 200 |
+ | Step 6.6 | NPT | 500 ps | 2 fs | 50 |
+ 
+-### Table 4: Reported Virtual Screening Summary
+-
+-| Step | Reported input or activity | Reported retained output | Verification status |
+-|------|---------------------------|--------------------------|---------------------|
+-| Pre-screening | 34,660 raw library entries | 10,940 compounds after filtering | Reported in project documentation; original library not supplied |
+-| Docking stage 1 | 10,940 compounds at P0, P3, and PPI; exhaustiveness 8 | Intermediate ranked site lists | Exact unique counts require docking logs |
+-| Docking stage 2 | Focused reranking; exhaustiveness 16 | 571 distinct compounds recorded as advancing | Reported count; site job counts require logs |
+-| Docking stage 3 | Main manuscript reports exhaustiveness 64 | 723 docking jobs, 373 accepted hits | Alternative table reports exhaustiveness 32; reconcile logs |
+-| ADMET shortlist | 25 entries selected per site | 75 site-associated entries | Potential overlaps across sites need checking |
+-| MD shortlist | Three compounds per site and AM251 at each site | Nine screened compounds plus three reference systems | Twelve production systems |
++
++
++<a id="table-4"></a>
++
++### Table 4 Screening Records and Counting Units
++
++
++
++| Step | Reported input or activity | Recorded output | Verification status |
++| --- | --- | --- | --- |
++| Pre-screening | 34,660 raw entries reported | 10,940 compounds reported | Complete library audit not performed |
++| Stage 1 | Saved Python exhaustiveness 8 | Ranked site lists | Alternate grid script exists; execution provenance incomplete |
++| Stage 2 | Saved Python exhaustiveness 16 | 571 candidates in subsequent log | Script retains up to 250 entries/site |
++| Stage 3 | Saved Python exhaustiveness 64, fifteen modes | 723 planned jobs; 372 saved result rows | Hardcoded 32/nine banner; cached-job settings and missing result unresolved |
++| ADMET | Reported 25 entries/site | Reported 75 site-associated entries | Input CSVs located; duplicate-site identities must be distinguished |
++| MD | Nine candidates plus AM251 at three sites | Twelve production trace sets | Exact Kabsch execution count unresolved |
+ 
+ *The intermediate stages involve both distinct chemical structures and site-specific docking jobs. These are not interchangeable counts. No enrichment rate or hit rate is treated as externally validated without the primary screening log.*
+ 
+-### Table 5: Site-Specific Docking Scores for the Selected MD Candidates (AutoDock Vina)
++<a id="table-5"></a>
++
++### Table 5 Site-Specific Docking Scores for the Selected MD Candidates (AutoDock Vina)
++
++
+ 
+ | Order within selected cohort | Compound ID | Target Site | Vina Score (kcal/mol) | Selected for MD |
+-|------|-------------|-------------|----------------------|-----------------|
+-| Control | AM251 | P0 | −9.8 | Yes (reference) |
++| --- | --- | --- | --- | --- |
++| Reference | AM251 | P0 | −9.8 | Yes (reference) |
+ | 1 | **11569386** | P0 (Orthosteric) | **−12.3** | Yes |
+ | 2 | 76358219 | P0 (Orthosteric) | −11.1 | Yes |
+ | 3 | 5505049 | P0 (Orthosteric) | −11.1 | Yes |
+-| Control | AM251 | P3 | −8.1 | Yes (reference) |
+-| 1 | **3992081** | P3 (Allosteric) | −8.5 | Yes |
+-| 2 | 45803381 | P3 (Allosteric) | −8.2 | Yes |
+-| 3 | **2961621** | P3 (Allosteric) | −8.1 | Yes |
+-| Control | AM251 | PPI | −8.4 | Yes (reference) |
++| Reference | AM251 | P3 | −8.1 | Yes (reference) |
++| 1 | **3992081** | P3 (candidate region) | −8.5 | Yes |
++| 2 | 45803381 | P3 (candidate region) | −8.2 | Yes |
++| 3 | **2961621** | P3 (candidate region) | −8.1 | Yes |
++| Reference | AM251 | PPI | −8.4 | Yes (reference) |
+ | 1 | CHEMBL432162 | PPI (Interface) | −9.6 | Yes |
+ | 2 | 92261630 | PPI (Interface) | −9.1 | Yes |
+ | 3 | 121547889 | PPI (Interface) | −8.6 | Yes |
+ 
+-*Ordering refers only to the compounds selected for MD, not the full screened library. The standalone screening table additionally reports unselected orthosteric hits 124138019 (−11.4 kcal/mol) and 73952742 (−11.3 kcal/mol), both ahead of the selected compound 76358219 (−11.1 kcal/mol). Original screening logs are needed for a complete ranked list.*
+-
+-### Table 6: Reported Physicochemical and Pharmacokinetic Estimates for the Selected Compounds
++*Ordering applies only to compounds selected for MD. Other recorded orthosteric entries include 124138019 (−11.4 kcal/mol) and 73952742 (−11.3 kcal/mol), ahead of selected compound 76358219. Selection and global docking rank are different quantities.*
++
++<a id="table-6"></a>
++
++### Table 6 Reported Physicochemical and Pharmacokinetic Estimates for the Selected Compounds
++
++
+ 
+ | Compound | Site | MW (Da) | Consensus logP | HBD | HBA | TPSA (Å²) | Predicted GI absorption | Predicted BBB permeation |
+-|----------|------|--------:|---------------:|----:|----:|----------:|-------------------------|--------------------------|
++| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+ | 11569386 | P0 | 488.88 | 3.62 | 1 | 6 | 108.36 | High | No |
+-| 76358219 | P0 | 412.42 | 2.04 | 4 | 7 | 149.94 | Low | No |
++| 76358219 | P0 | 412.42 | 2.04 | 4 | 6 | 149.94 | Low | No |
+ | 5505049 | P0 | 456.92 | 4.52 | 0 | 4 | 58.97 | High | Yes |
+ | 3992081 | P3 | 369.38 | 1.99 | 2 | 4 | 108.03 | High | No |
+ | 45803381 | P3 | 338.36 | 1.82 | 2 | 4 | 76.66 | High | No |
+@@ -283,14 +318,17 @@
+ | CHEMBL432162 | PPI | 411.46 | 3.20 | 1 | 6 | 100.55 | High | No |
+ | 92261630 | PPI | 386.40 | 1.91 | 1 | 4 | 83.55 | High | No |
+ | 121547889 | PPI | 381.47 | 2.51 | 1 | 4 | 82.43 | High | No |
+-| AM251 (reference) | P0, P3, PPI | 555.24 | Not independently confirmed from raw SwissADME output | Not confirmed | Not confirmed | Not confirmed | Not confirmed | Not confirmed |
+-
+-*Compound entries are transcribed from the separately uploaded `Tables_ADMET_Docking.md`, which identifies CSV outputs as its source, rather than the conflicting values in the initial manuscript. These remain provisional until checked against original SMILES and SwissADME output files. AM251 molecular formula C22H21Cl2IN4O and mass 555.24 Da were checked against the ChEBI reference entry. The standalone table's alternative formula and mass for AM251 are incorrect. The assigned GI and BBB fields reflect predictions, not measured transport.*
+-
+-### Table 7: ADMET-AI Toxicological Profiles: Final MD Candidate Panel
++
++*Values reproduce the site-matched original SwissADME CSV. Compound 76358219 has six acceptors under that source definition. AM251 predictions are omitted because its raw row was not recovered. GI absorption and BBB permeation are predictions, not measured transport.*
++
++<a id="table-7"></a>
++
++### Table 7 ADMET-AI Toxicological Profiles: Final MD Candidate Panel
++
++
+ 
+ | Compound | Target Site | AMES Prob. | hERG Prob. | DILI Prob. | Status |
+-|----------|-------------|-----------|-----------|-----------|--------|
++| --- | --- | --- | --- | --- | --- |
+ | **11569386** | P0 | 0.062 | 0.485 | 0.992 | Below screening threshold |
+ | 76358219 | P0 | 0.532* | 0.518 | 0.982 | Below screening threshold |
+ | 5505049 | P0 | 0.433 | 0.493 | 0.974 | Below screening threshold |
+@@ -301,158 +339,462 @@
+ | 92261630 | PPI | 0.283 | 0.074 | 0.917 | Below screening threshold |
+ | 121547889 | PPI | 0.097 | 0.417 | 0.764 | Below screening threshold |
+ 
+-*The 0.60 cut-off was used for computational selection only. Probabilities are model predictions rather than demonstrated toxicities. The original raw output should be checked before final submission.*
+-
+-### Table 8: MM/GBSA Binding Free Energy Decomposition: Orthosteric Site P0 (kcal/mol)
++*The 0.60 threshold concerns Ames and hERG computational triage only. DILI probabilities are retained as predicted liabilities; no entry is classified as safe.*
++
++<a id="table-8"></a>
++
++### Table 8 MM/GBSA Endpoint Components at P0 in kcal per mol
++
++
+ 
+ | Compound | ΔEvdW | ΔEelec | ΔGGB | ΔGnp | ΔGbind (Total) |
+-|----------|--------|--------|------|------|----------------|
+-| AM251 (control) | −46.58 ± 4.00 | −18.62 ± 7.86 | +35.79 ± 5.52 | −5.65 ± 0.41 | **−35.06 ± 4.33** |
++| --- | --- | --- | --- | --- | --- |
++| AM251 (reference) | −46.58 ± 4.00 | −18.62 ± 7.86 | +35.79 ± 5.52 | −5.65 ± 0.41 | **−35.06 ± 4.33** |
+ | **11569386** | **−34.26 ± 2.48** | −5.14 ± 1.66 | +17.09 ± 1.80 | −3.99 ± 0.19 | **−26.30 ± 1.94** |
+ | 76358219 | −24.54 ± 2.90 | −8.73 ± 3.03 | +19.59 ± 2.96 | −3.51 ± 0.35 | **−17.19 ± 2.52** |
+ | 5505049 | −13.48 ± 1.84 | −4.30 ± 1.34 | +10.47 ± 0.79 | −1.57 ± 0.18 | **−8.88 ± 1.30** |
+ 
+-### Table 9: MM/GBSA Endpoint Components at the Proposed Secondary Site P3 (kcal/mol)
++
++
++<a id="table-9"></a>
++
++### Table 9 MM/GBSA Endpoint Components at the Proposed Secondary Site P3 (kcal/mol)
++
++
+ 
+ | Compound | Vina Score | ΔEvdW | ΔEelec | ΔGGB | ΔGnp | ΔGbind (Total) | Status |
+-|----------|-----------|-------|--------|------|------|----------------|--------|
++| --- | --- | --- | --- | --- | --- | --- | --- |
+ | AM251 (reference) | −8.1 | −9.66 ± 3.14 | +0.10 ± 1.93 | +4.08 ± 2.17 | −1.24 ± 0.37 | **−6.72 ± 2.40** | Reference estimate |
+ | **2961621** | −8.1 | **−10.05 ± 2.52** | +0.47 ± 1.35 | +3.52 ± 1.27 | −1.36 ± 0.29 | **−7.42 ± 2.42** | Prioritized estimate |
+ | 45803381 | −8.2 | −0.05 ± 0.01 | +0.07 ± 0.44 | +0.04 ± 0.47 | +0.00 ± 0.00 | **+0.06 ± 0.03** | Deprioritized under MM/GBSA |
+ | 3992081 | −8.5 | −0.35 ± 0.18 | +1.90 ± 0.86 | −1.04 ± 0.86 | −0.00 ± 0.01 | **+0.51 ± 0.13** | Deprioritized under MM/GBSA |
+ 
+-### Table 10: MM/GBSA Endpoint Estimates for the Intracellular Interface Region
++
++
++<a id="table-10"></a>
++
++### Table 10 MM/GBSA Endpoint Estimates for the Intracellular Interface Region
++
++
+ 
+ | Compound | Vina Score (kcal/mol) | ΔGbind (kcal/mol) | Status |
+-|----------|-----------------------|-------------------|--------|
+-| AM251 (control) | −8.4 | −13.03 ± 2.14 | Reference estimate |
++| --- | --- | --- | --- |
++| AM251 (reference) | −8.4 | −13.03 ± 2.14 | Reference estimate |
+ | CHEMBL432162 | −9.6 | −3.79 ± 4.94 | Lower-priority estimate |
+ | 121547889 | −8.6 | −1.45 ± 3.81 | Lower-priority estimate |
+ | 92261630 | −9.1 | +0.04 ± 0.23 | Deprioritized estimate |
+ 
+-### Table 11: Reported Geometric Contacts in the Final-Frame Interaction Analysis
+-
+-| Compound | Reported hydrogen-bond residue | Reported geometric distance (Å) | Reported hydrophobic contacts |
+-|----------|-----------------------|-----------------|----------------------|
+-| AM251 (control) | LYS80A | N/A | PHE246A, MET274A, LEU193A, ILE169A (×6) |
+-| | GLN89A | N/A | |
+-| Compound 11569386 | None (0 H-bonds) | N/A | TRP146A, TRP150A, TYR157A, LEU96A, VAL149A, VAL103A (×6) |
+-| Compound 76358219 | SER92A | 3.31 | PHE269A, ILE247A, LEU193A, VAL108A (×7) |
+-| Compound 2961621 | SER227A (ECL2) | N/A | Contact count unresolved: 2 in the standalone PLIP table, 4 in the manuscript narrative |
+-
+-### Table 12: Computed Frontier-Orbital and Conceptual DFT Descriptors (B3LYP/6-31G*)
+-
+-| Compound | E_HOMO (eV) | E_LUMO (eV) | ΔE (eV) | η (eV) | σ (eV⁻¹) | ω (eV) | Dipole (D) |
+-|----------|-------------|-------------|---------|--------|----------|--------|-----------|
+-| **76358219** | −5.748 | −1.665 | **4.083** | 2.042 | 0.245 | 3.366 | **13.766** |
+-| **11569386** | −5.832 | −1.664 | **4.168** | 2.084 | 0.240 | **3.368** | 3.621 |
+-| AM251 (control) | −6.032 | −1.337 | 4.696 | 2.348 | 0.213 | 2.888 | 2.621 |
+-| 2961621 | −5.866 | −1.127 | 4.739 | 2.370 | 0.211 | 2.581 | 3.885 |
+-
+-ΔE = HOMO–LUMO energy gap; η = chemical hardness; σ = chemical softness; ω = electrophilicity index.
+-
+-### Table 13: Cross-Method Prioritization Summary
++
++
++<a id="table-11"></a>
++
++### Table 11 Reported Geometric Contacts in the Final-Frame Interaction Analysis
++
++
++
++| Compound | Reported polar proximity | Reported distance (Å) | Residues in saved custom C* contact summary |
++| --- | --- | --- | --- |
++| AM251 | LYS80A (reported in both directions) | 2.77 | LEU270A, PHE246A, MET274A, GLN249A, PHE169A, VAL242A (6) |
++| 11569386 | None reported | Not reported | TRP146A, TRP150A, TYR157A, LEU96A, VAL149A, VAL103A (6) |
++| 76358219 | SER92A | 3.31 | SER92A, TRP150A, SER153A, LEU93A, LEU96A, ILE154A, CYS99A (7) |
++| 2961621 | SER227A | 3.08 | SER227A, TYR226A (2) |
++
++These are transcribed custom geometric assignments, not independently validated PLIP interactions. The algorithm uses C* atom names, and some listed ligand atoms are labelled CL. Its reported hydrogen-bond labels are downgraded to polar proximity because chemical typing and angular tests were not enforced.
++
++<a id="table-12"></a>
++
++### Table 12 Computed frontier-orbital descriptors: B3LYP/6-31G* for candidates; B3LYP/def2-SVP with def2/J for AM251.
++
++
++
++| Compound | HOMO (eV) | LUMO (eV) | Gap (eV) | Hardness (eV) | Softness (eV⁻¹) | Electrophilicity (eV) | Dipole (D) |
++| --- | --- | --- | --- | --- | --- | --- | --- |
++| AM251 | -6.0324 | -1.3366 | 4.6958 | 2.3479 | 0.2130 | 2.8910 | 2.6211 |
++| 11569386 | -5.8315 | -1.6636 | 4.1679 | 2.0840 | 0.2399 | 3.3696 | 3.6208 |
++| 2961621 | -5.8660 | -1.1270 | 4.7390 | 2.3695 | 0.2110 | 2.5798 | 3.8847 |
++| 76358219 | -5.7485 | -1.6650 | 4.0835 | 2.0417 | 0.2449 | 3.3648 | 13.7656 |
++
++Gap=L−H; hardness=gap/2; softness=1/(2×hardness); electrophilicity=[(H+L)/2]²/(2×hardness). Dipoles agree with the original single-point output values.
++
++<a id="table-13"></a>
++
++### Table 13 Cross-Method Prioritization Summary
++
++
+ 
+ | Compound | Target site | Endpoint MM/GBSA estimate (kcal/mol) | HOMO-LUMO gap (eV) | Interpretation in this study |
+-|----------|-------------|---------------------------------------|-------------------|-----------------------------|
+-| AM251 (reference) | P0 | −35.06 ± 4.33 | 4.696 | Most negative P0 estimate; known GPR55-active structural ligand |
+-| 11569386 | P0 | −26.30 ± 1.94 | 4.168 | First newly screened P0 candidate by MM/GBSA |
+-| 76358219 | P0 | −17.19 ± 2.52 | 4.083 | Secondary newly screened P0 candidate |
++| --- | --- | --- | --- | --- |
++| AM251 (reference) | P0 | −35.06 ± 4.33 | 4.6958 | Most negative P0 estimate; known GPR55-active structural ligand |
++| 11569386 | P0 | −26.30 ± 1.94 | 4.1679 | First newly screened P0 candidate by MM/GBSA |
++| 76358219 | P0 | −17.19 ± 2.52 | 4.0835 | Secondary newly screened P0 candidate |
+ | 5505049 | P0 | −8.88 ± 1.30 | Not calculated | Lower-priority screened P0 candidate |
+-| 2961621 | P3 | −7.42 ± 2.42 | 4.739 | Most negative screened P3 estimate; difference from reference unresolved |
+-| AM251 (reference) | P3 | −6.72 ± 2.40 | 4.696 | P3 reference placement |
++| 2961621 | P3 | −7.42 ± 2.42 | 4.7390 | Most negative screened P3 estimate; difference from reference unresolved |
++| AM251 (reference) | P3 | −6.72 ± 2.40 | 4.6958 | P3 reference placement |
+ | 45803381 | P3 | +0.06 ± 0.03 | Not calculated | Deprioritized after endpoint calculation |
+ | 3992081 | P3 | +0.51 ± 0.13 | Not calculated | Deprioritized after endpoint calculation |
+-| AM251 (reference) | PPI | −13.03 ± 2.14 | 4.696 | Interface reference placement |
++| AM251 (reference) | PPI | −13.03 ± 2.14 | 4.6958 | Interface reference placement |
+ | CHEMBL432162 | PPI | −3.79 ± 4.94 | Not calculated | Lower-priority screened interface candidate |
+ | 121547889 | PPI | −1.45 ± 3.81 | Not calculated | Lower-priority screened interface candidate |
+ | 92261630 | PPI | +0.04 ± 0.23 | Not calculated | Deprioritized after endpoint calculation |
+ 
+ *Values are endpoint MM/GBSA mean ± reported frame-level standard deviation. No entry is classified as an experimentally validated antagonist or non-binder. Site P3 remains a putative secondary region, not a pharmacologically established allosteric site.*
+ 
+----
+-
+ ## References
+ 
+-[1] Andradas C, Caffarel MM, Pérez-Gómez E, Salazar M, Lorente M, Velasco G, et al. The orphan G protein-coupled receptor GPR55 promotes cancer cell proliferation via ERK. Oncogene 2011;30:245–52. https://doi.org/10.1038/onc.2010.402.
+-[2] Ferro R, Adamska A, Lattanzio R, Mavrommati I, Edling CE, Arifin SA, et al. GPR55 signalling promotes proliferation of pancreatic cancer cells and tumour growth in mice, and its inhibition increases effects of gemcitabine. Oncogene 2018;37:6368–82. https://doi.org/10.1038/s41388-018-0390-1.
+-[3] Xia R, Yuan Q, Wang N, Hou L, Abe J, Song J, et al. Structural insight into GPR55 ligand recognition and G-protein coupling. Cell Res 2025;35:76–79. https://doi.org/10.1038/s41422-024-01044-w.
+-[4] Berman HM, Westbrook J, Feng Z, Gilliland G, Bhat TN, Weissig H, et al. The Protein Data Bank. Nucleic Acids Res 2000;28:235–42. https://doi.org/10.1093/nar/28.1.235.
+-[5] Claff T, Ebenhoch R, Kley JT, Magarkar A, Nar H, Weichert D, et al. Structural basis for lipid-mediated activation of G protein-coupled receptor GPR55. Nat Commun 2025;16:1973. https://doi.org/10.1038/s41467-025-57204-y.
+-[6] Eberhardt J, Santos-Martins D, Tillack AF, Forli S. AutoDock Vina 1.2.0: new docking methods, expanded force field, and Python bindings. J Chem Inf Model 2021;61:3891–8. https://doi.org/10.1021/acs.jcim.1c00203.
+-[7] Trott O, Olson AJ. AutoDock Vina: improving the speed and accuracy of docking with a new scoring function, efficient optimization, and multithreading. J Comput Chem 2010;31:455–61. https://doi.org/10.1002/jcc.21334.
+-[8] Valdés-Tresanco MS, Valdés-Tresanco ME, Valiente PA, Moreno E. gmx_MMPBSA: a new tool to perform end-State free energy calculations with GROMACS. J Chem Theory Comput 2021;17:6281–91. https://doi.org/10.1021/acs.jctc.1c00645.
+-[9] Onufriev A, Bashford D, Case DA. Exploring protein native states and large-scale conformational changes with a modified generalized Born model. Proteins 2004;55:383–94. https://doi.org/10.1002/prot.20033.
+-[10] Jo S, Kim T, Iyer VG, Im W. CHARMM-GUI: A web-based graphical user interface for CHARMM. J Comput Chem 2008;29:1859–65. https://doi.org/10.1002/jcc.20945.
+-[11] Olsson MHM, Søndergaard CR, Rostkowski M, Jensen JH. PROPKA3: consistent treatment of internal and surface residues in empirical pKa predictions. J Chem Theory Comput 2011;7:525–37. https://doi.org/10.1021/ct100578z.
+-[12] Morris GM, Huey R, Lindstrom W, Sanner MF, Belew RK, Goodsell DS, et al. AutoDock4 and AutoDockTools4: automated docking with selective receptor flexibility. J Comput Chem 2009;30:2785–91. https://doi.org/10.1002/jcc.21256.
+-[13] Mendez D, Gaulton A, Bento AP, Chambers J, De Veij M, Félix E, et al. ChEMBL: towards direct deposition of bioassay data. Nucleic Acids Res 2019;47:D930–40. https://doi.org/10.1093/nar/gky1075.
+-[14] Kim S, Chen J, Cheng T, Gindulyte A, He J, He S, et al. PubChem 2023 update. Nucleic Acids Res 2023;51:D1373–80. https://doi.org/10.1093/nar/gkac956.
+-[15] Lipinski CA, Lombardo F, Dominy BW, Feeney PJ. Experimental and computational approaches to estimate solubility and permeability in drug discovery and development settings. Adv Drug Deliv Rev 1997;23:3–25. https://doi.org/10.1016/S0169-409X(96)00423-1.
+-[16] RDKit: Open-source cheminformatics software. https://www.rdkit.org. Accessed 2024.
+-[17] Halgren TA. Merck molecular force field. I. Basis, form, scope, parameterization, and performance of MMFF94. J Comput Chem 1996;17:490–519. https://doi.org/10.1002/(SICI)1096-987X(199604)17:5/6%3C490::AID-JCC1%3E3.0.CO;2-P.
+-[18] Gasteiger J, Marsili M. Iterative partial equalization of orbital electronegativity: a rapid access to atomic charges. Tetrahedron 1980;36:3219–28. https://doi.org/10.1016/0040-4020(80)80168-2.
+-[19] Daina A, Michielin O, Zoete V. SwissADME: a free web tool to evaluate pharmacokinetics, drug-likeness and medicinal chemistry friendliness of small molecules. Sci Rep 2017;7:42717. https://doi.org/10.1038/srep42717.
++<a id="reference-1"></a>
++
++[1] Andradas C, Caffarel MM, Pérez-Gómez E, Salazar M, Lorente M, Velasco G, et al. The orphan G protein-coupled receptor GPR55 promotes cancer cell proliferation via ERK. Oncogene 2011;30:245-252. https://doi.org/10.1038/onc.2010.402.
++
++<a id="reference-2"></a>
++
++[2] Ferro R, Adamska A, Lattanzio R, Mavrommati I, Edling CE, Arifin SA, et al. GPR55 signalling promotes proliferation of pancreatic cancer cells and tumour growth in mice, and its inhibition increases effects of gemcitabine. Oncogene 2018;37:6368-6382. https://doi.org/10.1038/s41388-018-0390-1.
++
++<a id="reference-3"></a>
++
++[3] Xia R, Yuan Q, Wang N, Hou L, Abe J, Song J, et al. Structural insight into GPR55 ligand recognition and G-protein coupling. Cell Research 2025;35:76–79. https://doi.org/10.1038/s41422-024-01044-w.
++
++<a id="reference-4"></a>
++
++[4] Berman HM, Westbrook J, Feng Z, Gilliland G, Bhat TN, Weissig H, et al. The Protein Data Bank. Nucleic Acids Research 2000;28:235–242. https://doi.org/10.1093/nar/28.1.235.
++
++<a id="reference-5"></a>
++
++[5] Claff T, Ebenhoch R, Kley JT, Magarkar A, Nar H, Weichert D. Structural basis for lipid-mediated activation of G protein-coupled receptor GPR55. Nature Communications 2025;16:1973. https://doi.org/10.1038/s41467-025-57204-y.
++
++<a id="reference-6"></a>
++
++[6] Eberhardt J, Santos-Martins D, Tillack AF, Forli S. AutoDock Vina 1.2.0: New Docking Methods, Expanded Force Field, and Python Bindings. Journal of Chemical Information and Modeling 2021;61:3891-3898. https://doi.org/10.1021/acs.jcim.1c00203.
++
++<a id="reference-7"></a>
++
++[7] Trott O, Olson AJ. AutoDock Vina: Improving the speed and accuracy of docking with a new scoring function, efficient optimization, and multithreading. Journal of Computational Chemistry 2010;31:455-461. https://doi.org/10.1002/jcc.21334.
++
++<a id="reference-8"></a>
++
++[8] Valdés-Tresanco MS, Valdés-Tresanco ME, Valiente PA, Moreno E. gmx_MMPBSA: A New Tool to Perform End-State Free Energy Calculations with GROMACS. Journal of Chemical Theory and Computation 2021;17:6281-6291. https://doi.org/10.1021/acs.jctc.1c00645.
++
++<a id="reference-9"></a>
++
++[9] Onufriev A, Bashford D, Case DA. Exploring protein native states and large‐scale conformational changes with a modified generalized born model. Proteins: Structure, Function, and Bioinformatics 2004;55:383-394. https://doi.org/10.1002/prot.20033.
++
++<a id="reference-10"></a>
++
++[10] Jo S, Kim T, Iyer VG, Im W. CHARMM‐GUI: A web‐based graphical user interface for CHARMM. Journal of Computational Chemistry 2008;29:1859-1865. https://doi.org/10.1002/jcc.20945.
++
++<a id="reference-11"></a>
++
++[11] Olsson MHM, Søndergaard CR, Rostkowski M, Jensen JH. PROPKA3: Consistent Treatment of Internal and Surface Residues in Empirical pKa Predictions. Journal of Chemical Theory and Computation 2011;7:525-537. https://doi.org/10.1021/ct100578z.
++
++<a id="reference-12"></a>
++
++[12] Morris GM, Huey R, Lindstrom W, Sanner MF, Belew RK, Goodsell DS, et al. AutoDock4 and AutoDockTools4: Automated docking with selective receptor flexibility. Journal of Computational Chemistry 2009;30:2785-2791. https://doi.org/10.1002/jcc.21256.
++
++<a id="reference-13"></a>
++
++[13] Mendez D, Gaulton A, Bento AP, Chambers J, De Veij M, Félix E, et al. ChEMBL: towards direct deposition of bioassay data. Nucleic Acids Research 2019;47:D930-D940. https://doi.org/10.1093/nar/gky1075.
++
++<a id="reference-14"></a>
++
++[14] Kim S, Chen J, Cheng T, Gindulyte A, He J, He S, et al. PubChem 2023 update. Nucleic Acids Research 2023;51:D1373-D1380. https://doi.org/10.1093/nar/gkac956.
++
++<a id="reference-15"></a>
++
++[15] Lipinski CA, Lombardo F, Dominy BW, Feeney PJ. Experimental and computational approaches to estimate solubility and permeability in drug discovery and development settings. Advanced Drug Delivery Reviews 1997;23:3-25. https://doi.org/10.1016/s0169-409x(96)00423-1.
++
++<a id="reference-16"></a>
++
++[16] RDKit. RDKit open source cheminformatics software. https://www.rdkit.org/. Accessed 17 October 2026.
++
++<a id="reference-17"></a>
++
++[17] Halgren TA. Merck molecular force field. I. Basis, form, scope, parameterization, and performance of MMFF94. Journal of Computational Chemistry 1996;17:490-519. https://doi.org/10.1002/(sici)1096-987x(199604)17:5/6%3C490::aid-jcc1%3E3.0.co;2-p.
++
++<a id="reference-18"></a>
++
++[18] Gasteiger J, Marsili M. Iterative partial equalization of orbital electronegativity–a rapid access to atomic charges. Tetrahedron 1980;36:3219-3228. https://doi.org/10.1016/0040-4020(80)80168-2.
++
++<a id="reference-19"></a>
++
++[19] Daina A, Michielin O, Zoete V. SwissADME: a free web tool to evaluate pharmacokinetics, drug-likeness and medicinal chemistry friendliness of small molecules. Scientific Reports 2017;7:42717. https://doi.org/10.1038/srep42717.
++
++<a id="reference-20"></a>
++
+ [20] Swanson K, Walther P, Leitz J, Mukherjee S, Wu JC, Shivnaraine RV, et al. ADMET-AI: a machine learning ADMET platform for evaluation of large-scale chemical libraries. Bioinformatics 2024;40:btae416. https://doi.org/10.1093/bioinformatics/btae416.
+-[21] Sousa Da Silva AW, Vranken WF. ACPYPE - AnteChamber PYthon Parser interfacE. BMC Res Notes 2012;5:367. https://doi.org/10.1186/1756-0500-5-367.
+-[22] Wang J, Wolf RM, Caldwell JW, Kollman PA, Case DA. Development and testing of a general amber force field. J Comput Chem 2004;25:1157–74. https://doi.org/10.1002/jcc.20035.
+-[23] Jakalian A, Bush BL, Jack DB, Bayly CI. Fast, efficient generation of high-quality atomic charges. AM1-BCC model: I. Method. J Comput Chem 2000;21:132–46. https://doi.org/10.1002/(SICI)1096-987X(20000130)21:2<132::AID-JCC5>3.0.CO;2-P.
+-[24] Wu EL, Cheng X, Jo S, Rui H, Song KC, Dávila-Contreras EM, et al. CHARMM-GUI Membrane Builder toward realistic biological membrane simulations. J Comput Chem 2014;35:1997–2004. https://doi.org/10.1002/jcc.23702.
+-[25] Jorgensen WL, Chandrasekhar J, Madura JD, Impey RW, Klein ML. Comparison of simple potential functions for simulating liquid water. J Chem Phys 1983;79:926–35. https://doi.org/10.1063/1.445869.
+-[26] Kabsch W. A solution for the best rotation to relate two sets of vectors. Acta Crystallogr Sect A 1976;32:922–3. https://doi.org/10.1107/S0567739476001873.
+-[27] Michaud-Agrawal N, Denning EJ, Woolf TB, Beckstein O. MDAnalysis: a toolkit for the analysis of molecular dynamics simulations. J Comput Chem 2011;32:2319–27. https://doi.org/10.1002/jcc.21787.
+-[28] Gowers RJ, Linke M, Barnoud J, Reddy TJE, Melo MN, Seyler SL, et al. MDAnalysis: a Python package for the rapid analysis of molecular dynamics simulations. Proceedings of the 15th Python in Science Conference 2016:98–105. https://doi.org/10.25080/Majora-629e541a-00e.
+-[29] Abraham MJ, Murtola T, Schulz R, Páll S, Smith JC, Hess B, et al. GROMACS: high performance molecular simulations through multi-level parallelism from laptops to supercomputers. SoftwareX 2015;1–2:19–25. https://doi.org/10.1016/j.softx.2015.06.001.
+-[30] Bussi G, Donadio D, Parrinello M. Canonical sampling through velocity rescaling. J Chem Phys 2007;126:014101. https://doi.org/10.1063/1.2408420.
+-[31] Bernetti M, Bussi G. Pressure control using stochastic cell rescaling. J Chem Phys 2020;153:114107. https://doi.org/10.1063/5.0020514.
+-[32] Hopkins CW, Le Grand S, Walker RC, Roitberg AE. Long-time-step molecular dynamics through hydrogen mass repartitioning. J Chem Theory Comput 2015;11:1864–74. https://doi.org/10.1021/ct5010406.
+-[33] Darden T, York D, Pedersen L. Particle mesh Ewald: an N·log(N) method for Ewald sums in large systems. J Chem Phys 1993;98:10089–92. https://doi.org/10.1063/1.464397.
+-[34] Hess B, Bekker H, Berendsen HJC, Fraaije JGEM. LINCS: a linear constraint solver for molecular simulations. J Comput Chem 1997;18:1463–72. https://doi.org/10.1002/(SICI)1096-987X(199709)18:12<1463::AID-JCC4>3.0.CO;2-H.
+-[35] Adasme MF, Linnemann KL, Bolz SN, Kaiser F, Salentin S, Haupt VJ, et al. PLIP 2021: expanding the scope of the protein–ligand interaction profiler to DNA and RNA. Nucleic Acids Res 2021;49:W530–4. https://doi.org/10.1093/nar/gkab294.
+-[36] Neese F. The ORCA program system. Wiley Interdiscip Rev Comput Mol Sci 2012;2:73–8. https://doi.org/10.1002/wcms.81.
+-[37] Neese F. Software update: the ORCA program system, version 5.0. Wiley Interdiscip Rev Comput Mol Sci 2022;12:e1606. https://doi.org/10.1002/wcms.1606.
+-[38] Becke AD. A new mixing of Hartree–Fock and local density-functional theories. J Chem Phys 1993;98:1372–7. https://doi.org/10.1063/1.464304.
+-[39] Lee C, Yang W, Parr RG. Development of the Colle-Salvetti correlation-energy formula into a functional of the electron density. Phys Rev B 1988;37:785–9. https://doi.org/10.1103/PhysRevB.37.785.
+-[40] Hehre WJ, Ditchfield R, Pople JA. Self-consistent molecular orbital methods. XII. Further extensions of Gaussian-type basis sets for use in molecular orbital studies of organic molecules. J Chem Phys 1972;56:2257–61. https://doi.org/10.1063/1.1677527.
+-[41] Koopmans T. Über die Zuordnung von Wellenfunktionen und Eigenwerten zu den einzelnen Elektronen eines Atoms. Physica 1934;1:104–13. https://doi.org/10.1016/S0031-8914(34)90011-2.
+-[42] Parr RG, Szentpály LV, Liu S. Electrophilicity index. J Am Chem Soc 1999;121:1922–4. https://doi.org/10.1021/ja983494x.
+-[43] Huang J, Rauscher S, Nawrocki G, Ran T, Feig M, de Groot BL, et al. CHARMM36m: an improved force field for folded and intrinsically disordered proteins. Nat Methods 2017;14:71–3. https://doi.org/10.1038/nmeth.4067.
+-[44] Schrödinger LLC. The PyMOL Molecular Graphics System, Version 3.0. New York, NY: Schrödinger LLC; 2023.
+-
+----
+-
+-## List of Figures
+-
+-**Fig. 1.** Structure of AM251-bound GPR55 in complex with engineered miniGα13 (PDB: 8ZX5) and the three targeted regions. The transmembrane bundle is shown in ribbon representation. Binding sites are indicated by surface cavities: orthosteric pocket P0 (TRP146A/TRP150A aromatic sub-pocket, transmembrane core), allosteric cavity P3 (ECL2-proximal extracellular loop region), and the intracellular GPR55–Gα13 protein–protein interface (PPI). Grid box centres and search space dimensions for each site are indicated.
+-
+-**Fig. 2.** Coordinate alignment procedure used for membrane simulation input. The procedure includes Cα-based protein superposition, transformation of ligand coordinates, ligand heavy-atom alignment and local removal of overlapping waters. An initial uncorrected AM251 placement gave a reported ligand RMSD of 7.685 nm. The corresponding underlying plot is required before this figure can be finalized.
+-
+-**Fig. 3.** Docking poses and static PLIP interaction profiles for the nine MD candidates. Representative AutoDock Vina poses (exhaustiveness = 64) for the three P0 leads (11569386, 76358219, 5505049), three P3 leads (2961621, 3992081, 45803381), and three PPI leads (CHEMBL432162, 121547889, 92261630) shown in PyMOL [44] surface representation with key interacting residues highlighted.
+-
+-**Fig. 4.** Recorded potential-energy trajectories for the simulation systems. The energy scale differs between receptor-only and receptor-miniGα13 systems because of their different system sizes. Equilibration and convergence need assessment from the original time series rather than the visual appearance of a plateau alone.
+-
+-**Fig. 5.** Receptor backbone Cα RMSD time series over 100 ns for the P0 and P3 systems. The manuscript summary reports typical RMSD values of approximately 0.21–0.28 nm after relaxation; individual trajectories and time windows require direct numerical comparison. Backbone RMSD does not by itself establish ligand affinity.
+-
+-**Fig. 6.** Radius of gyration (Rg) over 100 ns for P0 and P3 systems. The reported mean values are generally near 2.1 nm; system-specific trends and uncertainty should be read from the underlying trajectories.
+-
+-**Fig. 7.** Solvent-accessible surface area (SASA) traces over 100 ns for P0, P3, and interface complexes. The standalone numerical table reports means of approximately 159–172 nm² for P0 and P3 complexes, with larger values for the full interface systems. Several plotted traces vary over time, so a universal 155–165 nm² plateau is not supported.
+-
+-**Fig. 8.** Per-residue receptor Cα RMSF profiles for the simulated complexes. Loop and terminal regions may have greater motion than transmembrane helices, but specific residue-level values and numbering require validation against the underlying coordinate files.
+-
+-**Fig. 9.** Minimum protein–ligand heavy-atom distance over 100 ns for the twelve production systems. Visual inspection of the thesis figure reveals excursions above 0.35 nm in multiple traces, notably for the AM251 P3 placement and some interface candidates. A blanket assertion of continuous close contact is therefore unsupported. The separate uncorrected AM251 placement must not be described as a plotted production-system trace unless included in the final figure.
+-
+-**Fig. 10.** Reported protein–ligand contact-count traces over 100 ns. The values displayed in the thesis figure are substantially higher than the 30–55 contact range stated in the manuscript text. Contact definition, whether atom pairs or residue contacts were counted, and ordinate scaling must be verified against the generating scripts before quantitative interpretation.
+-
+-**Fig. 11.** Reported ligand–protein hydrogen-bond traces from the thesis. The ordinate magnitudes shown in the embedded plots are incompatible with the low mean counts stated in the accompanying prose. The analysis scripts and plot data must be checked to establish what was counted before hydrogen-bond occupancy or persistence can be claimed.
+-
+-**Fig. 12.** Reported conformational snapshots of selected candidates at 0, 25, 50, 75, and 100 ns. Reported snapshot comparisons are intended to illustrate ligand configurations; independent checking requires the original trajectory frames and consistent protein alignment.
+-
+-**Fig. 13.** Dynamic Cross-Correlation Matrix (DCCM) analysis for AM251 (reference) and the three validated leads. Colour scale: red = positive correlation (C → +1.0), blue = anti-correlation (C → −1.0). The original draft describes anti-correlated regions; interpretation and numerical values remain subject to analysis of the DCCM source file.
+-
+-**Fig. 14.** PCA-derived projected conformational landscape (PC1 and PC2). The FEL analysis file lists 310 K, which requires reconciliation with the 303.15 K MD temperature reported in the main methodology. The original report describes differences in projected conformational populations between ligands. The underlying probability histograms and temperature parameter must be checked before assigning quantitative landscape features.
+-
+-**Fig. 15.** Reported final-frame protein-ligand interaction diagrams for AM251, compound 11569386, compound 76358219, and compound 2961621. Source coordinate frames and visualization files are required for independent verification.
+-
+-**Fig. 16.** Reported frontier-orbital plots for the four DFT-analyzed ligands at B3LYP/6-31G*. The calculated energy gaps are listed in Table 12. Original ORCA output and surface files are needed for verification.
+-
+-**Fig. 17.** Reported ligand molecular electrostatic potential surfaces. These maps depict calculated properties of the isolated ligands and do not directly establish receptor-ligand electronic interactions. The original surface files should be used at figure assembly.
++
++<a id="reference-21"></a>
++
++[21] Sousa da Silva AW, Vranken WF. ACPYPE - AnteChamber PYthon Parser interfacE. BMC Research Notes 2012;5:367. https://doi.org/10.1186/1756-0500-5-367.
++
++<a id="reference-22"></a>
++
++[22] Wang J, Wolf RM, Caldwell JW, Kollman PA, Case DA. Development and testing of a general amber force field. Journal of Computational Chemistry 2004;25:1157-1174. https://doi.org/10.1002/jcc.20035.
++
++<a id="reference-23"></a>
++
++[23] Jakalian A, Bush BL, Jack DB, Bayly CI. Fast, efficient generation of high-quality atomic charges. AM1-BCC model: I. Method. Journal of Computational Chemistry 2000;21:132-146. https://doi.org/10.1002/(sici)1096-987x(20000130)21:2%3C132::aid-jcc5%3E3.0.co;2-p.
++
++<a id="reference-24"></a>
++
++[24] Wu EL, Cheng X, Jo S, Rui H, Song KC, Dávila-Contreras EM, et al. CHARMM-GUI Membrane Builder toward realistic biological membrane simulations. Journal of Computational Chemistry 2014;35:1997-2004. https://doi.org/10.1002/jcc.23702.
++
++<a id="reference-25"></a>
++
++[25] Jorgensen WL, Chandrasekhar J, Madura JD, Impey RW, Klein ML. Comparison of simple potential functions for simulating liquid water. The Journal of Chemical Physics 1983;79:926-935. https://doi.org/10.1063/1.445869.
++
++<a id="reference-26"></a>
++
++[26] Kabsch W. A solution for the best rotation to relate two sets of vectors. Acta Crystallographica Section A 1976;32:922-923. https://doi.org/10.1107/s0567739476001873.
++
++<a id="reference-27"></a>
++
++[27] Michaud‐Agrawal N, Denning EJ, Woolf TB, Beckstein O. MDAnalysis: A toolkit for the analysis of molecular dynamics simulations. Journal of Computational Chemistry 2011;32:2319-2327. https://doi.org/10.1002/jcc.21787.
++
++<a id="reference-28"></a>
++
++[28] Gowers R, Linke M, Barnoud J, Reddy T, Melo M, Seyler S, et al. MDAnalysis: A Python Package for the Rapid Analysis of Molecular Dynamics Simulations. Proceedings of the Python in Science Conference 2016:98-105. https://doi.org/10.25080/majora-629e541a-00e.
++
++<a id="reference-29"></a>
++
++[29] Abraham MJ, Murtola T, Schulz R, Páll S, Smith JC, Hess B, et al. GROMACS: High performance molecular simulations through multi-level parallelism from laptops to supercomputers. SoftwareX 2015;1-2:19-25. https://doi.org/10.1016/j.softx.2015.06.001.
++
++<a id="reference-30"></a>
++
++[30] Bussi G, Donadio D, Parrinello M. Canonical sampling through velocity rescaling. The Journal of Chemical Physics 2007;126:014101. https://doi.org/10.1063/1.2408420.
++
++<a id="reference-31"></a>
++
++[31] Bernetti M, Bussi G. Pressure control using stochastic cell rescaling. The Journal of Chemical Physics 2020;153:114107. https://doi.org/10.1063/5.0020514.
++
++<a id="reference-32"></a>
++
++[32] Hopkins CW, Le Grand S, Walker RC, Roitberg AE. Long-Time-Step Molecular Dynamics through Hydrogen Mass Repartitioning. Journal of Chemical Theory and Computation 2015;11:1864-1874. https://doi.org/10.1021/ct5010406.
++
++<a id="reference-33"></a>
++
++[33] Darden T, York D, Pedersen L. Particle mesh Ewald: An N ⋅log( N ) method for Ewald sums in large systems. The Journal of Chemical Physics 1993;98:10089-10092. https://doi.org/10.1063/1.464397.
++
++<a id="reference-34"></a>
++
++[34] Hess B, Bekker H, Berendsen HJC, Fraaije JGEM. LINCS: A linear constraint solver for molecular simulations. Journal of Computational Chemistry 1997;18:1463-1472. https://doi.org/10.1002/(sici)1096-987x(199709)18:12%3C1463::aid-jcc4%3E3.0.co;2-h.
++
++<a id="reference-35"></a>
++
++[35] McGibbon RT, Beauchamp KA, Harrigan MP, Klein C, Swails JM, Hernández CX, et al. MDTraj: A Modern Open Library for the Analysis of Molecular Dynamics Trajectories. Biophysical Journal 2015;109:1528–1532. https://doi.org/10.1016/j.bpj.2015.08.015.
++
++<a id="reference-36"></a>
++
++[36] Schrödinger LLC. The PyMOL Molecular Graphics System. https://pymol.org/. Accessed 17 October 2026.
++
++<a id="reference-37"></a>
++
++[37] Adasme MF, Linnemann KL, Bolz SN, Kaiser F, Salentin S, Haupt VJ, et al. PLIP 2021: expanding the scope of the protein–ligand interaction profiler to DNA and RNA. Nucleic Acids Research 2021;49:W530-W534. https://doi.org/10.1093/nar/gkab294.
++
++<a id="reference-38"></a>
++
++[38] Neese F. The ORCA program system. WIREs Computational Molecular Science 2012;2:73-78. https://doi.org/10.1002/wcms.81.
++
++<a id="reference-39"></a>
++
++[39] Neese F. Software update: The ORCA program system–Version 5.0. WIREs Computational Molecular Science 2022;12:e1606. https://doi.org/10.1002/wcms.1606.
++
++<a id="reference-40"></a>
++
++[40] Becke AD. Density-functional thermochemistry. III. The role of exact exchange. The Journal of Chemical Physics 1993;98:5648–5652. https://doi.org/10.1063/1.464913.
++
++<a id="reference-41"></a>
++
++[41] Lee C, Yang W, Parr RG. Development of the Colle-Salvetti correlation-energy formula into a functional of the electron density. Physical Review B 1988;37:785-789. https://doi.org/10.1103/physrevb.37.785.
++
++<a id="reference-42"></a>
++
++[42] Hehre WJ, Ditchfield R, Pople JA. Self–Consistent Molecular Orbital Methods. XII. Further Extensions of Gaussian–Type Basis Sets for Use in Molecular Orbital Studies of Organic Molecules. The Journal of Chemical Physics 1972;56:2257-2261. https://doi.org/10.1063/1.1677527.
++
++<a id="reference-43"></a>
++
++[43] Weigend F, Ahlrichs R. Balanced basis sets of split valence, triple zeta valence and quadruple zeta valence quality for H to Rn: Design and assessment of accuracy. Physical Chemistry Chemical Physics 2005;7:3297–3305. https://doi.org/10.1039/B508541A.
++
++<a id="reference-44"></a>
++
++[44] Koopmans T. Über die Zuordnung von Wellenfunktionen und Eigenwerten zu den Einzelnen Elektronen Eines Atoms. Physica 1934;1:104-113. https://doi.org/10.1016/s0031-8914(34)90011-2.
++
++<a id="reference-45"></a>
++
++[45] Parr RG, Szentpály Lv, Liu S. Electrophilicity Index. Journal of the American Chemical Society 1999;121:1922-1924. https://doi.org/10.1021/ja983494x.
++
++<a id="reference-46"></a>
++
++[46] Huang J, Rauscher S, Nawrocki G, Ran T, Feig M, de Groot BL, et al. CHARMM36m: an improved force field for folded and intrinsically disordered proteins. Nature Methods 2017;14:71-73. https://doi.org/10.1038/nmeth.4067.
++
++## Figures
++
++[Open the figure index](Figure_Index.md) for individual PNG, TIFF and SVG links and source provenance.
++
++<a id="figure-1"></a>
++
++### Figure 1. GPR55 complex with engineered miniGα13
++
++![Figure 1. GPR55 complex with engineered miniGα13](figures/Figure_01_GPR55_miniG13_complex.png)
++
++**Figure 1.** AM251-bound GPR55 complex from PDB 8ZX5, containing engineered miniGα13 together with Gβ1 and Gγ2 in the deposited assembly. The structure is a template for the computational preparations; reduced interface trajectories retain receptor and miniGα13. RCSB reports 3.03 Å deposited resolution, whereas the primary publication describes the AM251 reconstruction at 3.19 Å [3](#reference-3), [4](#reference-4).
++
++[PNG](figures/Figure_01_GPR55_miniG13_complex.png) · [TIFF](figures/Figure_01_GPR55_miniG13_complex.tif) · [SVG](figures/Figure_01_GPR55_miniG13_complex.svg) · [Figure index](Figure_Index.md#figure-1)
++
++<a id="figure-2"></a>
++
++### Figure 2. Docking regions P0 P3 and PPI
++
++![Figure 2. Docking regions P0 P3 and PPI](figures/Figure_02_Docking_regions_P0_P3_PPI.png)
++
++**Figure 2.** Molecular views of the three docking regions: A, orthosteric pocket P0; B, candidate extracellular region P3; C, candidate intracellular receptor–miniGα13 interface PPI. These depictions do not establish allosteric function. Exact saved grid centres and dimensions are reported in Methods. The views reuse the original source renderings.
++
++[PNG](figures/Figure_02_Docking_regions_P0_P3_PPI.png) · [TIFF](figures/Figure_02_Docking_regions_P0_P3_PPI.tif) · [SVG](figures/Figure_02_Docking_regions_P0_P3_PPI.svg) · [Figure index](Figure_Index.md#figure-2)
++
++<a id="figure-3"></a>
++
++### Figure 3. Chemical structures of AM251 and screened compounds
++
++![Figure 3. Chemical structures of AM251 and screened compounds](figures/Figure_03_Ligand_chemical_structures.png)
++
++**Figure 3.** Two-dimensional depictions of AM251 and the nine screened compounds selected for simulation, generated from the retained SDF structures with RDKit [16](#reference-16). Numeric identifiers are PubChem compound identifiers as used in the project; CHEMBL432162 retains its ChEMBL identifier. Depictions preserve supplied connectivity and stereochemical assignments; they are chemical structures rather than docking-pose images.
++
++[PNG](figures/Figure_03_Ligand_chemical_structures.png) · [TIFF](figures/Figure_03_Ligand_chemical_structures.tif) · [SVG](figures/Figure_03_Ligand_chemical_structures.svg) · [Figure index](Figure_Index.md#figure-3)
++
++<a id="figure-4"></a>
++
++### Figure 4. Potential energy trajectories
++
++![Figure 4. Potential energy trajectories](figures/Figure_04_Potential_energy.png)
++
++**Figure 4.** Original GROMACS potential-energy XVG traces replotted over 100 ns for all twelve systems. Panels A–D show P0, E–H P3 and I–L PPI. Different total system sizes preclude comparison of absolute energies as ligand rankings. A plateau alone does not demonstrate equilibration.
++
++[PNG](figures/Figure_04_Potential_energy.png) · [TIFF](figures/Figure_04_Potential_energy.tif) · [SVG](figures/Figure_04_Potential_energy.svg) · [Figure index](Figure_Index.md#figure-4)
++
++<a id="figure-5"></a>
++
++### Figure 5. Protein backbone RMSD
++
++![Figure 5. Protein backbone RMSD](figures/Figure_05_Protein_backbone_RMSD.png)
++
++**Figure 5.** Original protein backbone RMSD XVG traces replotted for twelve systems. The ligand self-fitted RMSD overlay has been removed. Interface preparations contain additional protein components and use the original protein selection. Backbone RMSD is distinct from the receptor-aligned ligand RMSD in [Supplementary Figure S1](Supplementary_Information.md#figure-s1). Panel order matches [Figure 4](#figure-4).
++
++[PNG](figures/Figure_05_Protein_backbone_RMSD.png) · [TIFF](figures/Figure_05_Protein_backbone_RMSD.tif) · [SVG](figures/Figure_05_Protein_backbone_RMSD.svg) · [Figure index](Figure_Index.md#figure-5)
++
++<a id="figure-6"></a>
++
++### Figure 6. Protein radius of gyration
++
++![Figure 6. Protein radius of gyration](figures/Figure_06_Protein_radius_of_gyration.png)
++
++**Figure 6.** Protein radius of gyration from original GROMACS XVG outputs. Interface preparations include additional retained protein components and differ in size from receptor-only systems. These traces describe the selected protein assembly, not ligand affinity. Panel order matches [Figure 4](#figure-4).
++
++[PNG](figures/Figure_06_Protein_radius_of_gyration.png) · [TIFF](figures/Figure_06_Protein_radius_of_gyration.tif) · [SVG](figures/Figure_06_Protein_radius_of_gyration.svg) · [Figure index](Figure_Index.md#figure-6)
++
++<a id="figure-7"></a>
++
++### Figure 7. Protein solvent accessible surface area
++
++![Figure 7. Protein solvent accessible surface area](figures/Figure_07_Protein_SASA.png)
++
++**Figure 7.** Protein solvent-accessible surface area from original GROMACS XVG outputs. Receptor-only and interface preparations have different protein selections and exposed areas. No universal common plateau is inferred. Panel order matches [Figure 4](#figure-4).
++
++[PNG](figures/Figure_07_Protein_SASA.png) · [TIFF](figures/Figure_07_Protein_SASA.tif) · [SVG](figures/Figure_07_Protein_SASA.svg) · [Figure index](Figure_Index.md#figure-7)
++
++<a id="figure-8"></a>
++
++### Figure 8. Receptor backbone RMSF
++
++![Figure 8. Receptor backbone RMSF](figures/Figure_08_Receptor_backbone_RMSF.png)
++
++**Figure 8.** Per-residue GPR55 backbone RMSF from the original GROMACS outputs. Reference-PDB chain and residue order identify receptor residues 15–294, including the receptor segment of interface traces. These are backbone residue averages, not a newly calculated Cα-only analysis. Panel order matches [Figure 4](#figure-4).
++
++[PNG](figures/Figure_08_Receptor_backbone_RMSF.png) · [TIFF](figures/Figure_08_Receptor_backbone_RMSF.tif) · [SVG](figures/Figure_08_Receptor_backbone_RMSF.svg) · [Figure index](Figure_Index.md#figure-8)
++
++<a id="figure-9"></a>
++
++### Figure 9. Minimum protein ligand heavy atom distance
++
++![Figure 9. Minimum protein ligand heavy atom distance](figures/Figure_09_Minimum_protein_ligand_distance.png)
++
++**Figure 9.** Minimum protein–ligand heavy-atom distances recalculated with matching reduced trajectories, topologies and periodic boundary conditions. All protein components in each reduced complex are included. Panels A–D show P0, E–H P3 and I–L PPI. The dashed 0.35 nm line is a geometric reference rather than a dissociation criterion. Six systems begin without a contact within 0.6 nm.
++
++[PNG](figures/Figure_09_Minimum_protein_ligand_distance.png) · [TIFF](figures/Figure_09_Minimum_protein_ligand_distance.tif) · [SVG](figures/Figure_09_Minimum_protein_ligand_distance.svg) · [Figure index](Figure_Index.md#figure-9)
++
++<a id="figure-10"></a>
++
++### Figure 10. Protein ligand atom pair contacts
++
++![Figure 10. Protein ligand atom pair contacts](figures/Figure_10_Protein_ligand_atom_pair_contacts.png)
++
++**Figure 10.** Recalculated protein–ligand atom-pair counts below 0.6 nm. Explicit hydrogen atoms are included, and multiple pairs involving the same residue are counted separately. These are atom-pair counts, not residue contacts or binding energies. Panel order matches [Figure 9](#figure-9).
++
++[PNG](figures/Figure_10_Protein_ligand_atom_pair_contacts.png) · [TIFF](figures/Figure_10_Protein_ligand_atom_pair_contacts.tif) · [SVG](figures/Figure_10_Protein_ligand_atom_pair_contacts.svg) · [Figure index](Figure_Index.md#figure-10)
++
++<a id="figure-11"></a>
++
++### Figure 11. Protein ligand hydrogen bonds
++
++![Figure 11. Protein ligand hydrogen bonds](figures/Figure_11_Protein_ligand_hydrogen_bonds.png)
++
++**Figure 11.** Recalculated protein–ligand hydrogen-bond counts. Each typed donor–hydrogen–acceptor triplet requires donor–acceptor distance <0.35 nm, hydrogen–acceptor distance <0.25 nm and donor–hydrogen–acceptor angle >150°. Traces use every saved frame without smoothing. Chemical typing rules are given in Methods and supplementary code. Panel order matches [Figure 9](#figure-9).
++
++[PNG](figures/Figure_11_Protein_ligand_hydrogen_bonds.png) · [TIFF](figures/Figure_11_Protein_ligand_hydrogen_bonds.tif) · [SVG](figures/Figure_11_Protein_ligand_hydrogen_bonds.svg) · [Figure index](Figure_Index.md#figure-11)
++
++<a id="figure-12"></a>
++
++### Figure 12. Ligand configurations during molecular dynamics
++
++![Figure 12. Ligand configurations during molecular dynamics](figures/Figure_12_Ligand_configurations.png)
++
++**Figure 12.** Regenerated ligand configurations at 0, 25, 50, 75 and 100 ns for A, AM251 P0; B, 11569386 P0; C, 76358219 P0; D, 2961621 P3. Grey lines show the first-frame receptor Cα trace. Ligand heavy-atom bonds use time-dependent colours. Coordinates use molecular reconstruction, periodic-image placement near the initial receptor region and receptor Cα fitting to the first frame. These views do not prove continuous site residence.
++
++[PNG](figures/Figure_12_Ligand_configurations.png) · [TIFF](figures/Figure_12_Ligand_configurations.tif) · [SVG](figures/Figure_12_Ligand_configurations.svg) · [Figure index](Figure_Index.md#figure-12)
++
++<a id="figure-13"></a>
++
++### Figure 13. Receptor dynamic cross correlations
++
++![Figure 13. Receptor dynamic cross correlations](figures/Figure_13_Receptor_dynamic_cross_correlations.png)
++
++**Figure 13.** Recomputed GPR55 Cα displacement correlation matrices for A, AM251 P0; B, 11569386 P0; C, 76358219 P0; D, 2961621 P3. Each trajectory is fitted to its first frame. Red indicates positive correlation and blue negative correlation on a common −1 to +1 scale. Correlation does not establish receptor activation or inhibition.
++
++[PNG](figures/Figure_13_Receptor_dynamic_cross_correlations.png) · [TIFF](figures/Figure_13_Receptor_dynamic_cross_correlations.tif) · [SVG](figures/Figure_13_Receptor_dynamic_cross_correlations.svg) · [Figure index](Figure_Index.md#figure-13)
++
++<a id="figure-14"></a>
++
++### Figure 14. Principal component sampling and projected free energy
++
++![Figure 14. Principal component sampling and projected free energy](figures/Figure_14_PCA_projected_free_energy.png)
++
++**Figure 14.** Recomputed PC1–PC2 receptor conformational occupancy maps for the systems in [Figure 13](#figure-13). Separate PCA bases are fitted per system. Relative projected energies use −RT ln(n/nmax), 303.15 K and 30 × 30 occupancy bins; empty bins are masked. Axes cannot be compared as common reaction coordinates. These projections are not converged ligand binding free energies.
++
++[PNG](figures/Figure_14_PCA_projected_free_energy.png) · [TIFF](figures/Figure_14_PCA_projected_free_energy.tif) · [SVG](figures/Figure_14_PCA_projected_free_energy.svg) · [Figure index](Figure_Index.md#figure-14)
++
++<a id="figure-15"></a>
++
++### Figure 15. Final frame geometric interaction views
++
++![Figure 15. Final frame geometric interaction views](figures/Figure_15_Final_frame_geometric_contacts.png)
++
++**Figure 15.** Original final-frame geometric interaction views reassembled with correct compound/site labels: A, AM251 P0; B, 11569386 P0; C, 76358219 P0; D, 2961621 P3. Displayed proximity marks derive from the historical custom contact pipeline. They are not validated PLIP hydrogen bonds, interaction occupancies or pharmacophores. Numeric custom contact results are distinguished from the corrected hydrogen-bond traces in [Figure 11](#figure-11).
++
++[PNG](figures/Figure_15_Final_frame_geometric_contacts.png) · [TIFF](figures/Figure_15_Final_frame_geometric_contacts.tif) · [SVG](figures/Figure_15_Final_frame_geometric_contacts.svg) · [Figure index](Figure_Index.md#figure-15)
++
++<a id="figure-16"></a>
++
++### Figure 16. Ligand frontier molecular orbitals
++
++![Figure 16. Ligand frontier molecular orbitals](figures/Figure_16_Frontier_molecular_orbitals.png)
++
++**Figure 16.** Original HOMO and LUMO renderings reassembled for AM251, 11569386, 76358219 and 2961621, with gaps recalculated from normally terminated ORCA outputs. Candidate calculations use B3LYP/6-31G*; AM251 uses B3LYP/def2-SVP with def2/J. The different basis sets limit direct comparisons. Orbital surfaces characterize isolated ligands rather than receptor–ligand charge transfer.
++
++[PNG](figures/Figure_16_Frontier_molecular_orbitals.png) · [TIFF](figures/Figure_16_Frontier_molecular_orbitals.tif) · [SVG](figures/Figure_16_Frontier_molecular_orbitals.svg) · [Figure index](Figure_Index.md#figure-16)
++
++<a id="figure-17"></a>
++
++### Figure 17. Ligand electrostatic potential surfaces
++
++![Figure 17. Ligand electrostatic potential surfaces](figures/Figure_17_Electrostatic_potential_surfaces.png)
++
++**Figure 17.** Original molecular electrostatic potential renderings of A, AM251; B, 11569386; C, 76358219; D, 2961621. Original per-panel colour scales are retained; red and blue depict negative and positive potential. The maps describe isolated-ligand calculations with the basis choices in [Figure 16](#figure-16). They do not establish electronic transfer to GPR55.
++
++[PNG](figures/Figure_17_Electrostatic_potential_surfaces.png) · [TIFF](figures/Figure_17_Electrostatic_potential_surfaces.tif) · [SVG](figures/Figure_17_Electrostatic_potential_surfaces.svg) · [Figure index](Figure_Index.md#figure-17)

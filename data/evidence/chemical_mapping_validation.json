@@ -1,0 +1,247 @@
+[
+  {
+    "system": "AM251_Interface",
+    "status": "PASS",
+    "triplets": 3358,
+    "chemistry": {
+      "ligand_donors": [
+        8144
+      ],
+      "ligand_acceptors": [
+        8142,
+        8143,
+        8146
+      ],
+      "protein_donors": 730,
+      "protein_acceptors": 712,
+      "graph_mappings": 4,
+      "sdf": "E:\\Thesis\\_PUBLICATION_PACKAGE\\submission\\ligand_inputs\\AM251_pubchem_2125.sdf"
+    }
+  },
+  {
+    "system": "AM251_P0",
+    "status": "PASS",
+    "triplets": 1747,
+    "chemistry": {
+      "ligand_donors": [
+        4579
+      ],
+      "ligand_acceptors": [
+        4577,
+        4578,
+        4581
+      ],
+      "protein_donors": 397,
+      "protein_acceptors": 379,
+      "graph_mappings": 4,
+      "sdf": "E:\\Thesis\\_PUBLICATION_PACKAGE\\submission\\ligand_inputs\\AM251_pubchem_2125.sdf"
+    }
+  },
+  {
+    "system": "AM251_P3",
+    "status": "PASS",
+    "triplets": 1747,
+    "chemistry": {
+      "ligand_donors": [
+        4579
+      ],
+      "ligand_acceptors": [
+        4577,
+        4578,
+        4581
+      ],
+      "protein_donors": 397,
+      "protein_acceptors": 379,
+      "graph_mappings": 4,
+      "sdf": "E:\\Thesis\\_PUBLICATION_PACKAGE\\submission\\ligand_inputs\\AM251_pubchem_2125.sdf"
+    }
+  },
+  {
+    "system": "CHEMBL432162_Interface",
+    "status": "PASS",
+    "triplets": 6004,
+    "chemistry": {
+      "ligand_donors": [
+        8163
+      ],
+      "ligand_acceptors": [
+        8141,
+        8146,
+        8160,
+        8161,
+        8162,
+        8167
+      ],
+      "protein_donors": 730,
+      "protein_acceptors": 712,
+      "graph_mappings": 2,
+      "sdf": "E:\\Thesis\\_PUBLICATION_PACKAGE\\submission\\ligand_inputs\\CHEMBL432162.sdf"
+    }
+  },
+  {
+    "system": "compound_11569386_3d_P0",
+    "status": "PASS",
+    "triplets": 3115,
+    "chemistry": {
+      "ligand_donors": [
+        4582
+      ],
+      "ligand_acceptors": [
+        4575,
+        4576,
+        4577,
+        4578,
+        4579,
+        4583
+      ],
+      "protein_donors": 397,
+      "protein_acceptors": 379,
+      "graph_mappings": 1,
+      "sdf": "E:\\Thesis\\_PUBLICATION_PACKAGE\\submission\\ligand_inputs\\compound_11569386_3d.sdf"
+    }
+  },
+  {
+    "system": "compound_121547889_Interface",
+    "status": "PASS",
+    "triplets": 4240,
+    "chemistry": {
+      "ligand_donors": [
+        8143
+      ],
+      "ligand_acceptors": [
+        8139,
+        8140,
+        8141,
+        8144
+      ],
+      "protein_donors": 730,
+      "protein_acceptors": 712,
+      "graph_mappings": 1,
+      "sdf": "E:\\Thesis\\_PUBLICATION_PACKAGE\\submission\\ligand_inputs\\compound_121547889_3d.sdf"
+    }
+  },
+  {
+    "system": "compound_2961621_3d_P3",
+    "status": "PASS",
+    "triplets": 1368,
+    "chemistry": {
+      "ligand_donors": [],
+      "ligand_acceptors": [
+        4575,
+        4576,
+        4577
+      ],
+      "protein_donors": 397,
+      "protein_acceptors": 379,
+      "graph_mappings": 8,
+      "sdf": "E:\\Thesis\\_PUBLICATION_PACKAGE\\submission\\ligand_inputs\\compound_2961621_3d.sdf"
+    }
+  },
+  {
+    "system": "compound_3992081_3d_P3",
+    "status": "PASS",
+    "triplets": 3417,
+    "chemistry": {
+      "ligand_donors": [
+        4577,
+        4579
+      ],
+      "ligand_acceptors": [
+        4574,
+        4575,
+        4578,
+        4579,
+        4580
+      ],
+      "protein_donors": 397,
+      "protein_acceptors": 379,
+      "graph_mappings": 2,
+      "sdf": "E:\\Thesis\\_PUBLICATION_PACKAGE\\submission\\ligand_inputs\\compound_3992081_3d.sdf"
+    }
+  },
+  {
+    "system": "compound_45803381_3d_P3",
+    "status": "PASS",
+    "triplets": 2582,
+    "chemistry": {
+      "ligand_donors": [
+        4578,
+        4579
+      ],
+      "ligand_acceptors": [
+        4574,
+        4575,
+        4576,
+        4577
+      ],
+      "protein_donors": 397,
+      "protein_acceptors": 379,
+      "graph_mappings": 1,
+      "sdf": "E:\\Thesis\\_PUBLICATION_PACKAGE\\submission\\ligand_inputs\\compound_45803381_3d.sdf"
+    }
+  },
+  {
+    "system": "compound_5505049_3d_P0",
+    "status": "PASS",
+    "triplets": 1824,
+    "chemistry": {
+      "ligand_donors": [],
+      "ligand_acceptors": [
+        4575,
+        4576,
+        4577,
+        4579
+      ],
+      "protein_donors": 397,
+      "protein_acceptors": 379,
+      "graph_mappings": 4,
+      "sdf": "E:\\Thesis\\_PUBLICATION_PACKAGE\\submission\\ligand_inputs\\compound_5505049_3d.sdf"
+    }
+  },
+  {
+    "system": "compound_76358219_3d_P0",
+    "status": "PASS",
+    "triplets": 4708,
+    "chemistry": {
+      "ligand_donors": [
+        4580,
+        4581,
+        4582,
+        4583
+      ],
+      "ligand_acceptors": [
+        4574,
+        4575,
+        4576,
+        4577,
+        4578,
+        4579,
+        4581
+      ],
+      "protein_donors": 397,
+      "protein_acceptors": 379,
+      "graph_mappings": 1,
+      "sdf": "E:\\Thesis\\_PUBLICATION_PACKAGE\\submission\\ligand_inputs\\compound_76358219_3d.sdf"
+    }
+  },
+  {
+    "system": "compound_92261630_Interface",
+    "status": "PASS",
+    "triplets": 4240,
+    "chemistry": {
+      "ligand_donors": [
+        8144
+      ],
+      "ligand_acceptors": [
+        8139,
+        8140,
+        8141,
+        8142
+      ],
+      "protein_donors": 730,
+      "protein_acceptors": 712,
+      "graph_mappings": 4,
+      "sdf": "E:\\Thesis\\_PUBLICATION_PACKAGE\\submission\\ligand_inputs\\compound_92261630_3d.sdf"
+    }
+  }
+]

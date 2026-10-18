@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "systems": 12,
+  "frames": 14012,
+  "independent_frame_checks": 36,
+  "source_copy_unchanged": true,
+  "source_sha256": "2bbee03c2b712f3c8894270cd8853c5db6daea2277f581ebe4f61cb5b2f2f99a",
+  "figures": [
+    {
+      "file": "Figure_09_corrected_minimum_distance.png",
+      "width": 9000,
+      "height": 5400,
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "format": "PNG"
+    },
+    {
+      "file": "Figure_10_corrected_contacts.png",
+      "width": 9000,
+      "height": 5400,
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "format": "PNG"
+    },
+    {
+      "file": "Figure_11_corrected_hydrogen_bonds.png",
+      "width": 9000,
+      "height": 5400,
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "format": "PNG"
+    },
+    {
+      "file": "Supplement_receptor_fitted_ligand_RMSD.png",
+      "width": 9000,
+      "height": 5400,
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "format": "PNG"
+    }
+  ],
+  "visual_review": "All four preview images inspected: panel titles, labels, axis ranges and traces readable; no clipped content identified.",
+  "input_files": 36,
+  "input_bytes": 366276693,
+  "no_initial_contact_systems": [
+    "AM251_P3",
+    "CHEMBL432162_Interface",
+    "compound_121547889_Interface",
+    "compound_3992081_3d_P3",
+    "compound_45803381_3d_P3",
+    "compound_92261630_Interface"
+  ]
+}

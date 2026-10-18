@@ -1,0 +1,110 @@
+[
+  {
+    "compound": "AM251",
+    "source": "G:\\My Drive\\Major Project\\Analysis_Results\\DFT\\AM251\\AM251_sp.out",
+    "input": "# ============================================================\n# ORCA Single-Point \u00e2\u20ac\u201d HOMO/LUMO/ESP Cube Generation: AM251\n# Using optimized geometry from previous step\n# ============================================================\n\n! B3LYP def2-SVP def2/J KeepDens\n\n%maxcore 2000\n\n%scf\n    MaxIter 300\n    convergence tight\nend\n\n* xyzfile 0 1 AM251_opt.xyz\n\n",
+    "normal": true,
+    "homo": -6.0324,
+    "lumo": -1.3366,
+    "gap": 4.6958,
+    "hardness": 2.3479,
+    "softness": 0.21295625878444566,
+    "electrophilicity": 2.890996262617658,
+    "orbital_rows": [
+      [
+        123.0,
+        2.0,
+        -0.221685,
+        -6.0324
+      ],
+      [
+        124.0,
+        0.0,
+        -0.049119,
+        -1.3366
+      ]
+    ],
+    "dipole": 2.621080235
+  },
+  {
+    "compound": "compound_11569386",
+    "source": "G:\\My Drive\\Major Project\\Analysis_Results\\DFT\\compound_11569386\\compound_11569386_sp.out",
+    "input": "# ============================================================\n# ORCA Single-Point \u00e2\u20ac\u201d HOMO/LUMO/ESP Cube Generation: compound_11569386\n# Using optimized geometry from previous step\n# ============================================================\n\n! B3LYP 6-31G* KeepDens\n\n%maxcore 2000\n\n%scf\n    MaxIter 300\n    convergence tight\nend\n\n* xyzfile 0 1 compound_11569386_opt.xyz\n\n",
+    "normal": true,
+    "homo": -5.8315,
+    "lumo": -1.6636,
+    "gap": 4.1679,
+    "hardness": 2.08395,
+    "softness": 0.23992898102161758,
+    "electrophilicity": 3.3695940407639338,
+    "orbital_rows": [
+      [
+        125.0,
+        2.0,
+        -0.214302,
+        -5.8315
+      ],
+      [
+        126.0,
+        0.0,
+        -0.061137,
+        -1.6636
+      ]
+    ],
+    "dipole": 3.62083681
+  },
+  {
+    "compound": "compound_2961621",
+    "source": "G:\\My Drive\\Major Project\\Analysis_Results\\DFT\\compound_2961621\\compound_2961621_sp.out",
+    "input": "# ============================================================\n# ORCA Single-Point \u00e2\u20ac\u201d HOMO/LUMO/ESP Cube Generation: compound_2961621\n# Using optimized geometry from previous step\n# ============================================================\n\n! B3LYP 6-31G* KeepDens\n\n%maxcore 2000\n\n%scf\n    MaxIter 300\n    convergence tight\nend\n\n* xyzfile 0 1 compound_2961621_opt.xyz\n\n",
+    "normal": true,
+    "homo": -5.866,
+    "lumo": -1.127,
+    "gap": 4.739,
+    "hardness": 2.3695,
+    "softness": 0.21101498206372654,
+    "electrophilicity": 2.5797662481536183,
+    "orbital_rows": [
+      [
+        97.0,
+        2.0,
+        -0.215573,
+        -5.866
+      ],
+      [
+        98.0,
+        0.0,
+        -0.041418,
+        -1.127
+      ]
+    ],
+    "dipole": 3.884671885
+  },
+  {
+    "compound": "compound_76358219",
+    "source": "G:\\My Drive\\Major Project\\Analysis_Results\\DFT\\compound_76358219\\compound_76358219_sp.out",
+    "input": "# ============================================================\n# ORCA Single-Point \u00e2\u20ac\u201d HOMO/LUMO/ESP Cube Generation: compound_76358219\n# Using optimized geometry from previous step\n# ============================================================\n\n! B3LYP 6-31G* KeepDens\n\n%maxcore 2000\n\n%scf\n    MaxIter 300\n    convergence tight\nend\n\n* xyzfile 0 1 compound_76358219_opt.xyz\n\n",
+    "normal": true,
+    "homo": -5.7485,
+    "lumo": -1.665,
+    "gap": 4.0835,
+    "hardness": 2.04175,
+    "softness": 0.24488796375658137,
+    "electrophilicity": 3.364759535325089,
+    "orbital_rows": [
+      [
+        106.0,
+        2.0,
+        -0.211252,
+        -5.7485
+      ],
+      [
+        107.0,
+        0.0,
+        -0.061187,
+        -1.665
+      ]
+    ],
+    "dipole": 13.765587725
+  }
+]

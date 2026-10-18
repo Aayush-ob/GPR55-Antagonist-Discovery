@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "scope": "All 29 final rendered pages visually inspected; content preserved except public repository data availability and matching checklist; numerical tables, native equations and internal link targets unchanged. A4 portrait, 20 mm margins, tables within 170 mm; repeated headers verified in rendered table continuations.",
+  "documents": [
+    {
+      "file": "Cover_Letter.docx",
+      "pages": 1,
+      "sections": 1,
+      "tables": 0
+    },
+    {
+      "file": "Declarations.docx",
+      "pages": 1,
+      "sections": 1,
+      "tables": 0
+    },
+    {
+      "file": "Figure_Captions.docx",
+      "pages": 2,
+      "sections": 1,
+      "tables": 0
+    },
+    {
+      "file": "GPR55_Manuscript_Final.docx",
+      "pages": 19,
+      "sections": 1,
+      "tables": 13
+    },
+    {
+      "file": "Highlights.docx",
+      "pages": 1,
+      "sections": 1,
+      "tables": 0
+    },
+    {
+      "file": "Submission_Checklist.docx",
+      "pages": 2,
+      "sections": 1,
+      "tables": 0
+    },
+    {
+      "file": "Supplementary_Information.docx",
+      "pages": 2,
+      "sections": 1,
+      "tables": 2
+    },
+    {
+      "file": "Title_Page.docx",
+      "pages": 1,
+      "sections": 1,
+      "tables": 0
+    }
+  ],
+  "main_pages": 19,
+  "repository": "https://github.com/Aayush-ob/GPR55-Antagonist-Discovery"
+}

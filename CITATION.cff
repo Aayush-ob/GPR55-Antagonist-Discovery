@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this repository and the manuscript when using these research files."
+type: software
+title: "GPR55 computational screening and molecular dynamics research files"
+authors:
+  - family-names: Dewangan
+    given-names: Ayush Kumar
+repository-code: "https://github.com/Aayush-ob/GPR55-Antagonist-Discovery"
+url: "https://github.com/Aayush-ob/GPR55-Antagonist-Discovery"
+version: "2026.10.18"
+date-released: "2026-10-18"
+abstract: "Thesis-derived research files and an unpublished manuscript, with corrected selected trajectory analyses and explicit scientific limitations."

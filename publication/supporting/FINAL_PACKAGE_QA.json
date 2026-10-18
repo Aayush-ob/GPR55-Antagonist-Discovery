@@ -1,0 +1,165 @@
+{
+  "table_count": 13,
+  "main_figure_count": 17,
+  "reference_count": 46,
+  "checked_markdown_links": 537,
+  "word_internal_links": 112,
+  "figure_assets": [
+    {
+      "number": 1,
+      "filename": "figures/Figure_01_GPR55_miniG13_complex.png",
+      "pixels": [
+        6400,
+        3600
+      ]
+    },
+    {
+      "number": 2,
+      "filename": "figures/Figure_02_Docking_regions_P0_P3_PPI.png",
+      "pixels": [
+        6400,
+        2800
+      ]
+    },
+    {
+      "number": 3,
+      "filename": "figures/Figure_03_Ligand_chemical_structures.png",
+      "pixels": [
+        6400,
+        4200
+      ]
+    },
+    {
+      "number": 4,
+      "filename": "figures/Figure_04_Potential_energy.png",
+      "pixels": [
+        6400,
+        3800
+      ]
+    },
+    {
+      "number": 5,
+      "filename": "figures/Figure_05_Protein_backbone_RMSD.png",
+      "pixels": [
+        6400,
+        3800
+      ]
+    },
+    {
+      "number": 6,
+      "filename": "figures/Figure_06_Protein_radius_of_gyration.png",
+      "pixels": [
+        6400,
+        3800
+      ]
+    },
+    {
+      "number": 7,
+      "filename": "figures/Figure_07_Protein_SASA.png",
+      "pixels": [
+        6400,
+        3800
+      ]
+    },
+    {
+      "number": 8,
+      "filename": "figures/Figure_08_Receptor_backbone_RMSF.png",
+      "pixels": [
+        6400,
+        3800
+      ]
+    },
+    {
+      "number": 9,
+      "filename": "figures/Figure_09_Minimum_protein_ligand_distance.png",
+      "pixels": [
+        6400,
+        3800
+      ]
+    },
+    {
+      "number": 10,
+      "filename": "figures/Figure_10_Protein_ligand_atom_pair_contacts.png",
+      "pixels": [
+        6400,
+        3800
+      ]
+    },
+    {
+      "number": 11,
+      "filename": "figures/Figure_11_Protein_ligand_hydrogen_bonds.png",
+      "pixels": [
+        6400,
+        3800
+      ]
+    },
+    {
+      "number": 12,
+      "filename": "figures/Figure_12_Ligand_configurations.png",
+      "pixels": [
+        6400,
+        4000
+      ]
+    },
+    {
+      "number": 13,
+      "filename": "figures/Figure_13_Receptor_dynamic_cross_correlations.png",
+      "pixels": [
+        5600,
+        4400
+      ]
+    },
+    {
+      "number": 14,
+      "filename": "figures/Figure_14_PCA_projected_free_energy.png",
+      "pixels": [
+        5600,
+        4000
+      ]
+    },
+    {
+      "number": 15,
+      "filename": "figures/Figure_15_Final_frame_geometric_contacts.png",
+      "pixels": [
+        6400,
+        4000
+      ]
+    },
+    {
+      "number": 16,
+      "filename": "figures/Figure_16_Frontier_molecular_orbitals.png",
+      "pixels": [
+        6400,
+        3600
+      ]
+    },
+    {
+      "number": 17,
+      "filename": "figures/Figure_17_Electrostatic_potential_surfaces.png",
+      "pixels": [
+        6400,
+        4000
+      ]
+    },
+    {
+      "number": "S1",
+      "filename": "figures/Figure_S1_Receptor_aligned_ligand_RMSD.png",
+      "pixels": [
+        6400,
+        3800
+      ]
+    }
+  ],
+  "highlight_characters": [
+    73,
+    72,
+    75,
+    70
+  ],
+  "original_sha256": "2bbee03c2b712f3c8894270cd8853c5db6daea2277f581ebe4f61cb5b2f2f99a",
+  "docx_count": 8,
+  "errors": [],
+  "status": "PASS",
+  "email": "ayushd9275@gmail.com",
+  "formatting_revision": "A4 portrait throughout; tables within 170 mm margins; clickable citations, figures and tables; sequential figure captions with separate images"
+}

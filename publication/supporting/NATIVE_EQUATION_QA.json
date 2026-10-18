@@ -1,0 +1,67 @@
+{
+  "status": "PASS",
+  "documents": [
+    {
+      "file": "Cover_Letter.docx",
+      "conversions": {},
+      "native_equations": 0,
+      "prose_preserved": true
+    },
+    {
+      "file": "Declarations.docx",
+      "conversions": {},
+      "native_equations": 0,
+      "prose_preserved": true
+    },
+    {
+      "file": "Figure_Captions.docx",
+      "conversions": {
+        "−RT ln(n/nmax)": 1
+      },
+      "native_equations": 1,
+      "prose_preserved": true
+    },
+    {
+      "file": "GPR55_Manuscript_Final.docx",
+      "conversions": {
+        "Cij = ⟨Δri·Δrj⟩/[⟨|Δri|²⟩⟨|Δrj|²⟩]½": 1,
+        "F = −RT ln(n/nmax)": 1,
+        "gap = ELUMO − EHOMO": 1,
+        "η = gap/2": 1,
+        "σ = 1/(2η)": 1,
+        "ω = [(EHOMO + ELUMO)/2]²/(2η)": 1,
+        "−RT ln(n/nmax)": 1,
+        "Gap=L−H": 1,
+        "hardness=gap/2": 1,
+        "softness=1/(2×hardness)": 1,
+        "electrophilicity=[(H+L)/2]²/(2×hardness)": 1
+      },
+      "native_equations": 12,
+      "prose_preserved": true
+    },
+    {
+      "file": "Highlights.docx",
+      "conversions": {},
+      "native_equations": 0,
+      "prose_preserved": true
+    },
+    {
+      "file": "Submission_Checklist.docx",
+      "conversions": {},
+      "native_equations": 0,
+      "prose_preserved": true
+    },
+    {
+      "file": "Supplementary_Information.docx",
+      "conversions": {},
+      "native_equations": 0,
+      "prose_preserved": true
+    },
+    {
+      "file": "Title_Page.docx",
+      "conversions": {},
+      "native_equations": 0,
+      "prose_preserved": true
+    }
+  ]
+}
