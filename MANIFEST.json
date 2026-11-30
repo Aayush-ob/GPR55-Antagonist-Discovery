@@ -971,8 +971,8 @@
   },
   {
     "path": "simulation_settings/README.md",
-    "bytes": 754,
-    "sha256": "0b92c415d41b2ab2a23d887a03f52612b9f217b26d98396d65ed13a4c1bf9c2e"
+    "bytes": 1163,
+    "sha256": "0319e8a3097e20f4ff19448d060852a589942326c2f10daed43c6e68fd2f4d46"
   },
   {
     "path": "simulation_settings/step6.0_minimization.mdp",
