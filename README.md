@@ -35,6 +35,7 @@ The structure used is AM251-bound **PDB 8ZX5**, with engineered miniGα13. The d
 publication/                current manuscript, figures and supplementary information
 data/derived/               corrected per-frame CSVs and system summaries
 data/evidence/              energy, production, chemistry and validation evidence
+simulation_settings/        GROMACS .mdp files used for all twelve systems
 scripts/                    portable analysis entry point and repository validation
 docs/                       methods, scientific status and data dictionary
 .github/workflows/          automatic repository validation
@@ -46,6 +47,6 @@ Run `python scripts/validate_repository.py` to check the public data, Word targe
 
 Use the GitHub **Code → Download ZIP** button or clone this repository. Open the Word documents in Microsoft Word; Ctrl+click a citation or figure/table mention to follow its link, and Alt+Left to return. Keep companion documents in their supplied relative locations.
 
-Use [CITATION.cff](CITATION.cff) for repository attribution. There is no journal acceptance, repository DOI or peer-reviewed validation implied by this deposit. The existing [MIT licence](LICENSE) is preserved; no new third-party rights are asserted.
+Use [CITATION.cff](CITATION.cff) for repository attribution. There is no journal acceptance, repository DOI or peer-reviewed validation implied by this deposit. Code in `scripts/` is under the [MIT licence](LICENSE); the manuscript, figures and data are under [CC BY 4.0](LICENSE-CONTENT.md). No new third-party rights are asserted.
 
 Contact: Ayush Kumar Dewangan, ayushd9275@gmail.com.

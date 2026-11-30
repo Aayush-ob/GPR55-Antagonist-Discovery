@@ -16,18 +16,28 @@
   },
   {
     "path": "CITATION.cff",
-    "bytes": 609,
-    "sha256": "a8a2639d52a5f43bf583aa18bcd909fc19f64372eb8e53064e2cbc28b5527f58"
+    "bytes": 758,
+    "sha256": "dff9a4f415d7064b6d334271fd32331debd03236c557b469938c6731c09e6c70"
   },
   {
-    "path": "data/derived/all_systems_summary.csv",
-    "bytes": 2226,
-    "sha256": "5e8eb58cd51e4520713cc9f8c908a08daae57b41ee79360948b17cecdec18117"
+    "path": "LICENSE",
+    "bytes": 1067,
+    "sha256": "f101ebab57cd00bc944f7b512fb064ce6978ce6037d362dbfe5b9885b4274f70"
   },
   {
-    "path": "data/derived/all_systems_summary.json",
-    "bytes": 5908,
-    "sha256": "5ff82d378252c3cf12a1a2262acf56653ca1dc6aa85e5d779f65e56256dfca3a"
+    "path": "LICENSE-CONTENT.md",
+    "bytes": 910,
+    "sha256": "92c7f9416a4781df5a0c14c740a31511441092567214db0ff9444a8effe00184"
+  },
+  {
+    "path": "PUBLICATION_FILES.sha256",
+    "bytes": 8120,
+    "sha256": "381914f0e985d6c54ca4872e02d72110b2c73560512a430027f739345577ea90"
+  },
+  {
+    "path": "README.md",
+    "bytes": 4325,
+    "sha256": "babe4f351bba6d4df2573dc0356c5357106648b342b99d56f3ab46723d692627"
   },
   {
     "path": "data/derived/AM251_Interface/corrected_metrics.csv",
@@ -68,6 +78,16 @@
     "path": "data/derived/CHEMBL432162_Interface/summary.json",
     "bytes": 9679,
     "sha256": "5034ab9e1ed69cf752a7aa6acc0e7908971303895817879974d3dd437686ed12"
+  },
+  {
+    "path": "data/derived/all_systems_summary.csv",
+    "bytes": 2226,
+    "sha256": "5e8eb58cd51e4520713cc9f8c908a08daae57b41ee79360948b17cecdec18117"
+  },
+  {
+    "path": "data/derived/all_systems_summary.json",
+    "bytes": 5908,
+    "sha256": "5ff82d378252c3cf12a1a2262acf56653ca1dc6aa85e5d779f65e56256dfca3a"
   },
   {
     "path": "data/derived/compound_11569386_3d_P0/corrected_metrics.csv",
@@ -260,6 +280,11 @@
     "sha256": "007f06a0415a81dbdd52cc6027b44639aa9cd822baf2813795a8230807266e02"
   },
   {
+    "path": "data/pca_dccm/PCA_DCCM_methods.json",
+    "bytes": 2156,
+    "sha256": "24c9577d36fc6e5d506a7597b91ccc39d4cb2740f6c93e8984ee1ecfbc953c9a"
+  },
+  {
     "path": "data/pca_dccm/compound_11569386_3d_P0_receptor_PCA_DCCM.npz",
     "bytes": 611019,
     "sha256": "5483b4ae6a757c0b4533a305b424d5441c9ac6c62b686f7732ba9cbde05673af"
@@ -273,11 +298,6 @@
     "path": "data/pca_dccm/compound_76358219_3d_P0_receptor_PCA_DCCM.npz",
     "bytes": 611057,
     "sha256": "5ab695702891d540d9a3543054f18dc6ac4194e1c09484ba56870e401e161b6b"
-  },
-  {
-    "path": "data/pca_dccm/PCA_DCCM_methods.json",
-    "bytes": 2156,
-    "sha256": "24c9577d36fc6e5d506a7597b91ccc39d4cb2740f6c93e8984ee1ecfbc953c9a"
   },
   {
     "path": "data/protein_descriptors/AM251_Interface/gyration.xvg",
@@ -595,11 +615,6 @@
     "sha256": "dbb0dac0eee9666ecceb7c04471626f3ac6712599a0092297c4a4a69db600ddc"
   },
   {
-    "path": "LICENSE",
-    "bytes": 1067,
-    "sha256": "f101ebab57cd00bc944f7b512fb064ce6978ce6037d362dbfe5b9885b4274f70"
-  },
-  {
     "path": "publication/Declarations.docx",
     "bytes": 39045,
     "sha256": "a6b7c3e9f92d5def56c0d246e875041c7bd06d2b6541c3739245dde9813ba92d"
@@ -613,6 +628,56 @@
     "path": "publication/Figure_Index.md",
     "bytes": 32058,
     "sha256": "7d7780ef7852382312629f5f850ec31ddeeb7cc4ee466310576437ec28b37be2"
+  },
+  {
+    "path": "publication/GPR55_Manuscript_Final.docx",
+    "bytes": 61757,
+    "sha256": "ff644ee666cb9a82ac3ef9d143b564a8a803765fa2d285cd3faa5ab7efabc575"
+  },
+  {
+    "path": "publication/GPR55_Manuscript_Final.md",
+    "bytes": 70867,
+    "sha256": "8e29780ce73cb5db7fb480c7107496ef835750d2534ecf88aa27b0ab9642eaa7"
+  },
+  {
+    "path": "publication/Graphical_Abstract.png",
+    "bytes": 444054,
+    "sha256": "940eccddd6ab5ed28f2657dfbae2352215c0ea18cbb1f3f87dc458f5d2339b43"
+  },
+  {
+    "path": "publication/Graphical_Abstract.svg",
+    "bytes": 4556,
+    "sha256": "2d97c8303f94a1d1ce306e067b8a619665b975c7c4f57f917dbbfe001f8b7c93"
+  },
+  {
+    "path": "publication/Highlights.docx",
+    "bytes": 38130,
+    "sha256": "62abeb6306621fbbf17eccd1ffed44d357f157dd330de7a15ea1de6069b0b031"
+  },
+  {
+    "path": "publication/Highlights.txt",
+    "bytes": 298,
+    "sha256": "8ac83bb0b351bec6b919499161cf82eb77d47db2d6dcca23d3983a4a75632565"
+  },
+  {
+    "path": "publication/README.md",
+    "bytes": 1029,
+    "sha256": "6d05ef78df3176c8c01b50736d0539497e2b0f49db6d09c06116ce84fe606403"
+  },
+  {
+    "path": "publication/Supplementary_Information.docx",
+    "bytes": 811982,
+    "sha256": "a8991582cbaf0c319f4868dfa792829bd947396e35df70f885d5723c9bd021ef"
+  },
+  {
+    "path": "publication/Supplementary_Information.md",
+    "bytes": 2965,
+    "sha256": "98322dafb72fc451bb63f000ed5d2daa479ce5331bbe6751ab13deb3695a5d13"
+  },
+  {
+    "path": "publication/Title_Page.docx",
+    "bytes": 38188,
+    "sha256": "534f94b5564713fe8a9aa306933ba5bde3fcec1c5283f24593db654c788e1de2"
   },
   {
     "path": "publication/figures/Figure_01_GPR55_miniG13_complex.png",
@@ -885,66 +950,6 @@
     "sha256": "d71321b8b112502a36fac9530fa1075924b0aa91d0bbd0790b18d8b53bd8a49f"
   },
   {
-    "path": "publication/GPR55_Manuscript_Final.docx",
-    "bytes": 61757,
-    "sha256": "ff644ee666cb9a82ac3ef9d143b564a8a803765fa2d285cd3faa5ab7efabc575"
-  },
-  {
-    "path": "publication/GPR55_Manuscript_Final.md",
-    "bytes": 70867,
-    "sha256": "8e29780ce73cb5db7fb480c7107496ef835750d2534ecf88aa27b0ab9642eaa7"
-  },
-  {
-    "path": "publication/Graphical_Abstract.png",
-    "bytes": 444054,
-    "sha256": "940eccddd6ab5ed28f2657dfbae2352215c0ea18cbb1f3f87dc458f5d2339b43"
-  },
-  {
-    "path": "publication/Graphical_Abstract.svg",
-    "bytes": 4556,
-    "sha256": "2d97c8303f94a1d1ce306e067b8a619665b975c7c4f57f917dbbfe001f8b7c93"
-  },
-  {
-    "path": "publication/Highlights.docx",
-    "bytes": 38130,
-    "sha256": "62abeb6306621fbbf17eccd1ffed44d357f157dd330de7a15ea1de6069b0b031"
-  },
-  {
-    "path": "publication/Highlights.txt",
-    "bytes": 298,
-    "sha256": "8ac83bb0b351bec6b919499161cf82eb77d47db2d6dcca23d3983a4a75632565"
-  },
-  {
-    "path": "publication/README.md",
-    "bytes": 1029,
-    "sha256": "6d05ef78df3176c8c01b50736d0539497e2b0f49db6d09c06116ce84fe606403"
-  },
-  {
-    "path": "publication/Supplementary_Information.docx",
-    "bytes": 811982,
-    "sha256": "a8991582cbaf0c319f4868dfa792829bd947396e35df70f885d5723c9bd021ef"
-  },
-  {
-    "path": "publication/Supplementary_Information.md",
-    "bytes": 2965,
-    "sha256": "98322dafb72fc451bb63f000ed5d2daa479ce5331bbe6751ab13deb3695a5d13"
-  },
-  {
-    "path": "publication/Title_Page.docx",
-    "bytes": 38188,
-    "sha256": "534f94b5564713fe8a9aa306933ba5bde3fcec1c5283f24593db654c788e1de2"
-  },
-  {
-    "path": "PUBLICATION_FILES.sha256",
-    "bytes": 8120,
-    "sha256": "381914f0e985d6c54ca4872e02d72110b2c73560512a430027f739345577ea90"
-  },
-  {
-    "path": "README.md",
-    "bytes": 4168,
-    "sha256": "7ecb03902a976364519df54ff5e409e4ca3700fb1c4d62c7bec814ab26081d16"
-  },
-  {
     "path": "requirements-analysis.txt",
     "bytes": 25,
     "sha256": "221959d8be69c9a2ef2bb88f9343a5f9195eab2db2d6cc751d61305bb5a3ee5d"
@@ -963,5 +968,50 @@
     "path": "scripts/validate_repository.py",
     "bytes": 4706,
     "sha256": "327e8c9149010797203ff6af7322660daf8dacdcb539ac67580552d62c919095"
+  },
+  {
+    "path": "simulation_settings/README.md",
+    "bytes": 754,
+    "sha256": "0b92c415d41b2ab2a23d887a03f52612b9f217b26d98396d65ed13a4c1bf9c2e"
+  },
+  {
+    "path": "simulation_settings/step6.0_minimization.mdp",
+    "bytes": 581,
+    "sha256": "f04bcfca1a1f366ec555b2c6ee6ee37cde20d98ef84db4971d1e960226608745"
+  },
+  {
+    "path": "simulation_settings/step6.1_equilibration.mdp",
+    "bytes": 1152,
+    "sha256": "55f3c143e0beef33ca489aae708fd3d8c8b8ef4260bce8cca4dfe74a62e44bb0"
+  },
+  {
+    "path": "simulation_settings/step6.2_equilibration.mdp",
+    "bytes": 1086,
+    "sha256": "a15c7d97de6fe4e2195ff4532e5b54d6a6ee32e0a362f4ddea9effd248df4a6c"
+  },
+  {
+    "path": "simulation_settings/step6.3_equilibration.mdp",
+    "bytes": 1303,
+    "sha256": "88362ba97bf4f6366988ff78aac297d9ad9a6ffd55be7dd3c1ba70ca9aff5fcf"
+  },
+  {
+    "path": "simulation_settings/step6.4_equilibration.mdp",
+    "bytes": 1302,
+    "sha256": "fd8bea9d1b467126f27088af5ab72c5239160004e49dca58942c31509d9474b7"
+  },
+  {
+    "path": "simulation_settings/step6.5_equilibration.mdp",
+    "bytes": 1300,
+    "sha256": "a769f87f1a17fd81c3c5111dc7f0597a2351dfdf83146c5c8525d602c0708649"
+  },
+  {
+    "path": "simulation_settings/step6.6_equilibration.mdp",
+    "bytes": 1295,
+    "sha256": "103c3590f39acc17968fb1b9537deddfa0bde5372929844de55d7d4f95503c4f"
+  },
+  {
+    "path": "simulation_settings/step7_production.mdp",
+    "bytes": 1145,
+    "sha256": "d66f49192ef8d17d6602a13f8fb27a3a84fbb4aa9bac712946ae8cdf03af95a9"
   }
 ]
