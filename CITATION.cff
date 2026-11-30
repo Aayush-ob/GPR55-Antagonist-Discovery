@@ -7,7 +7,8 @@ authors:
     given-names: Ayush Kumar
     orcid: "https://orcid.org/0009-0001-5463-1065"
     affiliation: "Amity Institute of Biotechnology, Amity University Chhattisgarh, Raipur, India"
-repository-code: "https://github.com/Aayush-ob/GPR55-Antagonist-Discovery"
+doi: "10.5281/zenodo.24683239"
+repository-code:"https://github.com/Aayush-ob/GPR55-Antagonist-Discovery"
 url: "https://github.com/Aayush-ob/GPR55-Antagonist-Discovery"
 version: "2026.10.18"
 date-released: "2026-10-18"

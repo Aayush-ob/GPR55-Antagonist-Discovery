@@ -16,8 +16,8 @@
   },
   {
     "path": "CITATION.cff",
-    "bytes": 758,
-    "sha256": "dff9a4f415d7064b6d334271fd32331debd03236c557b469938c6731c09e6c70"
+    "bytes": 788,
+    "sha256": "cf9941ebadd4574b3aeab304ce4a111980c1729bb2b1397a49c713413d4d30d2"
   },
   {
     "path": "LICENSE",
@@ -36,8 +36,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 4325,
-    "sha256": "babe4f351bba6d4df2573dc0356c5357106648b342b99d56f3ab46723d692627"
+    "bytes": 4415,
+    "sha256": "74893ca7090f796edfa05b4d97536ddc54ee14f6690f9c6fb535c78edbfa1a36"
   },
   {
     "path": "data/derived/AM251_Interface/corrected_metrics.csv",

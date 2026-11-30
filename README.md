@@ -47,6 +47,6 @@ Run `python scripts/validate_repository.py` to check the public data, Word targe
 
 Use the GitHub **Code → Download ZIP** button or clone this repository. Open the Word documents in Microsoft Word; Ctrl+click a citation or figure/table mention to follow its link, and Alt+Left to return. Keep companion documents in their supplied relative locations.
 
-Use [CITATION.cff](CITATION.cff) for repository attribution. There is no journal acceptance, repository DOI or peer-reviewed validation implied by this deposit. Code in `scripts/` is under the [MIT licence](LICENSE); the manuscript, figures and data are under [CC BY 4.0](LICENSE-CONTENT.md). No new third-party rights are asserted.
+Use [CITATION.cff](CITATION.cff) for repository attribution. Release v1.0.0 is archived on Zenodo: [10.5281/zenodo.24683239](https://doi.org/10.5281/zenodo.24683239). There is no journal acceptance or peer-reviewed validation implied by this deposit. Code in `scripts/` is under the [MIT licence](LICENSE); the manuscript, figures and data are under [CC BY 4.0](LICENSE-CONTENT.md). No new third-party rights are asserted.
 
 Contact: Ayush Kumar Dewangan, ayushd9275@gmail.com.
